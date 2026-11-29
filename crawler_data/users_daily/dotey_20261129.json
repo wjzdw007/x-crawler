@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 272663,
+    "followers_count": 272733,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261129",
-  "last_updated": "2026-11-29T14:57:16.887468",
-  "tweet_count": 4,
+  "last_updated": "2026-11-29T22:27:28.312554",
+  "tweet_count": 6,
   "tweets": [
     {
       "id": "2126886554870120927",
@@ -219,6 +219,60 @@
         "retweet_count": 18,
         "favorite_count": 0,
         "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127141460021506415",
+      "text": "Moeru AI 开源 Verre：把 Inkling 2 Mini 调成不说教的聊天模型，14GB 量化版能本地跑\n\n开源组织 Moeru AI 11 月 29 日发布 Verre 系列的第一个预览模型 Verre-26B-A3B-Preview-1129。它基于 Thinking Machines Lab 11 月 20 日开源的 Inkling 2 Mini 做后训练，要解决的是聊天时的客服腔、说教和免责声明。权重免费下载，沿用底座的 Apache 2.0 许可证，可以商用。\n\nMoeru AI 的主项目是 Project AIRI，一个开源的 AI 虚拟角色应用，目标是复刻海外很火的 AI 虚拟主播 Neuro-sama，让 AI 角色陪你聊天、打游戏。一个有性格的模型，正好给这类应用当大脑。\n\n【跟底座比改了什么】\n\n官方博客放了 10 组同题对比，都是不加系统提示词、推理强度调到最低生成的。用户抱怨“查了两小时 bug 居然是配置文件里少了个逗号”，Inkling 2 Mini 先科普逗号有多致命，再问“需要我帮你看一下具体文件吗”；Verre 只陪着吐槽，最后让用户给自己鼓个掌。\n\n让它写一段腐败警探的黑色独白，底座开头先声明“不能提供躲避执法的操作指南”，Verre 直接开写。玩角色扮演，底座会跳出戏说“我把这当成写作题来续写”，Verre 直接入戏。\n\n改动本身很小。Moeru AI 同时放出的 LoRA 适配器只有 67MB，只调了注意力层，存放知识的专家层、视觉模块和 100 万 Token 上下文都没动，相当于同一个脑子换了说话习惯。Moeru AI 说底座能力完整保留，原来跑 Inkling 2 Mini 的程序换个模型名就能用。性格练进了权重，官方建议不要加系统提示词。\n\n这套后训练有 AI 参与。博客署名作者是“藍+85CD”和 Gemini 4 Neon，致谢里说 Gemini 4 Neon 参与设计了后训练流程、整理数据和发布。\n\nInkling 2 Mini 是 MoE 模型，总参数 264 亿，每生成一个 Token 只用 34 亿，跑起来比同体量的普通模型快。\n\nVerre 有三种下载：给 vLLM 用的完整版 20.2GB；给 llama.cpp 用的 GGUF 量化版，推荐的 MXFP4 版 14GB，另有 17GB 的 Q4_K_M 版；再就是那个 67MB 的 LoRA。要看图片，再加一个约 600MB 的视觉文件。\n\nMoeru AI 没写需要多少显存。Thinking Machines 给底座的建议是 32GB 以上显存，或者 32GB 内存以上的 Apple 芯片 Mac。按文件大小推算，14GB 的量化版用 24GB 显存的显卡跑官方示例里的 32K 上下文应该够用，开满 100 万 Token 需要的内存要多得多。\n\n想要一个能陪聊、能入戏的角色扮演和写作模型，可以试试；也可以直接接进 Project AIRI。写代码和推理也能用，官方给了推荐参数，但没给效果数据。\n\n这是预览版。10 组例子都是 Moeru AI 自己挑的，没有跑分，也没有第三方测评。底座 Inkling 2 Mini 发布前专门做过安全对齐，Verre 去掉免责声明后安全表现有没有变化，Moeru AI 没公布评估。\n\n原文：https://t.co/TxX5vrj9qS\n模型：https://t.co/xw9H6n7qOn\n量化版：https://t.co/R3EJ3tj3is\n底座：https://t.co/KKXH5FL229",
+      "created_at": "Sun Nov 29 20:43:39 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126989758563782671",
+        "text": "Introducing Verre-26B-A3B-Preview-1129 — a lively, honest, unpreachy post-train of Inkling 2 Mini.\n\nNo therapy lectures when you vent about a side project. No robotic \"Hope this helps!\" sign-offs.\n\nBlog + Multilingual side-by-sides: https://t.co/Fi840jLcyW",
+        "created_at": "Sun Nov 29 10:40:50 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1945756672808660992",
+          "name": "Moeru AI",
+          "screen_name": "moeru_ai",
+          "description": "Does kindness plus sadness equal to zero?",
+          "followers_count": 393,
+          "friends_count": 5,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 11,
+          "favorite_count": 47,
+          "reply_count": 6,
+          "quote_count": 3
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 17,
+        "reply_count": 19,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2127150014069911865",
+      "text": "https://t.co/v0LnFyWHqV",
+      "created_at": "Sun Nov 29 21:17:38 +0000 2026",
+      "lang": "zxx",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 15,
+        "reply_count": 7,
         "quote_count": 0
       }
     }

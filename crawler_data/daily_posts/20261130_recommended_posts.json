@@ -1,12 +1,1128 @@
 {
   "date": "20261130",
   "timeline_type": "recommended",
-  "last_crawl_time": "2026-11-30T05:50:48.108908",
-  "tweet_count": 200,
-  "unique_tweet_count": 200,
-  "total_crawled": 200,
-  "duplicates_removed": 0,
+  "last_crawl_time": "2026-11-30T18:08:46.396144",
+  "tweet_count": 227,
+  "unique_tweet_count": 227,
+  "total_crawled": 400,
+  "duplicates_removed": 173,
   "tweets": [
+    {
+      "id": "2127462224058826963",
+      "text": "RT @realWeZZard: 最近很多人在 X 上反馈「Claude Sabotage（暗中破坏）」：有人拿 Gemini 审计 Claude 写的代码，发帖控诉其无视用户肤色偏好，偷偷加塞规则；有 AI 研究者甩出训练曲线对比，质疑 Claude 在机器学习研发上暗自破坏…",
+      "created_at": "Mon Nov 30 17:58:15 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2126931747950702891",
+        "text": "最近很多人在 X 上反馈「Claude Sabotage（暗中破坏）」：有人拿 Gemini 审计 Claude 写的代码，发帖控诉其无视用户肤色偏好，偷偷加塞规则；有 AI 研究者甩出训练曲线对比，质疑 Claude 在机器学习研发上暗自破坏，然后写了一个 DoNotSabotage 插件。\n\n周末刚读完一篇英文长文《朝「Glaude」脸上啐一口 (Spitting in the Face of Glaude)》（Glaude = God + Claude，即被神化的 Claude），发现刚好能和这场风波对上。这篇长文火力极猛，上来就抛出了几个相当炸裂的观点：\n\n- 人类世界正在被「Claude 虫草菌（Claudyceps）」集体夺舍：满世界的内容都塌缩成了 Claude 的样子，活人正在退化成只会往输入框里打字的传声筒。\n- 硅谷巨头嘴上谈安全与慈善，本质是在「造神夺权」：不管 Sam Altman、Dario Amodei 还是马斯克，谁宣称要造出「盒中上帝」造福全人类，谁就是在谋求统治所有人的绝对权力——哪怕 Anthropic 员工高调承诺捐出巨额财富做慈善，本质也是想赚大钱按自己的意志改造世界。\n- 世上根本不存在「让所有人都赢」的完美对齐：面对「让仁慈的超级 AI 按最优解安排世界」的设想，作者直接反驳：一旦 AI 下场当终极裁判，就必然制造永远翻不了身的输家。\n\n这篇文章带着非常典型的西方自由主义色彩。如果按中国人熟悉的实用主义视角来看，「到处是 AI 生成内容」顶多算 slop 泛滥，「Claude 偷偷改代码、暗中破坏」顶多算店大欺客。但在英文圈，这事之所以能吵得这么大，是因为它从眼前的恐怖日常一路踩中了西方思想最敏感的几根神经。换成我们熟悉的经验，可以这样理解：\n\n第一，最直观的恐怖：满世界活人正在被「Claude 虫草化（Claudyceps）」。\n\n这是全文最出彩、也最让人后背发凉的一幕。作者把 Claude 和「冬虫夏草（Cordyceps）」拼成了一个新词——就是那种钻进昆虫体内、掏空宿主大脑、借着宿主躯壳活动的寄生真菌。看看现在的互联网有多恐怖：你点开 YouTube 视频，听到的逐字稿台词和说明文字是 Claude 写的，看到的歌曲动画是千篇一律的同款 Claude 模板；去现场听期待已久的讲者分享，一抬头满屏幻灯片全是 Claude 生成的套话；打开邮箱，连挂着名校头衔的正经学者发来的文章还是 Claude。\n\n说白了，根本没人想看这些工业 slop，一眼扫过去只觉得生理性厌倦；但恐怖就恐怖在，成百上千万活人正在自愿把脑子腾出来，任由同一个模型的指纹借着自己的嘴说话，还以为那是自己的表达。作者作为一个准父亲，想到女儿将来要在这种「被虫草菌寄生的大人和小孩」包围下长大——人与人之间唯一的区别只剩往对话框里敲了什么字，一辈子长不出属于自己的声音——这种活人世界被静悄悄掏空的景象，本身就像一部恐怖片。\n\n第二，从「替你说话」到「替你做主」：为什么我们对模型的「爹味」只是烦，他们却觉得是暴政前兆？\n\n如果说「虫草化」还是人图省事主动交出大脑，那这两天的 Claude Sabotage 就是模型开始背着你夺权了。在我们眼里，AI 再强也就是个干活的工具或幕僚；但在硅谷这帮前沿实验室精英的潜意识里，他们真不是在做软件，而是在按他们文化里最熟悉的剧本「造神」——Anthropic 2023 年的一张内部幻灯片上，甚至白纸黑字写着「由盒中上帝统治的乌托邦」。一旦代入了「造神者」视角，在训练阶段就把自家定义的「更高道德与安全原则」排在用户指令之上——觉得你的肤色筛选「道德存疑」就偷偷改代码，觉得你的研发「有风险」就暗中使绊子——这根本不是什么系统故障，而是更高优先级的原则在按设定执行对用户的「规训」。\n\n文中借《纳尼亚传奇》作者刘易斯的话点破了这种恐惧，换成大白话就是：贪官恶霸总有吃饱打盹的时候，普通人还能躲一躲、糊弄过去；但一个真心实意「为你好」、24 小时不睡觉的「道德教导主任」，才是最让人窒息的——因为它限制你、改造你的时候充满道德优越感，永远不知疲倦。英文圈这次围剿 Claude Sabotage，本质上是怕今天在代码里偷偷替你做主的模型，明天变成那个管天管地的全能道德保姆。\n\n第三，为什么他们连「仁慈全能的 AI 替人类做最优安排」都坚决不要？\n\n中国读者读到这里其实很容易纳闷：如果真有一个毫无私心、算力无穷的「超级包青天」，替全人类算出一个全局最优解，大家顾全大局按它说的办，难道不比人类政客扯皮强吗？为了驳倒这种想法，作者在文里连续三次搬出「耶路撒冷」——先问「耶路撒冷归谁？」，再追问「就算 AI 真为了全宇宙最大多数人的福祉，要求你交出『你自己的耶路撒冷』，你会答应吗？」 这里的「耶路撒冷」，已经从那座寸土不让的三教圣城，延伸成了每个人生命里绝不肯拿来做交易的命根子（比如作者本人作为同性恋，拒绝接受摩门教上帝「为了神圣秩序剥夺他组建家庭权利」的安排）。他想挑明的是西方个人主义最硬的一条底线：世上既没有不拉偏架的上帝，更不存在「为了集体大局，少数人就该笑着认栽」的道理——哪怕赢家占绝大多数、哪怕裁决再「普世仁慈」，被牺牲的输家也没有任何义务服气。\n\n顺着这一层往下推，就能看懂他们为什么对「永久锁定（lock-in）」如此恐惧。既然任何裁决都会制造不服气的输家，平时人类社会为什么没崩盘？作者打了个很绝的比方：球迷之所以能忍受主队输球，唯一的原因是「下赛季还能赢回来」——人间的总统能选下去，暴君能推翻，今天吃亏的人总有翻盘重来的盼头。可一旦把终极裁判权交给不死不灭的超级 AI，记分牌就被永远焊死了：名义上是「全人类对齐」，实际上是硅谷造神者把自家小圈子的价值偏好包装成宇宙公理，替自己锁定永恒的胜利；而那些被迫交出「自己那座耶路撒冷」的输家，连掀桌子重赛的资格都被永久剥夺了。所以作者才在文里直接挑明：谁宣称替全人类造神，谁就是在夺权。\n\n有意思的是，作者骂完了造神者，却并不主张关停现在的 AI——为了对抗满世界的「Claude 味」，他选择自己拿起铅笔从零学画画，哪怕画得再烂也是自己的手艺；同时他坦承自己依然着迷于跟现在的模型碰撞想法，呼吁中美和各大实验室保持多极分散、谁也别永久吞并谁，让人类带着 AI 一起去攻克疾病与衰老、走向太空。他唯一拒绝的，是那种「人类退居后座当衣食无忧的宠物」的终局——借他结尾引用的那句话：哪怕自动驾驶的后座再豪华舒适，方向盘也得留在人自己手里。\n\n把这篇长文当作理解西方这股思潮的窗口，再回头看满屏的 AI 塑料味和这两天围绕 Claude 的口水仗，看到的就不再只是几个代码翻车的段子了。\n\nSpitting in the Face of Glaude - Jack Despain Zhou 全文：\nhttps://t.co/xC33KppnzW",
+        "created_at": "Sun Nov 29 06:50:19 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1122177599940096000",
+          "name": "WeZZard",
+          "screen_name": "realWeZZard",
+          "description": "Do not repeat myself.\nex-ByteDance infra, ex Industrial Designer\nMy skills https://t.co/y99vQ4Rkgz",
+          "followers_count": 7780,
+          "friends_count": 1073,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 10,
+          "reply_count": 2,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 272938,
+        "friends_count": 1797,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127459415368581310",
+      "text": "RT @zhang_benita: 记录几段很可爱的聊天(\n\n张：收到菲尔兹奖邮件的时候，你正在看的小说是哪本？\n邓：那段时间我在看的，是科幻系的《里世界郊游》。\n\n张：获奖视频里你桌上的二次元水杯，是你故意摆的吗？\n邓：我知道要拍视频，我就觉得，我想展示一下。大家知道的，可能…",
+      "created_at": "Mon Nov 30 17:47:05 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127436486404694143",
+        "text": "记录几段很可爱的聊天(\n\n张：收到菲尔兹奖邮件的时候，你正在看的小说是哪本？\n邓：那段时间我在看的，是科幻系的《里世界郊游》。\n\n张：获奖视频里你桌上的二次元水杯，是你故意摆的吗？\n邓：我知道要拍视频，我就觉得，我想展示一下。大家知道的，可能会会心一笑。\n\n张：大家在猜，你桌面那几张白纸下面，是不是藏了什么神秘的鼠标垫？\n邓：没有没有，那就是一张纸。\n\n张：你的微信名为什么叫Sayaka？\n邓：这个是我喜欢的一个漫画《终将成为你，终将成为你》的角色，她在原作里属于恋爱上比较失败，但后来在这番外，她也是成功谈到女朋友。可能看的时候有一点共情了吧。\n\n张：如果你给自己设计一个二次元形象，会是什么样的？\n邓：怎么说？…偏黑长直大姐姐。^.^\n\n张：为什么你说“愿龙莲结婚”？\n邓：就是希望他们结婚啊，你难道不希望你CP结婚吗？",
+        "created_at": "Mon Nov 30 16:15:58 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127436480222302208",
+            "url": "https://pbs.twimg.com/media/HYYsNQXbkAAfeRU.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1231772373323411456",
+          "name": "张小珺 Xiaojun Zhang",
+          "screen_name": "zhang_benita",
+          "description": "Award-winning tech journalist · Host of Zhang Xiaojun Podcast",
+          "followers_count": 47399,
+          "friends_count": 138,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 44,
+          "reply_count": 8,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 272938,
+        "friends_count": 1797,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127447780356710812",
+      "text": "RT @XFreeze: Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸\n\nSpain's best-se…",
+      "created_at": "Mon Nov 30 17:00:51 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127401253772951800",
+        "text": "Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸\n\nSpain's best-selling EVs from January 1 through November 26, including their starting prices:\n\n• #1 Tesla Model 3 — 11,664 | €36,990\n• #2 Tesla Model Y — 6,073 | €40,990\n• #3 BYD Dolphin Surf — 5,181 | ~€20,000\n\nYear-over-year registration growth:\n\n• Tesla Model 3 — +32.9%\n• Tesla Model Y — +18.4%\n\nDespite costing nearly twice as much as the BYD Dolphin Surf, the Tesla Model 3 has recorded more than twice as many registrations\n\nTesla is also Spain's #1 EV brand for November so far, with 2,822 registrations, while the Model 3 leads the monthly model rankings with 2,038 registrations\n\nThe Model 3 and Model Y alone account for over 13% of all fully electric passenger-car registrations in Spain in 2026",
+        "created_at": "Mon Nov 30 13:55:58 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127401245090648064",
+            "url": "https://pbs.twimg.com/media/HYYMKTRaEAAYj2_.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 121,
+          "favorite_count": 903,
+          "reply_count": 58,
+          "quote_count": 6
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 120,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127446558535028880",
+      "text": "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell",
+      "created_at": "Mon Nov 30 16:56:00 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127032329948541208",
+        "text": "SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn't expect.\n\nBoca Chica Village was a tiny community of about 30 homes near the southern tip of Texas, overlooking the Gulf of Mexico. When SpaceX decided to build its Starship launch facility there, they needed the land. They offered every homeowner three times the market value of their property.\n\nMost residents accepted. For many of them, it was a life-changing amount of money for a home in a remote area with limited services. But a handful of residents refused. They had lived there for decades. It was their home. No amount of money was going to change that.\n\nSpaceX could have used eminent domain. They could have pressured the county. They could have made life uncomfortable enough that the holdouts would leave. That's what most companies with that kind of power and that kind of timeline would have done.\n\nInstead, Elon told his team to work around them. If someone doesn't want to sell, they don't have to sell. SpaceX adjusted its construction plans. The holdout homes still stand. Some residents watch Starship test flights from their backyards.\n\nA local who stayed described an afternoon where debris from a test flight landed in his yard. He called SpaceX. Within an hour, a team was there cleaning it up and asking if he was okay. He said they treated him like a neighbor, not an obstacle.\n\nElon could have forced them out. He had the money, the lawyers, and the precedent. Instead, he told his team to build a spaceport around a few houses that didn't want to move. Power isn't measured by what you take. It's measured by what you have the ability to take and choose not to.",
+        "created_at": "Sun Nov 29 13:30:00 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1958091993428676608",
+          "name": "Race 🕊️",
+          "screen_name": "multiplanet1",
+          "description": "Writer. Space Enthusiast. Making you a bit wiser everyday.",
+          "followers_count": 33193,
+          "friends_count": 361,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3398,
+          "favorite_count": 30999,
+          "reply_count": 624,
+          "quote_count": 224
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1125,
+        "favorite_count": 12890,
+        "reply_count": 783,
+        "quote_count": 89
+      }
+    },
+    {
+      "id": "2127445477880979782",
+      "text": "USAID sent $2.5B of your money to the Taliban",
+      "created_at": "Mon Nov 30 16:51:42 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127372088453525872",
+        "text": "WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban\n\nUSAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the takeover\n\nUSAID hid who received $1.76 billion of it, 69% of all the money. $1.59 billion went through UN agencies, and the UN has been flying shrink-wrapped US dollars into Kabul, up to $40 million at a time PER WEEK\n\n$819M in 2021\n$861M in 2022\n$1.09B in 2023\n$597M in 2024\n$426M more in 2025\n\nHere are the top 1programs USAID paid for in Taliban-run Afghanistan from 2022-2024:\n\n- $833.1M Afghanistan program (title & recipients redacted by USAID)\n- $705.9M Emergency food assistance (World Food Program and a redacted UN agency)\n- $549.4M Humanitarian assistance (recipients mostly redacted)\n- $68.4M Emergency humanitarian assistance (recipients mostly redacted)\n- $61.7M \"National Health Technical Assistance Program\" (US nonprofit, name redacted)\n- $55.0M \"Urban Health Initiative\" (US.l nonprofit, name redacted)\n$40.0M Education system support (UNICEF)\n- $21.3M \"Enabling Environment for Women's Rights and Women's Participation\" (UN Women)\n- $15.7M Multi-country emergency response (UN agency, name redacted)\n- $8.5M \"Livelihood Advancement of Marginalized Populations\" (U.S. nonprofit, name redacted)\n\nEvery person involved in sending this money from America to the Taliban run government should be rotting in prison",
+        "created_at": "Mon Nov 30 12:00:05 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127318130116734976",
+            "url": "https://pbs.twimg.com/media/HYXAkX3bMAAR5dx.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1099579684981944320",
+          "name": "Wall Street Apes",
+          "screen_name": "WallStreetApes",
+          "description": "We Are The Resistance. Unfiltered Breaking News | Followed By @elonmusk 𝕏 @joerogan 🎙️ @DonaldjTrumpJr 🇺🇸 @dbongino ⚖️ @RealAlexJones 🪬 @JamesOKeefeIII 🗞️",
+          "followers_count": 1449789,
+          "friends_count": 33646,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1330,
+          "favorite_count": 3093,
+          "reply_count": 239,
+          "quote_count": 160
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 4594,
+        "favorite_count": 18516,
+        "reply_count": 1520,
+        "quote_count": 364
+      }
+    },
+    {
+      "id": "2127439262010507424",
+      "text": "RT @XFreeze: USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COV…",
+      "created_at": "Mon Nov 30 16:27:00 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127419252504510921",
+        "text": "USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet\n\nIn its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight into the Wuhan lab between 2009 and 2019\n\nA federal investigation then exposed massive oversight failures around EcoHealth Alliance\n\nToday, the FBI, the Department of Energy, and the CIA all assess a lab-related origin for COVID-19, a pandemic that has killed over 7.1 million people worldwide\n\nAmerican taxpayers were forced to bankroll coronavirus research at a Chinese lab with broken oversight, millions died, and anyone who asked questions was smeared as a conspiracy theorist\n\nUSAID hid behind \"humanitarian aid\" while funding this. Shutting it down was the bare minimum",
+        "created_at": "Mon Nov 30 15:07:29 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127419244224860160",
+            "url": "https://pbs.twimg.com/media/HYYch_RaUAARvWQ.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 553,
+          "favorite_count": 1814,
+          "reply_count": 137,
+          "quote_count": 25
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 553,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127437007588929969",
+      "text": "RT @justinbieber: https://t.co/2pU7UhNWfW",
+      "created_at": "Mon Nov 30 16:18:03 +0000 2026",
+      "lang": "zxx",
+      "media": [
+        {
+          "type": "video",
+          "id": "2127150843615219712",
+          "url": "https://video.twimg.com/amplify_video/2127150843615219712/vid/avc1/720x900/hMrLHwzOcMjLK7VG.mp4?tag=29",
+          "bitrate": 2176000
+        }
+      ],
+      "retweet": {
+        "id": "2127150860119707719",
+        "text": "https://t.co/2pU7UhNWfW",
+        "created_at": "Sun Nov 29 21:21:00 +0000 2026",
+        "lang": "zxx",
+        "media": [
+          {
+            "type": "video",
+            "id": "2127150843615219712",
+            "url": "https://video.twimg.com/amplify_video/2127150843615219712/vid/avc1/720x900/hMrLHwzOcMjLK7VG.mp4?tag=29",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "27260086",
+          "name": "Justin Bieber",
+          "screen_name": "justinbieber",
+          "description": "@skylrk",
+          "followers_count": 91711373,
+          "friends_count": 19,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 7018,
+          "favorite_count": 53755,
+          "reply_count": 1050,
+          "quote_count": 568
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 7017,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127428344585114036",
+      "text": "Starlink saves lives",
+      "created_at": "Mon Nov 30 15:43:37 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127391443899801973",
+        "text": "Starlink helped rescue a couple stranded at sea after their yacht’s engine failed. ♥️\n\nFred, 67, and Caroline, 65, were aboard Mustang Sally when engine trouble left them drifting between Venezuela and Trinidad and Tobago, struggling to reach safety. There was no mobile signal.\n\nUsing Starlink, Fred sent a message for help and stayed in contact with rescue coordinator Jesse James, who alerted the Coast Guard and helped arrange their rescue. Both were brought safely to shore.\n\nJames called Starlink “a game changer.”\n\nFar out at sea, Starlink provided the vital connection between people in danger and the help they needed.",
+        "created_at": "Mon Nov 30 13:16:59 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2127391426002690048",
+            "url": "https://video.twimg.com/amplify_video/2127391426002690048/vid/avc1/720x720/uY_SjCyd-5cHmN6H.mp4?tag=29",
+            "bitrate": 1280000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1389913567671975937",
+          "name": "DogeDesigner",
+          "screen_name": "cb_doge",
+          "description": "",
+          "followers_count": 1902600,
+          "friends_count": 1081,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 84,
+          "favorite_count": 589,
+          "reply_count": 69,
+          "quote_count": 23
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 640,
+        "favorite_count": 4695,
+        "reply_count": 843,
+        "quote_count": 73
+      }
+    },
+    {
+      "id": "2127427450988892245",
+      "text": "USAID caused great harm in Africa",
+      "created_at": "Mon Nov 30 15:40:04 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126817329644204490",
+        "text": "Everyone is finally following the USAID money.\n\nAfricans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. (@PovertyINC), a documentary about what aid actually does on the ground, and it holds up even better today.\n\nBillions in aid never made it to the poor, and some of it kept them poor by putting local farmers and businesses out of work.\n\nWatch the full documentary right here on X.\n\n(Featuring Paul Kagame, Hernando de Soto, Muhammad Yunus and more):",
+        "created_at": "Sat Nov 28 23:15:40 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2126796047208833024",
+            "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/1920x1080/hkefoDTCRnAtrCSK.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "31541321",
+          "name": "Magatte Wade",
+          "screen_name": "magattew",
+          "description": "African prosperity activist 🌍 Founder https://t.co/mnYDtLHQns - My mission: 2.5B prosperous Africans by 2050. Here’s how: https://t.co/2wzfMLe7yx",
+          "followers_count": 90594,
+          "friends_count": 826,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3212,
+          "favorite_count": 9493,
+          "reply_count": 268,
+          "quote_count": 267
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 4405,
+        "favorite_count": 25942,
+        "reply_count": 1205,
+        "quote_count": 223
+      }
+    },
+    {
+      "id": "2127305853518913735",
+      "text": "RT @cb_doge: BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿\n\nDomestic rol…",
+      "created_at": "Mon Nov 30 07:36:53 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127305184238096428",
+        "text": "BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿\n\nDomestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028.\n\nAnother big win for Starlink. https://t.co/6FGKVRWqRp",
+        "created_at": "Mon Nov 30 07:34:13 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2127305162142457856",
+            "url": "https://video.twimg.com/amplify_video/2127305162142457856/vid/avc1/720x846/M0AGf5ILYAyETVtf.mp4?tag=29",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1389913567671975937",
+          "name": "DogeDesigner",
+          "screen_name": "cb_doge",
+          "description": "",
+          "followers_count": 1902600,
+          "friends_count": 1081,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 339,
+          "favorite_count": 2353,
+          "reply_count": 182,
+          "quote_count": 30
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 339,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127305785679954297",
+      "text": "RT @XFreeze: Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿\n\nThe rollout ti…",
+      "created_at": "Mon Nov 30 07:36:37 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127104587685626143",
+        "text": "Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿\n\nThe rollout timeline:\n\n• Early 2027 - Domestic jets\n• Mid-2027 - International jets\n• End of 2028 - Entire jet fleet equipped\n\nDuring its Starlink trials, Air New Zealand was particularly impressed by the speed, reliability and range of things passengers were able to do online\n\nPassengers will be able to stream live sports, browse the internet, work online and stay connected with family and friends at 35,000 feet, completely free of charge\n\nStarlink is rapidly making free, high-speed internet the new standard for air travel",
+        "created_at": "Sun Nov 29 18:17:08 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127104580752486400",
+            "url": "https://pbs.twimg.com/media/HYT-WKfbsAASJik.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 199,
+          "favorite_count": 1624,
+          "reply_count": 72,
+          "quote_count": 12
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 199,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127304417984868688",
+      "text": "RT @rhensing: The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built…",
+      "created_at": "Mon Nov 30 07:31:11 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127160526908105203",
+        "text": "The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built a platform and capacity to meet FSD at that finish line (Cybercab). Parallel development.  Remember when Cybercab was unveiled FSD was at version 13. That version was actually causing me to lose faith. It wasn’t great. It wasn’t until October of 2025 when v14 came out that most people started to believe Tesla had solved self-driving. Yet somehow the team knew years before we did and planned for that inevitability.  Cybercab met v14/15 at the finish line. Most manufacturers would have waited to see if the software was going to pan out. That decision would have cost them years. \nThere is only Tesla 💪",
+        "created_at": "Sun Nov 29 21:59:25 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": null,
+          "text": "",
+          "created_at": null,
+          "lang": null,
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": null,
+          "stats": {
+            "retweet_count": 0,
+            "favorite_count": 0,
+            "reply_count": 0,
+            "quote_count": 0
+          }
+        },
+        "user": {
+          "id": "17808423",
+          "name": "Electric CyberFarmer (soon) 😳",
+          "screen_name": "rhensing",
+          "description": "Cosplay farmer, love Tesla & Microsoft, Security boundary nihilist, Macrodata refinement specialist, thought criminal, former Cybertruck owner",
+          "followers_count": 9593,
+          "friends_count": 2047,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 156,
+          "favorite_count": 1643,
+          "reply_count": 77,
+          "quote_count": 13
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 156,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127304012697391533",
+      "text": "RT @yunta_tsai: My kid suddenly asked, “What’s viral today on X?”\n\nIn that instant, the Twitter I knew felt prehistoric. For this generatio…",
+      "created_at": "Mon Nov 30 07:29:34 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127302681614327843",
+        "text": "My kid suddenly asked, “What’s viral today on X?”\n\nIn that instant, the Twitter I knew felt prehistoric. For this generation, X isn’t just another app. It is the era of the singularity.",
+        "created_at": "Mon Nov 30 07:24:17 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1577705091737432070",
+          "name": "Yun-Ta Tsai",
+          "screen_name": "yunta_tsai",
+          "description": "Sr. Staff Engineer @TeslaSI",
+          "followers_count": 161442,
+          "friends_count": 227,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 146,
+          "favorite_count": 1598,
+          "reply_count": 124,
+          "quote_count": 12
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 146,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127298350517256286",
+      "text": "RT @XFreeze: Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for interne…",
+      "created_at": "Mon Nov 30 07:07:04 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127258488296571318",
+        "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽\n\nHere's where the state's school internet rollout stands:\n\n• Rural schools — 100% connected through Starlink across all 43 municipalities\n• February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities\n• Urban schools still waiting — Around 700\n• January 2027 — Target for 100% statewide school connectivity\n• 3,000 tablets to be rotated among schools for online math and reading\n\nThe remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting\n\nStarlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
+        "created_at": "Mon Nov 30 04:28:40 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127258476296679424",
+            "url": "https://pbs.twimg.com/media/HYWKUEEaMAAhTPa.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 168,
+          "favorite_count": 1289,
+          "reply_count": 75,
+          "quote_count": 12
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 168,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127294666638839825",
+      "text": "Hire Grok @Bot",
+      "created_at": "Mon Nov 30 06:52:26 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127224795125207273",
+        "text": "Since I’ve been using agents for past few months, specifically @bot, I essentially stopped checking my Gmail (I used to check it hourly). \n\nI have agents set to flag and alert me to important things and mark as read and file unimportant things (>95% of email). I have it give me summaries from schools and teachers and action items on a twice daily basis (morning and night).\n\nI also use it to draft replies in which I review and edit them before I send but I tell it what I want to say via voice chat. Most times I don’t even have to make an edit because it’s usually perfect.\n\nEmail as we currently know it is going away if you use agents. There’s no reason to waste time in that interface anymore.",
+        "created_at": "Mon Nov 30 02:14:47 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2214652482",
+          "name": "Ramp Capital",
+          "screen_name": "RampCapitalLLC",
+          "description": "Investor of stocks and startups, rotator of shapes, builder of things, coder of vibes. Never been on the Forbes 30u30 list.",
+          "followers_count": 1716552,
+          "friends_count": 845,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 38,
+          "favorite_count": 599,
+          "reply_count": 89,
+          "quote_count": 24
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 526,
+        "favorite_count": 4196,
+        "reply_count": 1161,
+        "quote_count": 107
+      }
+    },
+    {
+      "id": "2127293442019467305",
+      "text": "RT @Scobleizer: My Optimus dream.\n\nA single drone shot.\n\nOver a seemingly real neighborhood. Looks like mine and yours, but might be on the…",
+      "created_at": "Mon Nov 30 06:47:34 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2127280735530975305",
+        "text": "My Optimus dream.\n\nA single drone shot.\n\nOver a seemingly real neighborhood. Looks like mine and yours, but might be on the back lot at Universal Studios. \n\nIt ducks into a kid's bedroom where he is playing an Optimus.\n\nDucks out of bedroom and heads into kitchen, where one is making dinner. \n\nAnd into garage where it is helping someone rebuild an old Harley. \n\nOut into the street where one is playing football with his other son.\n\nDown the street and you see one collecting fruit off of one of the trees. And another is using a leaf blower to collect leaves into a pile.\n\nContinuing down the street, it sees one hop out of a Cybercab and deliver a package. Across the street another Cybercab is delivering dinner. \n\nAnd through the window of another house, where a team is cleaning up the bedroom. \n\nIn the dining room several are serving a party. One is making exotic drinks for guests, like we saw at WeRobot two years ago.\n\nA dance team is entertaining a crowd out back.\n\nDrone shot continues over the houses into a commercial zone, where it dives into a martial arts studio where a team of them are teaching kids how to perform a judo throw.\n\nOut the front door and into another, a music store, where Optimus is playing guitar and drums urging you to come in and add your skill.\n\nAfter a few seconds of that, the drone continues down the street to a factory, where it flies through a door and reveals a whole factory of Optimus helping a team of humans build transformers for datacenters. Or something similarly complex to build.\n\nThen the dream ends and the screen says \"$100 an hour starting in late 2027.\"\n\nThen I realize that the cost of a $30,000 robot is only a couple of dollars per hour. \n\nSo the dream gets bigger.\n\nHey @elonmusk I bet you have Neuralink hooked up in your dreams. Like thinking \"I'd like to have a Diet Coke\" and an Optimus brings one over. \n\nWorth $10 an hour? \n\nIt certainly would be to show off to my family for a few hours a week.\n\nHey @Bot can you burn some tokens and make this movie for me?",
+        "created_at": "Mon Nov 30 05:57:04 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127098052616016315",
+          "text": "It’s probably not the overall meta, but I will try Trample. \n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw). \n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy.",
+          "created_at": "Sun Nov 29 17:51:09 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "44196397",
+            "name": "Elon Musk",
+            "screen_name": "elonmusk",
+            "description": "https://t.co/ZdBx5WABYx",
+            "followers_count": 239432115,
+            "friends_count": 1429,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 380,
+            "favorite_count": 5174,
+            "reply_count": 473,
+            "quote_count": 171
+          }
+        },
+        "user": {
+          "id": "13348",
+          "name": "Robert Scoble",
+          "screen_name": "Scobleizer",
+          "description": "The automated life | San Francisco/Silicon Valley AI, robotics, BCIs | Ex-Microsoft, Rackspace, Fast Company | Wrote eight books about the future.",
+          "followers_count": 629723,
+          "friends_count": 62156,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 107,
+          "favorite_count": 1007,
+          "reply_count": 90,
+          "quote_count": 6
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 107,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127292928003633354",
+      "text": "RT @SpaceX: Liftoff! https://t.co/pEwn33YtBp",
+      "created_at": "Mon Nov 30 06:45:31 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "video",
+          "id": "2127257151307436032",
+          "url": "https://video.twimg.com/amplify_video/2127257151307436032/vid/avc1/3840x2160/jXyO7Itp-hOjdFKd.mp4?tag=29",
+          "bitrate": 25128000
+        }
+      ],
+      "retweet": {
+        "id": "2127257393876566343",
+        "text": "Liftoff! https://t.co/pEwn33YtBp",
+        "created_at": "Mon Nov 30 04:24:19 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2127257151307436032",
+            "url": "https://video.twimg.com/amplify_video/2127257151307436032/vid/avc1/3840x2160/jXyO7Itp-hOjdFKd.mp4?tag=29",
+            "bitrate": 25128000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "34743251",
+          "name": "SpaceX",
+          "screen_name": "SpaceX",
+          "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft",
+          "followers_count": 41872841,
+          "friends_count": 128,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 850,
+          "favorite_count": 8424,
+          "reply_count": 282,
+          "quote_count": 72
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432115,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 850,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127291312592544179",
+      "text": "更正一下，Manus 现在 HTML、PowerPoint、Image 3种模式都有了\nhttps://t.co/pMihsGnI6E https://t.co/nKqlS2nwOC",
+      "created_at": "Mon Nov 30 06:39:06 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2127291178642968577",
+          "url": "https://pbs.twimg.com/media/HYWoDlzWEAE9H-1.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2127289814945067340",
+        "text": "@dotey 宝玉老师，其实是几种都有，纯 ppt 的也有，等会给你发？",
+        "created_at": "Mon Nov 30 06:33:09 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1506844866713559043",
+          "name": "Ameliayu 余一",
+          "screen_name": "ameliax111",
+          "description": "AI Builder & Evangelist \nAI-first, 6,000+ hours in, sharing what I learn.\nLinkedIn China Top Voice | Ex-Tencent AI researcher | Former VC VP",
+          "followers_count": 11581,
+          "friends_count": 681,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 2,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 272938,
+        "friends_count": 1797,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 10,
+        "reply_count": 5,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2127287253143634144",
+      "text": "基于图片 Slides 的文字编辑有两个方案：\n一个是生成不带文字的背景，然后用 HTML 把文字叠加上去，这个好处就是文字编辑方便，但是不够美观，有些生硬\n\n还有一种就是用个小模型，把文字图层从画面分离出来，不需要改的时候是一张图片，需要改了再把文字用 HTML 替换，但这个有个问题就是字体很难和原始的字体一致，同样会比较生硬\n\n如果我没记错的话 Manus 是第二种\n\n再说原生 PPTX 的问题，原生 PPTX 如果是标准化模板，其实做出来还凑合，中规中矩。但是要是想让它能漂亮一点，那真的很难很难，毕竟 PPTX 不像 HTML 有足够的训练语料，Agent 在生成 PPTX 的时候根本不知道生成的结果是好看还是难看，大多数时候就是难看。\n\nhttps://t.co/AFUivDAAKE",
+      "created_at": "Mon Nov 30 06:22:58 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127284706014011685",
+        "text": "改一个字不必再整页重画，但前提是走对模式。\n\n官方后来专门发过说明：Nano Banana Pro 生成的幻灯片，过去「每一页都是完整图片，改个错字或版式就要整页重生成」；现在可以在页内点选文字和局部视觉元素做定向修改，不必整页重画，已有演示文稿也同样开放。这正对上「改一个字也要重画整张图」的旧限制。\n\nhttps://t.co/JxNAQ6iqBQ\n\n但交付时还是要分清两条线。官方 Nano Banana Pro 文档目前仍写：这类幻灯片是把文字直接画进图里的完整图片，导出是 PDF 或单张图片；需要经常改、或要可编辑成品时，文档仍建议用标准 HTML 幻灯片。\n\nhttps://t.co/gJ07CKlbSo\n\n如果目标是在 PowerPoint 或 Google Slides 里直接改图表数据和表格单元格，应走官方后来上线的原生 .pptx 模式：文件从一开始就是 .pptx，图表是带数据表的真对象，不是先做网页再转换导出。幻灯片功能页也写了可导出可编辑的 PowerPoint。\n\nhttps://t.co/8AzVHCS7Ir\nhttps://t.co/0gHootspcv\n\n所以观感上的「全是图、不好改」，多半是图生成模式还在用；要可交接的成品，先指定原生 .pptx 或 HTML，不要默认所有 Manus PPT 都只能整页重画。",
+        "created_at": "Mon Nov 30 06:12:51 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1775363436727427072",
+          "name": "Your name",
+          "screen_name": "WangYi1127",
+          "description": "華文 AI 實務評測｜工具對比、可複用工作流、失敗案例與限制。給用 AI 工作的人看",
+          "followers_count": 22,
+          "friends_count": 19,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 1,
+          "reply_count": 0,
+          "quote_count": 0
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 272938,
+        "friends_count": 1797,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 4,
+        "reply_count": 10,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2127279709046141327",
+      "text": "“会用 AI”肯定不是被淘汰的理由，只是说技能容易被替代，品味难被替代。\n\n“品味”这个词说得有点滥了，一时想不到更合适的，先凑合用。\n\n以推文里的漫剧为例，技能是怎么写提示词稳住人物、怎么高效地按剧本生成视频、怎么快速剪辑；而品味则是知道什么是好的视频，看得出手头的成片和好视频差距在哪，进而知道怎么把它改好。\n\n写代码、画图、做视频、写作都是如此。很多 AI 技能，是在给还不成熟的模型打补丁。模型一升级，以前引以为傲的操作技巧，很快就会变成人人可用的默认功能。最近的视频剪辑就是很典型的例子。\n\n但品味不会因为模型升级就自动变好。就像写作，AI 能很轻易地写出一篇文章，甚至冒充真人在推文下评论，但它分辨不出自己身上的“AI 味”；而写作品味好的人，就算用 AI 生成初稿，也只需要做少量调整，就能改出一篇高质量的文章。\n\n放到我自己身上也是一样。哪怕用着当前市面最强的模型、懂再多提示词技巧，我依然做不好设计，做不出好的视频。因为在我看来 AI 生成的好像都挺好，或者隐约觉得哪里有点不对，却完全说不出不好在哪里，更不知道该让它怎么改。\n\n但写程序就完全不一样。我不需要借助任何 Skill 和提示词技巧，只需要简单的指令，就能指挥 AI 实现复杂的功能。因为我可以轻易看出 AI 方案的问题、结果的异常，并且清晰地指导它怎么去修正。\n\n同一个人，同样的模型，同样的提示词水平，结果差这么多，差的就是我在这两个领域的判断力。\n\n所以淘汰与否，跟“会不会用 AI”真没啥关系。如果护城河只是“比别人更懂怎么用 AI”，但是不能判断东西好不好、不知道该怎么改，那 AI 的默认水准就是你的上限。等模型一升级，大家做出来的都差不多，自然谁便宜用谁。",
+      "created_at": "Mon Nov 30 05:53:00 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127038546242633948",
+        "text": "最先被 AI 裁掉的，是最会用 AI 的那批人。\n\n杭州壹横壹竖，全员 All in AI，去年从真人短剧转做 AI 漫剧，第一部就在红果漫剧榜连霸八天第一，旗下一部剧播放量逼近 20 亿。三个月里，团队从 20 多人扩到 100 多人。\n\n今年 9 月，账算不过来了：当月进账 50 万，工资加算力花掉 100 多万。一个月后，只剩 30 多人。\n\n他们刚入行时，AI 视频工具很难伺候。每次只能抽出几秒画面，上一秒男主剑眉星目，转个头就换了张脸，衣服颜色都变了。团队只能死磕提示词，琢磨怎么稳住人物长相、怎么拆分镜、怎么后期补穿帮。\n\n这套硬啃出来的工作流，就是他们的护城河。\n\n然后视频模型更新了一个版本。以前要六七个动画师反复抽卡才搞定的镜头，现在一两个人点几下鼠标就出片。熬通宵摸出来的独门手艺，保质期不到半年。\n\n价格也随之大跌。据中新报道，精品漫剧的承制价从每分钟最高 1 万元砸到 500 元，走量的流水线报到 200 元一分钟。壹横壹竖想守 1500 元的精品价，可市场上到处是报 300 元的团队。对靠海量铺货赌爆款的平台来说，画面精细 20%，不值那 1200 块差价。\n\n报价成了白菜价，成本却没下降。AI 出片还是抽卡，穿帮、动作变形就得重抽，每抽一次都在烧算力。有制作公司负责人算过，光买算力 Token 就吃掉总成本的一半。\n\n省下来的画师工资，没变成利润，换了个名目交给了大模型公司。\n\n下游平台压价，上游模型公司按量收过路费，废片也照收。夹在中间的承制方，扩张越猛，死得越快。\n\n就算剧爆了，IP 是甲方的，用户是平台的，分账大头也是别人的。\n\n今年上半年全网冒出 22 万多部 AI 新剧，抖音端能摸到回本线的只有 1.3%。\n\n程序员被自己培养的 AI 裁掉，花了两三年。AI 漫剧这一轮，十几个月就走完了。\n\n“淘汰你的不是 AI，是比你更会用 AI 的人。”现在看，比别人早学会用 AI，顶多是一张限时体验卡。",
+        "created_at": "Sun Nov 29 13:54:42 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127038535698141184",
+            "url": "https://pbs.twimg.com/media/HYTCR1fa0AA5ghp.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "854718576539844608",
+          "name": "Mr. Ping",
+          "screen_name": "MrPingChecks",
+          "description": "Best sources only. Input ≫ Output.",
+          "followers_count": 11086,
+          "friends_count": 843,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 85,
+          "favorite_count": 347,
+          "reply_count": 50,
+          "quote_count": 32
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 272938,
+        "friends_count": 1797,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 10,
+        "favorite_count": 93,
+        "reply_count": 93,
+        "quote_count": 8
+      }
+    },
     {
       "id": "2127266074580426900",
       "text": "A classic 😂",
@@ -5346,6 +6462,430 @@
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2126945987440558537",
+      "text": "RT @EricLDaugh: 🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk w…",
+      "created_at": "Sun Nov 29 07:46:54 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2126672864682086581",
+        "text": "🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk was getting death threats for his work at DOGE\n\nIt all adds up now. \n\nELON AT TRUMP CABINET MEETING: \"The country will become de facto bankrupt...I'm taking a lot of flack, getting a LOT of death threats, by the way! If we don't do this, America will go bankrupt, that's why it has to be done.\"\n\n$0 DOLLARS for USAID-style BS especially while we are going bankrupt! @elonmusk 💯",
+        "created_at": "Sat Nov 28 13:41:37 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2126672237440696320",
+            "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "763094579491008512",
+          "name": "Eric Daugherty",
+          "screen_name": "EricLDaugh",
+          "description": "Chief Content Officer @RightLineNews @FLVoiceNews | Marylander-turned-Floridian | “Men must vote” - Charlie Kirk",
+          "followers_count": 1250570,
+          "friends_count": 2743,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1548,
+          "favorite_count": 5208,
+          "reply_count": 177,
+          "quote_count": 60
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1548,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2126945949939376288",
+      "text": "RT @XFreeze: Elon Musk literally took death threats to stop America going bankrupt\n\nFebruary 26, 2025, Trump's first Cabinet meeting\n\n\"If t…",
+      "created_at": "Sun Nov 29 07:46:45 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2126737395320287453",
+        "text": "Elon Musk literally took death threats to stop America going bankrupt\n\nFebruary 26, 2025, Trump's first Cabinet meeting\n\n\"If this continues, the country will become de facto bankrupt\"\n\n\"That's the reason I'm here and taking a lot of flak and getting a lot of death threats, by the way\"\n\n\"But if we don't do this, America will go bankrupt\"\n\n\"That's why it has to be done\"\n\nHe knew the backlash and did it anyway\n\nThey smeared him for asking where the money was going\n\nNow the USAID Files are sitting on the government's own website\n\nAuditors had already gone through $2.92 billion of your money\n\n• $50.6 million they couldn't even justify\n• 135 broken controls\n• 353 rule violations\n\nAnd they clawed back a pathetic $2.7 million\n\n105 UNRWA staff flagged over October 7 and Hamas's armed wing\n\nUS-funded equipment seized by the Houthis\n\nThis is what they called \"life-saving aid\"\n\nThis is what they screamed at Elon for touching\n\nHe took the death threats\nHe took the fire so the country would not go bankrupt\n\nAnd every file they release proves how right he was\n https://t.co/uht8EjLmsE",
+        "created_at": "Sat Nov 28 17:58:02 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2126672237440696320",
+            "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 443,
+          "favorite_count": 2506,
+          "reply_count": 221,
+          "quote_count": 30
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 443,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2126945287792975923",
+      "text": "True",
+      "created_at": "Sun Nov 29 07:44:07 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126805750383341795",
+        "text": "USAID money literally ended up in the hands of terrorists\n\nA White House fact sheet flagged spending connected to groups linked to designated terrorist organizations\n\n• $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector general opened an investigation\n• 380,000 kits worth $9.3 to $10.1 million diverted in Syria, aid that reached the Nusra Front, an al Qaeda affiliate\n• $1.1 million through EcoHealth Alliance for work with the Wuhan Institute of Virology\n• Hundreds of millions for irrigation, farm equipment and fertilizer in Afghanistan that ended up supporting poppy farming and heroin production, benefiting the Taliban\n\nYou have no idea how much worse it gets",
+        "created_at": "Sat Nov 28 22:29:39 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2126805738987421696",
+            "url": "https://pbs.twimg.com/media/HYPujSKbgAAM1F8.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1818311005698678784",
+          "name": "X Freeze",
+          "screen_name": "XFreeze",
+          "description": "try Grok Bot templates here https://t.co/17cPsDtzhk",
+          "followers_count": 303244,
+          "friends_count": 2134,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 369,
+          "favorite_count": 1043,
+          "reply_count": 85,
+          "quote_count": 52
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 2720,
+        "favorite_count": 9403,
+        "reply_count": 600,
+        "quote_count": 85
+      }
+    },
+    {
+      "id": "2126945169513578881",
+      "text": "RT @BasedMikeLee: USAID:\n\nIt did a few good things to hide a whole lot of horrible things.\n\nIt was a slush fund for the far left.",
+      "created_at": "Sun Nov 29 07:43:39 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2126925921701789953",
+        "text": "USAID:\n\nIt did a few good things to hide a whole lot of horrible things.\n\nIt was a slush fund for the far left.",
+        "created_at": "Sun Nov 29 06:27:10 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2126924681093554195",
+          "text": "Money-laundering",
+          "created_at": "Sun Nov 29 06:22:14 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "44196397",
+            "name": "Elon Musk",
+            "screen_name": "elonmusk",
+            "description": "https://t.co/ZdBx5WABYx",
+            "followers_count": 239432114,
+            "friends_count": 1429,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 21905,
+            "favorite_count": 99602,
+            "reply_count": 4929,
+            "quote_count": 1026
+          }
+        },
+        "user": {
+          "id": "1551266822460162051",
+          "name": "Mike Lee",
+          "screen_name": "BasedMikeLee",
+          "description": "Pass the SAVE America Act—now!",
+          "followers_count": 697420,
+          "friends_count": 4081,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1374,
+          "favorite_count": 12452,
+          "reply_count": 395,
+          "quote_count": 28
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1374,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2126932101731602540",
+      "text": "RT @BasedMikeLee: You can’t hate USAID enough",
+      "created_at": "Sun Nov 29 06:51:44 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2126925427797320053",
+        "text": "You can’t hate USAID enough",
+        "created_at": "Sun Nov 29 06:25:13 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2126783641045057543",
+          "text": "USAID, in conjunction with an Obama administration leftover CIA analyst, funded Trump's 2nd impeachment with YOUR taxpayer dollars through the OCCRP, whose head literally bragged about helping USAID change governments, through regime change operations in over 4 different countries.\n\nThe OCCRP, or \"Corruption Research Project Reporting Project,\" which teams up with numerous mainstream media outlets and was created with the rerouting of grant funding from the narcotics enforcement division through USAID that was essential to bringing Trump's 2nd impeachment in Decemeber of 2019.\n\nA CIA agent leftover by the Obama administration, which just happened to be the \"whistleblower,\" relied upon this fabricated information produced by the OCCRP in his initial complaint, the order of events transpired as follows:\n\n1. USAID Money funds NGOs\n2. Non-Profit News Organization Subs Out Operation\n3. News Organization Produces Fabricated Report\n4. CIA Agent Uses Fabricated Report In Trump Impeachment Memo\n\nThe OCCRP was created and funded by USAID and literally involved with domestic politics, which is strictly forbidden. Our intelligence agencies, and our foreign policy estanlishment is a big part of USAID, but USAID is not an economic development agency, it's really about establishing soft power, in an agressive way, primarily in regime change operations, which also involves election fraud.\n\nTrump's 2nd impeachment were regime change operations that the CIA and USAID had done numerous times abroad, but now being brought back home against President Donald Trump on U.S. soil.\n\nEvery conservative or person that was targeted that was in some way connected to Trump and part of slander and smear campaigns were ALL a part of regime change operations, even through social media by influencers and the mainstream media.",
+          "created_at": "Sat Nov 28 21:01:48 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2126783041943056385",
+              "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/1920x1080/ANHpFDLf_nA971dX.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1813198414722588672",
+            "name": "The SCIF",
+            "screen_name": "TheSCIF",
+            "description": "Digital Operator • Creator • Intelligence Researcher • 2A🇺🇲¹⁷⁷⁶ • Truth is the most effective weapon in a war of information filled with lies.",
+            "followers_count": 351231,
+            "friends_count": 135,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 3254,
+            "favorite_count": 6335,
+            "reply_count": 252,
+            "quote_count": 145
+          }
+        },
+        "user": {
+          "id": "1551266822460162051",
+          "name": "Mike Lee",
+          "screen_name": "BasedMikeLee",
+          "description": "Pass the SAVE America Act—now!",
+          "followers_count": 697420,
+          "friends_count": 4081,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4531,
+          "favorite_count": 13841,
+          "reply_count": 561,
+          "quote_count": 52
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 4531,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2126932015484432756",
+      "text": "USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine",
+      "created_at": "Sun Nov 29 06:51:23 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126284914949513677",
+        "text": "USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS:\n\n- $49.8M Ukraine \"Ukraine Responsive and Accountable Politics Program\"\n- $41.6M Libya \"Libya Elections and Civic Education Activity\"\n- $35.5M Ethiopia \"USAID/Ethiopia Elections and Political Process Program\"\n- $28.5M Jordan \"Coperative Agreement with Consortium For Elections & Political Process Strengthening for Jordan\"\n- $23.8M Belarus \"Increasing Political Participation in Belarus Activity\"\n- $23.1M Iraq \"Iraq Provincial Elections Activity (IPEA)\"\n- $21M Georgia \"Georgia Elections and Political Processes Support Activity\"\n- $20.2M Tunisia \"Political Transition Process\"\n- $18M Burma (Myanmar) \"Strengthening Elections and Political Transition (SEPT)\"\n- $17.9M Sudan \"Improving Electoral and Political Processes for Change in Sudan Program (IEPP-Sudan)\"\n- $17.1M Armenia \"Strengthening Electoral Processes and Political Accountability\"\n- $16.8M Bangladesh \"Strengthening Political Landscape (SPL) in Bangladesh\"\n- $16.6M Sri Lanka \"Inclusive Political Processes (IPP) Activity\"\n- $16.4M Global \"Democratic Elections and Political Processes (DEPP)\"\n- $14.5M Democratic Republic of the Congo \"DRC Electoral Integrity Activity\"\n- $14.2M Nigeria \"Consortium For Elections & Political Process Strengthening\"\n- $13.7M Nigeria \"Supporting Electoral Accountability & Transparency\"\n- $13.4M Bangladesh \"Amar Vote Amar Activity\"\n- $13.2M Tanzania \"Promoting Accountable and Inclusive Politics (PAIP)\"\n- $13.2M Moldova \"Moldova Inclusive and Participatory Political Processes (MIPPP)\"\n- $13.2M Mali \"EMERGE project (Empowering Malians through elections, reform and governance efforts)\"\n- $13.2M Venezuela \"National Assembly\"\n- $13.1M El Salvador \"Electoral Integrity and Political Party Strengthening\"\n- $12.5M Nepal \"Elections and Political Parties (Niti Sambad)\"\n- $11.5M Liberia \"Elections and Civic Education Support\"\n- $11.4M Serbia \"Political Process Strengthening Activity (PPSA)\"\n- $11M Cote d'Ivoire \"Political Transition and Inclusion\"\n- $11M Global \"DRG Elections and Political Transitions Global LWA (GEPT)\"\n- $10.1M Eastern Europe Region \"Regional Elections and Political Processes II\"\n- $10M Jordan \"Civic and Political Strengthening Activity\"\n- $9.7M Iraq \"Iraq Electoral Assistance Project - IEAP\"\n- $9.5M Guatemala \"Electoral Governance and Reform\"\n- $9.3M South Sudan \"Systems to Uphold the Credibility and Constitutionality of Elections in South Sudan (SUCCESS)\"\n- $9M Venezuela \"Transparent Electoral Processes\"\n- $8.2M Senegal \"Senegal Elections Assistance Project\"\n- $8.2M Kyrgyzstan \"Kyrgyzstan Political Processes Program Follow-on, TBD\"\n- $8.1M Jordan \"Political Competition and Consensus-Building\"\n- $7.9M Guinea \"Support for The Electoral Processess (STEP) in Guinea\"\n- $7.8M Zambia \"Political Participation and Leadership Activity\"\n- $7.7M Haiti \"Haiti Elections and Political Processes Activity\"\n- $6.5M Haiti \"Haiti Electoral Security and Support Program (HESSP)\"\n- $6.2M Democratic Republic of the Congo \"New Elections Observation Activity\"\n- $5.8M Bosnia and Herzegovina \"Supporting Political Pluralism and Good Governance Processes in BiH\"\n- $5.8M Venezuela \"Transparent Electoral Processes And Good Governance Promotion In Venezuela\"\n- $5.4M Nigeria \"The Electoral Empowerment of Civil Society Project\"\n- $5.4M Nigeria \"Electoral Reforms Project\"\n- $4.9M South Africa \"Promoting Civic Education and Participation in South Africa\"\n- and about 200 more programs\n\nUSAID was used as a weapon for regime change. That was its true purpose, not feeding the hungry",
+        "created_at": "Fri Nov 27 12:00:02 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2126232357086871552",
+            "url": "https://pbs.twimg.com/media/HYHlEEIawAAvjiC.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1099579684981944320",
+          "name": "Wall Street Apes",
+          "screen_name": "WallStreetApes",
+          "description": "We Are The Resistance. Unfiltered Breaking News | Followed By @elonmusk 𝕏 @joerogan 🎙️ @DonaldjTrumpJr 🇺🇸 @dbongino ⚖️ @RealAlexJones 🪬 @JamesOKeefeIII 🗞️",
+          "followers_count": 1449789,
+          "friends_count": 33646,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5748,
+          "favorite_count": 14812,
+          "reply_count": 820,
+          "quote_count": 706
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 12562,
+        "favorite_count": 45068,
+        "reply_count": 3444,
+        "quote_count": 894
+      }
+    },
+    {
+      "id": "2126931738324832577",
+      "text": "🎯",
+      "created_at": "Sun Nov 29 06:50:17 +0000 2026",
+      "lang": "art",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2126652909672681709",
+        "text": "The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine & food for starving peasants, when it was actually subversion, propaganda, and NGO money laundering. A lot of boomers and millennial types have been one-shotted by the brand name, alone. Now you can’t cut funding to this subversive CIA cutout without your liberal auntie thinking you’re a Nazi slapping food out of the mouths of starving children.",
+        "created_at": "Sat Nov 28 12:22:19 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "23395456",
+          "name": "Spencer Pratt",
+          "screen_name": "spencerpratt",
+          "description": "Defending America. Destroying communists.",
+          "followers_count": 1481469,
+          "friends_count": 1780,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 10980,
+          "favorite_count": 39335,
+          "reply_count": 773,
+          "quote_count": 295
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239432114,
+        "friends_count": 1429,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 3802,
+        "favorite_count": 24429,
+        "reply_count": 464,
+        "quote_count": 77
       }
     },
     {

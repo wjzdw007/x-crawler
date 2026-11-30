@@ -1,0 +1,306 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 272816,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261130",
+  "last_updated": "2026-11-30T05:50:48.167303",
+  "tweet_count": 6,
+  "tweets": [
+    {
+      "id": "2127192584267395428",
+      "text": "最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：\n\n1. 先分析这个 PR 或者 Issue 要解决什么问题\n\n2. 这个问题是不是值得解决？如果不值得就直接拒绝\n\n3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？\n\n4. 对照你的方案和 PR 的修改，评估 PR 和处理方案\n\nA) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并\n\nB) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main\n\nC) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动\n\n5. 要本地验证和给证据\n\n合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。",
+      "created_at": "Mon Nov 30 00:06:48 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2127189827934121984",
+          "url": "https://pbs.twimg.com/media/HYVL4M_WcAATYxE.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2127191977317830657",
+          "url": "https://pbs.twimg.com/media/HYVN1UEXEAETr_R.png"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 95,
+        "reply_count": 86,
+        "quote_count": 11
+      }
+    },
+    {
+      "id": "2127193382879637598",
+      "text": "RT @virushuo: 这个事情太离谱了。熟悉我的朋友都知道，我在长达一年半的时间内一直说claude不行，经常\"自作主张\"，而codex非常忠实。但大家都不太相信我这个说法，我也说不清细节就是直觉上看成果的时候觉得哪里不对。现在终于知道了，原来它是故意破坏的。我工作主要集…",
+      "created_at": "Mon Nov 30 00:09:58 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2126683697902481419",
+        "text": "这个事情太离谱了。熟悉我的朋友都知道，我在长达一年半的时间内一直说claude不行，经常\"自作主张\"，而codex非常忠实。但大家都不太相信我这个说法，我也说不清细节就是直觉上看成果的时候觉得哪里不对。现在终于知道了，原来它是故意破坏的。我工作主要集中在AI/ML/训练/密码学相关的事情，全是重灾区",
+        "created_at": "Sat Nov 28 14:24:40 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2126554343000387715",
+          "text": "https://t.co/NqkzXDuNGn",
+          "created_at": "Sat Nov 28 05:50:39 +0000 2026",
+          "lang": "zxx",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1947950774820196352",
+            "name": "动察Beating",
+            "screen_name": "BeatingOfficial",
+            "description": "关注 AI 如何改变社会、产业与生活｜律动 BlockBeats 旗下深度报道账号\n\nPowered by @BlockBeatsAsia",
+            "followers_count": 14229,
+            "friends_count": 0,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 65,
+            "favorite_count": 315,
+            "reply_count": 14,
+            "quote_count": 31
+          }
+        },
+        "user": {
+          "id": "49913",
+          "name": "virushuo",
+          "screen_name": "virushuo",
+          "description": "Back to the 2006.  Screeching voices of the minority.\n\nAuthor «Illustrated History of Programming»",
+          "followers_count": 63736,
+          "friends_count": 2749,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 118,
+          "favorite_count": 1038,
+          "reply_count": 68,
+          "quote_count": 13
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 118,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127234876529119588",
+      "text": "之前 Noah 的 Google 账号被封的事情已经解决了，Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n但这事引发的余波还是挺大的，每个人都担心使用 Antigravity 会导致自己 Google 账号被封，那可是不能承受的损失。\n\n结合网络检索与事件前因后果，把这事完整脉络梳理一下：\n\n在 Noah 发推之前，开发者社区其实已经积累了很强的安全感焦虑，主要由三股背景叠加：\n\n1. 年初“第三方套壳封禁潮”留下的阴影：2026 年 2 月前后，不少开发者使用 OpenClaw 等第三方 Agent 框架，通过逆向或借用 Antigravity / Gemini 订阅的 OAuth 凭证来跑高频自动化任务（相当于用固定月费订阅薅高额 API 算力）。Google 随后展开整治并更新了 Antigravity 附加服务条款（明确禁止未授权第三方工具借道 OAuth），当时社区就流传过“违规调用 AI 会不会连累主号”的担忧。\n\n2. 近期新模型与试用潮爆发：2026 年 11 月下旬，随着 Google 在智能体编程环境 Antigravity 中推出高性价比的 Gemini 4 Neon 等模型，外加订阅赠送试用（Gift Trial）机制的传播，大量开发者集中涌入测试。\n\n3. Google 账号的“单点故障”恐惧：对很多用户来说，被封掉 Claude 或 OpenAI 账号只是“换个工具写代码”；但一个 Google 主账号往往绑定了十余年的 Gmail 邮件、Google Photos 相册、Google Drive 文件、YouTube 乃至银行账单与各类两步验证。一旦整号被封，无异于“数字社会性死亡”。\n\n事件时间线（2026年11月28日 – 11月29日）\n\n1. 导火索：410 万浏览的“封号截图”（11月28日 下午5:08）\n\n云平台 Railway 的支持工程师 Noah（@itsnoahd） 近期一直在深度体验 Google DeepMind 的模型与 Antigravity，并与官方团队保持产品反馈交流。\n\n当天他在尝试准备使用相关服务、触发身份验证提示的过程中，整个 Google 账号突然被直接停用。他在 X 上晒出截图并配文 *\"Sigh… my google account got banned.\"* ，系统提示该账号疑似“由计算机程序或机器人（bot）创建，或与多个违规账号关联”。\n\n2. 舆论引爆：全网恐慌“用 Antigravity 会封 Gmail”（11月28日晚 – 29日凌晨）\n\n由于 Noah 平时高度活跃于 AI 编程讨论，外界自然将两者直接画上等号：“正常用 Antigravity 写代码，竟然会触发 Bot 风控并把整个 Google 账号封死？”\n\n- 推文迅速突破 410 万次浏览，冲上 Hacker News 热榜。\n- 包括《The Pragmatic Engineer》作者 Gergely Orosz 在内的多位科技圈知名博主转发表示震惊，直言自己的个人 Google 账号绑定了房贷、银行和公司业务，“在有明确保障和申诉兜底之前，绝对不敢拿个人主账号去碰 Google 的 AI 开发工具”。\n\n3. 内部排查与真相还原（11月29日 上午9:35）\n\n舆论发酵后，Google AI Studio / Gemini API 负责人 Logan Kilpatrick（@OfficialLoganK） 与 Google DeepMind 负责 Antigravity 的 Varun Mohan（@_mohansolo） 迅速介入核查。随后 Noah 发出第二条长推文还原真相：\n\n- 真正死因：被封的并不是他的主力日常号，而是一个闲置了很久没用的旧小号（休眠账号）。他在重新启用这个休眠账号的同时，立刻在上面兑换激活了一份别人赠送的免费试用期（gifted trial period）。\n- 风控逻辑：“长期休眠账号突然苏醒 + 立即兑换免费试用权益”是典型的黑产盗号或批量薅羊毛特征，瞬间命中了 Google 账户底层的反欺诈风控信号，导致整号被自动锁死。\n- 核心澄清：此事与 Antigravity 或 Gemini 的使用完全无关。同时 Noah 也点出了舆论最关心的问题：他因为认识内部团队得以快速解封，但希望借此推动 Google 解决普通用户在遭遇误封时“申诉无门”的困境。\n\n4. 官方罕见下场定调与机制改革（11月29日晚 @NewsFromGoogle）\n\n即便当事人已澄清是“休眠号+试用券”引发的乌龙，但大众对于“万一被误判怎么自救”以及“AI 违规到底会不会连坐全家桶”的疑虑依然存在。于是 Google 官方公关账号 @NewsFromGoogle 发布了第三条长文回应，给出了四颗关键“定心丸”：\n\n1). 定性误报：正式承认 @itsnoahd 的临时封禁是反盗号/防滥用自动化系统触发的罕见误判，与 AI 使用毫无关系。\n\n2). 划清“服务隔离”红线（最核心承诺）：官方首次白纸黑字明确，即便用户真的违反了 Antigravity 或 Gemini 的禁止使用政策，Google 的标准做法是“先警告，再单独停用该项 AI 服务的权限”，绝不会影响 Gmail、Photos、Drive 等 Google 账号其他服务的使用。\n\n3). 承诺数据安全：账号被临时锁定时，邮件、照片和文件绝不会被删除，通过验证或申诉后即可完整恢复。\n\n4). 次日上线改进：针对“误伤后人工申诉慢”的痛点，宣布从次日（11月30日）起大幅扩大短信验证（SMS Verification）的覆盖范围，让更多触发异常风控的临时冻结能由用户自己收个短信就直接解封，而不必走漫长的人工申诉通道。\n\n一句话总结：\nNoah 个人的封号虽是一场“休眠小号兑换试用券”撞上反欺诈规则的巧合乌龙，但这场虚惊确实戳中了中心化数字身份的软肋，并最终倒逼 Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n不过经此一役，社区里仍有不少开发者建议将“个人生活主号”与“折腾实验性工具的开发号”分开，作为日常习惯上的双保险。",
+      "created_at": "Mon Nov 30 02:54:51 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127222026578563134",
+        "text": "Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\n\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\n\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\n\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\n\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\n\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur.\n- We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow.\n\nIt’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back.\n\nKeeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.",
+        "created_at": "Mon Nov 30 02:03:47 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "913521757100769280",
+          "name": "News from Google",
+          "screen_name": "NewsFromGoogle",
+          "description": "Official source for the latest news and updates from across Google and Alphabet.",
+          "followers_count": 149501,
+          "friends_count": 480,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 897,
+          "favorite_count": 7958,
+          "reply_count": 845,
+          "quote_count": 533
+        }
+      },
+      "stats": {
+        "retweet_count": 18,
+        "favorite_count": 193,
+        "reply_count": 82,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2127238226007970242",
+      "text": "Manus 的 PPT 是用图片生成的，好处就是美观，缺点是会依赖于模板，并且模板有限，看多了会审美疲劳，另外就是编辑起来不方便——哪怕修改一次字也要重新生成整张图片。\n\n现在主流还是用 HTML Slides，前沿模型对于 HTML 的生成训练的极好，做出来的网页 PPT 都挺好看，HTML 优势是灵活，风格多样化，不必依赖于模板，可以衍生出无数的风格，编辑容易，还可以导出为各种可编辑的格式。",
+      "created_at": "Mon Nov 30 03:08:09 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127227392334987407",
+        "text": "Manus现在做PPT怎么说呢，丑就一个字",
+        "created_at": "Mon Nov 30 02:25:06 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1464631743831547911",
+          "name": "大罗SEO",
+          "screen_name": "daluoseo",
+          "description": "出海 Growth Marketing / SEO专家 | 提供SEO咨询，优化服务以及高权重外链 |  油管: 大罗SEO\nPartner @ HashMatrix",
+          "followers_count": 12277,
+          "friends_count": 1404,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 1,
+          "reply_count": 3,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 46,
+        "reply_count": 59,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2127240297037894024",
+      "text": "RT @bojie_li: 两个月没有更新了，《深入理解 AI Agent》发布 3.0 版本了！\n\n- 重写了各章节的大部分内容，消除了一些 AI 味，把综述式的文风改成了教学式的，更容易理解\n- 新增 Jev 类决策模型在事件过滤、工具安全判断、评测 rubric、RAG…",
+      "created_at": "Mon Nov 30 03:16:23 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2124530971710308709",
+        "text": "两个月没有更新了，《深入理解 AI Agent》发布 3.0 版本了！\n\n- 重写了各章节的大部分内容，消除了一些 AI 味，把综述式的文风改成了教学式的，更容易理解\n- 新增 Jev 类决策模型在事件过滤、工具安全判断、评测 rubric、RAG 筛选、多模态信息稀疏化等方面的应用\n- 新增 Meta Muse、Pine、dsh superagent 等 personal agent 的办事逻辑\n- 新增 Multica、LobeHub 等办公 agent\n- 新增 Anthropic 证明黎曼猜想、OpenAI 证明千禧年问题等科研 agent\n- 修订语音交互部分，纳入一些最新的工作\n- 重绘书中大量插图\n- 新增社区翻译的蒙古语版本\n- 合入社区的 30+ PR，解决 20+ issues",
+        "created_at": "Sun Nov 22 15:50:30 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2077318200543551502",
+          "text": "去年 8-10 月在图灵讲的《AI Agent 实战营》课程，终于整理成书啦，在 GitHub 开源发布了。《深入理解 AI Agent：设计原理与工程实践》欢迎大家下载传播 PDF，欢迎大家提意见、提 issue！\nhttps://t.co/6VBSv9Mete\n全书围绕核心公式 Agent = LLM + 上下文 + 工具 展开，十章内容如下：\n- 第 1 章 · Agent 基础知识：从\"模型即 Agent\"的新范式出发，建立 Agent = LLM + 上下文 + 工具 的核心公式，并引入 Harness 工程——模型之外的一切工程能力，才是真正的竞争力所在。\n- 第 2 章 · 上下文工程：上下文决定 Agent 的能力上限。深入大模型 API 的上下文结构、KV Cache 友好设计、提示工程、动态提示词与 Agent Skills、状态栏元信息，以及上下文压缩策略。\n- 第 3 章 · 用户记忆和知识库：让 Agent 跨会话记住用户、并接入外部知识。涵盖用户记忆系统、RAG 基础管道，以及超越扁平文本的知识组织与检索（结构化索引、知识图谱等）。\n- 第 4 章 · 工具：工具是 Agent 的双手。讲工具分类与通用设计原则、MCP 协议与工具选择的挑战、感知/执行/协作三类工具，以及事件驱动的异步 Agent。\n- 第 5 章 · Coding Agent 与代码生成：代码是\"能创造新工具的工具\"，是通用 Agent 的元能力。以生产级 Coding Agent 为例，展示这一最强通用工具的完整实现。\n- 第 6 章 · Agent 的评估：把 Agent 的表现变成可比较的信号。从评估环境、数据集设计、指标体系，到统计显著性、可观测性、评估驱动选型，直至生产级内部评估与仿真环境。\n- 第 7 章 · 模型后训练：预训练、SFT、RL 三阶段全景。何时选 SFT、何时选 RL，RLHF、算法比较、数据与环境，以及让模型学会工具调用、提升样本效率的前沿探索。\n- 第 8 章 · Agent 的自我进化：不改权重也能成长。三种学习范式，从经验中学习、主动工具发现，到\"从工具使用者到工具创造者\"，让 Agent 从\"聪明\"走向\"熟练\"。\n- 第 9 章 · 多模态与实时交互：把感知与行动从文本扩展到语音、GUI 与物理世界。语音三范式（级联/端到端全模态/全双工）、流式语音感知与合成、Computer Use 与机器人操作。\n- 第 10 章 · 多 Agent 协作：群体的智能可以高于个体。多 Agent 分类框架、何时真正优于单 Agent、共享与不共享上下文的协作、失败模式，以及涌现的\"Agent 社会\"。\nRepo: https://t.co/6VBSv9Mete",
+          "created_at": "Wed Jul 15 09:03:48 +0000 2026",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2077318136731435008",
+              "url": "https://pbs.twimg.com/media/HNQd1tlagAA9QtI.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1479100058",
+            "name": "Bojie Li",
+            "screen_name": "bojie_li",
+            "description": "Independent Researcher. Interactive Agent Systems.",
+            "followers_count": 18846,
+            "friends_count": 938,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 368,
+            "favorite_count": 1301,
+            "reply_count": 51,
+            "quote_count": 15
+          }
+        },
+        "user": {
+          "id": "1479100058",
+          "name": "Bojie Li",
+          "screen_name": "bojie_li",
+          "description": "Independent Researcher. Interactive Agent Systems.",
+          "followers_count": 18846,
+          "friends_count": 938,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 314,
+          "favorite_count": 1805,
+          "reply_count": 62,
+          "quote_count": 15
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 314,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127243780621479966",
+      "text": "Manus 画 PPT 的 Prompt 挺值得学习的 \nhttps://t.co/Rh9Dtf857O",
+      "created_at": "Mon Nov 30 03:30:14 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2105775463624810788",
+        "text": "今天在测试 Manus 时学到一个提示词技巧，就是画图的时候，不用提示词控制样式风格，而是直接给参考图，并且参考图中包含颜色、字体示范、宣纸纤维、墨迹边缘、水痕、远山、印章与留白规则等等\n\n这样出图的稳定性会更高，内容提示词也可以很简单。\n\n图1: 参考图\n\n图2 content_prompt ：\n> 标题‘茶与慢生活’，副标题‘留一点时间，给一杯茶’。设计需遵循参考图中的风格：安静、内敛、侘寂，使用水墨极简风格和水墨留白，背景为宣纸纹理。文字应居中、清晰。\n\n图3 content_prompt：\n> 标题‘把日常慢下来’。内容：‘温杯：先感受器物的温度’、‘闻香：留意茶叶与水的气息’、‘品饮：小口饮茶，短暂停留’。设计需遵循第一页和参考图中的风格：安静、内敛、水墨极简风格，使用少量水墨元素（如远山、茶具水痕等）在留白区域点缀，背景为宣纸纹理。文字排版应体现层次感和留白。\n\n--- 图2 完整提示词 ---\n\nCreate a professional presentation slide with the following content:\n\n标题‘茶与慢生活’，副标题‘留一点时间，给一杯茶’。设计需遵循参考图中的风格：安静、内敛、侘寂，使用水墨极简风格和水墨留白，背景为宣纸纹理。文字应居中、清晰。\n\nHierarchy & Layout Guidance:\n- Lead with the most important narrative element (headline / metric) and follow with supporting copy in clear sections\n- Any charts should reflect real data provided in the content prompt and stay faithful to the described sources\n- Arrange imagery and copy so the viewer can scan left-to-right or top-to-bottom; avoid vertical stacking of charts/images\n\nVisual Direction:\n- Professional and clean\n- Follow the style of the previous slide image (if provided) for visual continuity\n\nRequirements:\n- Professional presentation layout with clear visual hierarchy\n- Text must be clearly readable with appropriate contrast against the background\n- Include title area and content area as appropriate\n- Maintain consistent style suitable for a professional presentation\n- High quality, publication-ready visual design\n- All text should be sharp and legible\n- Keep all essential text comfortably inside the frame; avoid placing text at the very edges\n- Balance visual elements with whitespace so the slide feels clean and not cluttered",
+        "created_at": "Thu Oct 01 21:42:48 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2105774294261194752",
+            "url": "https://pbs.twimg.com/media/HTk2kFKWYAAsnb3.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2105775419614011392",
+            "url": "https://pbs.twimg.com/media/HTk3llbXoAAY7Vm.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2105775444934983680",
+            "url": "https://pbs.twimg.com/media/HTk3nDwXAAAk65U.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 272816,
+          "friends_count": 1797,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 22,
+          "favorite_count": 151,
+          "reply_count": 21,
+          "quote_count": 5
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 6,
+        "reply_count": 5,
+        "quote_count": 1
+      }
+    }
+  ]
+}

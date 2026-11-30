@@ -1,0 +1,14 @@
+{
+  "summary_type": "user_daily",
+  "generation_time": "2026-11-30T09:29:44.645619",
+  "tweet_count": 12,
+  "summary": "**dotey 2026年11月29日分享内容分析**\n数据日期：2026年11月29日（20261129）\n\n**新工具/技术**\n- Verre-26B-A3B-Preview-1129：Moeru AI 基于 Inkling 2 Mini 后训练的开源聊天模型，重点去掉客服腔、说教和免责声明；67MB LoRA 只调注意力层，14GB GGUF 量化版可本地跑，Apache 2.0 可商用。\n- Kandinsky ImageSR 2.0：Kandinsky Lab 开源图像超分/修复模型，支持 2×/4× 放大；dotey 本地实测效果不错，但 8.1GB 模型、约 16GB 显存，资源消耗偏高。\n\n**核心观点/方法论**\n- dotey 长推梳理 Numberphile 对 James Maynard 的访谈：AI 证明黎曼猜想只留 Lean 形式化验证代码、没有人类可读论文，戏剧性在于“答案先到，理解后到”。\n- 访谈强调 AI 展现“数学品味”：不仅证明黎曼猜想，还给出韦伊猜想的更简洁新证明；若成立，说明 AI 能另辟蹊径，而非只是暴力穷举。\n- 证明之后核心瓶颈转向“人类理解”：形式化验证只解决真伪，数学的灵魂是结构与原因；AI 给地图，理解地形仍无法外包。\n- Maynard 式学习方法：用 AI 建立直觉、看特例，但必须主动停下来自己推演；亲自撞墙、失败，才能理解为什么选 A 不选 B。\n- Agent 体系可抽象为 Loop 叠加：Agent=Loop(Model,Harness,Context)，Super-Agent 把 Agents 放进 Context；每加一层 Loop，Context Management 都不能损害表现。\n- 专业能力可能成为认知障碍：Shelly 转推指出技术人员爱在给定约束下求最优，生意人先改约束本身；AI 只是变量之一，别用先进技术解决别人便宜办法已解决的问题。\n- 中文高质量内容稀缺：NoaX 转推认为中文 X 充斥 AI slop，认真的人更应用母语写高信息密度内容，否则社区只剩机器人和低质流量。\n\n**实践经验/案例**\n- Verre 的取舍：小 LoRA 保留底座知识、视觉和长上下文，换模型名即可接入原程序；适合角色扮演、陪聊、写作，但预览版缺第三方评测，去掉免责声明后的安全表现也未公布。\n- 图像放大实测：Kandinsky ImageSR 2.0 适合修复清晰度、发丝和纹理，但高度模糊的小字与五官会被 AI 推断偏移；本地部署要权衡显存。\n- 行业观察：Will DePue 爆料 OpenAI 与 Anthropic 人员流动频繁、文化差异被外界高估，Anthropic 使命/EA 氛围更浓，OpenAI 更趋大厂化；招聘偏好说法争议大，宜当八卦线索而非结论。\n- 生活花絮：dotey 分享浣熊在自家楼上安家，可爱滤镜破碎，是当日技术内容之外少有的轻松一条。",
+  "metadata": {
+    "original_tweets": 7,
+    "retweets": 5,
+    "media_tweets": 2,
+    "data_hash": "752787a0",
+    "data_date": "20261129",
+    "user": "dotey"
+  }
+}

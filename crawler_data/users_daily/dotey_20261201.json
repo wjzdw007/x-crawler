@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 273063,
+    "followers_count": 273284,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261201",
-  "last_updated": "2026-12-01T09:14:02.941427",
-  "tweet_count": 13,
+  "last_updated": "2026-12-02T07:30:27.294921",
+  "tweet_count": 23,
   "tweets": [
     {
       "id": "2127577199528354261",
@@ -616,6 +616,503 @@
       "quoted": null,
       "stats": {
         "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127694846206861746",
+      "text": "让 Claude Code 写后端、Codex 写前端，它俩互不认识，中间没有管道。Erwin 最近拆解了 T3 Code 和 Orca 两个开源编排工具，这期按他的思路，把多 Agent 编排器盖成四层楼来讲：\n\n1. 模型怎么知道能叫队友（MCP 还是命令行加 Skill）\n2. 队友之间怎么传话（调函数还是信箱）\n3. 程序崩了怎么办（事务性发件箱和派单号）\n4. 换模型会不会失忆（总账加书签，只补缺的几轮）。\n\n每一层都没有标准答案，只有取舍；看懂这些取舍，就知道这类工具在后台替你操心什么。\n\n资料来源：\n- Erwin《How to Build a Multi-Agent Orchestrator from Scratch》",
+      "created_at": "Tue Dec 01 09:22:36 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2127694473148653568",
+          "url": "https://video.twimg.com/amplify_video/2127694473148653568/vid/avc1/1920x1080/0B2w6fQlSF5F8bqb.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2127694494636093440",
+          "url": "https://video.twimg.com/amplify_video/2127694494636093440/vid/avc1/1920x1080/XsQrtaJ9TNYsrGEJ.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2127418399672463751",
+        "text": "Maybe you find T3, Orca, and Paseo useful, but have you ever think about how they actually work? \n\nMost people don't even understand the difference between a harness and orchestration tools, but I plan to teach you build your own productivity from scratch. https://t.co/exkPDk1QMO",
+        "created_at": "Mon Nov 30 15:04:06 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1679059779216633856",
+          "name": "Erwin",
+          "screen_name": "ErwinWu000",
+          "description": "Engineer (ex-Alibaba, Shopee) & HCI PhD\nBuilding https://t.co/vIXs3fo2aL\nWriting deep dives on agent workflows, system design & human-AI interaction.",
+          "followers_count": 2992,
+          "friends_count": 453,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 339,
+          "favorite_count": 2417,
+          "reply_count": 83,
+          "quote_count": 55
+        }
+      },
+      "stats": {
+        "retweet_count": 76,
+        "favorite_count": 435,
+        "reply_count": 112,
+        "quote_count": 12
+      }
+    },
+    {
+      "id": "2127707569024295215",
+      "text": "RT @lifesinger: 个人数据很可能没那么重要。\n\n曾经在阿里期间，积攒了大量工作数据。后来去字节，一篇文档都没有带走。无档一身轻。\n\n两年前从字节出来，因为熟知飞书的安全策略，也选择了轻轻起身，不带走一片云彩。\n\n再回看自己用过的电脑、手机，几乎都是每次换新，真的重…",
+      "created_at": "Tue Dec 01 10:13:10 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127705607700664686",
+        "text": "个人数据很可能没那么重要。\n\n曾经在阿里期间，积攒了大量工作数据。后来去字节，一篇文档都没有带走。无档一身轻。\n\n两年前从字节出来，因为熟知飞书的安全策略，也选择了轻轻起身，不带走一片云彩。\n\n再回看自己用过的电脑、手机，几乎都是每次换新，真的重来。账号在，能重新登录就行。\n\n最近打开红果，字节给我推荐了不少穿越剧。大量穿越的基础，是只过去肉身和少量资源。如果上下文全带过去，可能就没有爽感了。\n\n人最重要的上下文，是肉身。\n真正稀缺的，依旧是好产品。",
+        "created_at": "Tue Dec 01 10:05:22 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127649137634021661",
+          "text": "今天和几个朋友谈个人 Agent（PA，Personal Agent），其中一个话题是：如果希望寻找新的 PA 产品机会，有哪些要素要考虑？\n\n我是这么看的：如果说我们往后看 5 年、10 年甚至更久，那时候的个人 Agent 是什么样子？\n\n最理想的个人 Agent 就是钢铁侠的贾维斯那样的 AI 助理：聪明、能力强、值得信任、以及有你所有的数据。\n\n如果换一个说法，就是：Harness（含模型）、工具和个人数据（含记忆）。\n\n但是当今现状呢？\n\n其实模型已经够聪明了，Harness 也比较成熟了。\n\n工具还是传统软件给 Agent 用，不过现在有 MPC、cli 和 Computer Use，也凑合够用\n\n最大的问题是在数据端，我们的个人数据在一个个孤岛上，自己的数据都不能做主，Google 账号被封的话你的邮件、照片、文件都没了；你的微信账号的数据只能在微信内访问。明明是你自己的数据，但是你却不能自己做主。\n\n回头看新的 PA 产品机会，做 Harness 就没太有必要了，很难做的过各大 AI 厂商；\n\n最大的机会是怎么把个人的数据都汇总起来给 Agent 用，只是太难太难太难；\n\n差一点的机会，就是垂直领域给 Agent 做软件了，以前的软件都是给人用的，为了照顾绝大部分用户，功能是取最大公约数，都是 GUI 图形界面，但是未来的软件，不再需要那么多复杂的功能，只要给 Agent 用，给人验收，这里面还有一个短暂的时间窗口。\n\n但做软件竞争太激烈了，人人 Vibe Coding 的年代，你有个好的创意马上就被抄过去了，都不需要大厂来抄。\n\n所以说到底我也没啥好的建议，不过这是个很好的话题，所以发上来抛砖引玉，也许能有一些不错的洞见。",
+          "created_at": "Tue Dec 01 06:20:58 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "3178231",
+            "name": "宝玉",
+            "screen_name": "dotey",
+            "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+            "followers_count": 273284,
+            "friends_count": 1805,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 20,
+            "favorite_count": 194,
+            "reply_count": 105,
+            "quote_count": 29
+          }
+        },
+        "user": {
+          "id": "16681326",
+          "name": "Frank Wang 玉伯",
+          "screen_name": "lifesinger",
+          "description": "I am curious and honest",
+          "followers_count": 50841,
+          "friends_count": 1418,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 27,
+          "favorite_count": 304,
+          "reply_count": 70,
+          "quote_count": 11
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 27,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127818243327029532",
+      "text": "这种 Explainer 视频的制作流程我主要是用 BaoCut  或者 OpenArtifact，配音 Gemini TTS，模型 Gemini Neon 和 Opus 5.5 、Sonnet 5.5 都可以，相对 Opus 5.5 效果最好，但 Neon 便宜些。\n\nBaoCut：https://t.co/DGhPge0Jyb\nOpen Artifact：https://t.co/ohJKvfxcXQ\n\nhttps://t.co/LBJRm9g1DY https://t.co/GYdPCJs3n9",
+      "created_at": "Tue Dec 01 17:32:56 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2127817454931910658",
+          "url": "https://pbs.twimg.com/media/HYeGs5wXoAI2JPI.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2127732583840780779",
+        "text": "@dotey 宝玉老师，方便分享一下这个视频制作的工作流吗，感觉效果很好！",
+        "created_at": "Tue Dec 01 11:52:34 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "53587558",
+          "name": "Lu Zhang",
+          "screen_name": "luzhang92",
+          "description": "🏗️ Builder | 🏋️ Lifter | 📈Trader",
+          "followers_count": 81,
+          "friends_count": 1698,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 0,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 7,
+        "reply_count": 2,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2127822161507459184",
+      "text": "一晚上 24 个新 PR，我这就算用 AI 辅助 Review 也 Review 不过来呀，先临时关了 PR 功能，大部分时候基于 Issue 自己实现还简单一点。 https://t.co/LTxlm4THpz",
+      "created_at": "Tue Dec 01 17:48:30 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2127821753187463168",
+          "url": "https://pbs.twimg.com/media/HYeKnGAWcAAu98q.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2127192584267395428",
+        "text": "最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：\n\n1. 先分析这个 PR 或者 Issue 要解决什么问题\n\n2. 这个问题是不是值得解决？如果不值得就直接拒绝\n\n3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？\n\n4. 对照你的方案和 PR 的修改，评估 PR 和处理方案\n\nA) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并\n\nB) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main\n\nC) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动\n\n5. 要本地验证和给证据\n\n合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。",
+        "created_at": "Mon Nov 30 00:06:48 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127189827934121984",
+            "url": "https://pbs.twimg.com/media/HYVL4M_WcAATYxE.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2127191977317830657",
+            "url": "https://pbs.twimg.com/media/HYVN1UEXEAETr_R.png"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 273284,
+          "friends_count": 1805,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 18,
+          "favorite_count": 151,
+          "reply_count": 111,
+          "quote_count": 14
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 29,
+        "reply_count": 31,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127838171966681525",
+      "text": "RT @9hills: 百度发布的 Unlimit-SVG 模型的 Demo 访问人数太多，于是用 Gemini 会员送的 Colab 上弄了一个。\n\n本地部署 colab-cli，然后 colab new -s l4 --gpu l4，然后告诉 Agent：\n【使用  htt…",
+      "created_at": "Tue Dec 01 18:52:08 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127725226247225590",
+        "text": "百度发布的 Unlimit-SVG 模型的 Demo 访问人数太多，于是用 Gemini 会员送的 Colab 上弄了一个。\n\n本地部署 colab-cli，然后 colab new -s l4 --gpu l4，然后告诉 Agent：\n【使用  https://t.co/zjKDXD2Vm7  技能在 colab l4 session上部署Unlimit-SVG模型，访问码为 123456】\n\n效果如下，做了个动态绘制挺有意思。",
+        "created_at": "Tue Dec 01 11:23:19 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2127723014569721856",
+            "url": "https://video.twimg.com/amplify_video/2127723014569721856/vid/avc1/3070x2070/IV59pHgFoFZFQ1B3.mp4?tag=29",
+            "bitrate": 25128000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "116355740",
+          "name": "九原客",
+          "screen_name": "9hills",
+          "description": "喜欢一切美好的事物。目前聚焦在大模型领域。",
+          "followers_count": 29101,
+          "friends_count": 1185,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 22,
+          "favorite_count": 151,
+          "reply_count": 16,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127850035110912220",
+      "text": "最近从工业聚的推文中学习到很多，这篇也是深刻的洞见： AI 做简单小事经常犯蠢，但你越敢把复杂完整的大任务交给它，它反而越靠谱。\n\n我们常听到说用 Agent 要 be more ambitious，意思就是你要野心大一点、目标定高一点。咋一听很玄乎，但你甭管它是不是有道理，真照着做，发现还真是那么回事。\n\n看一个日常常见的场景，两个同事：\n\n一个资深开发者，平时只放心让 Agent 做一些简单的工作，还要反复校验才放心，因为在他看来 AI 经常犯一些小错误，不放心让 Agent 做复杂的任务；\n\n一个是初级开发者，平时直接把一个需求完整的扔给 Agent 去，让 Agent 一次性把一个复杂任务完成，在他看来，虽然 AI 会犯一些小错误，但是它在做一个完整需求时，会自己去校验，只要目标清晰，总能通过纠错完成目标。\n\n第一种也许质量更高，但用起来会比较累，产出比较低；第二种产出会更高，如果提供了合理的外部反馈闭环，质量也不见得会低。\n\n为社么会产生这样的差别？\n\n如果把写代码换成拼图的场景：如果你把一幅巨型拼图每次只抽几块碎片扔给 AI，问它“这几块怎么拼”，一旦它看走眼拼错了，除了你没人能发现。\n\n但如果你把整张原图和所有碎片一起交给它，情况就彻底变了，哪怕它在某个角落拼错了一小块，等拼到旁边时就会发现拼不进去，再抬头对照整张大图，它自己就能把错的那块拆下来重拼。\n\n人类犯错是阶梯式的，四则混合运算都没算不好的人解不出微积分；但 AI 的犯错概率从易到难几乎是平铺的。单拎出任何一个小步骤，AI 犯傻的概率确实没变；可一旦放进复杂长程的大目标里，上下游拆解出的无数小步骤就咬合成了一张自动纠错网。\n\n顶层目标一直在给底层动作校对方向，只要 AI 没有在“大方向”和“小细节”上同时犯浑，前一步的低级失误就会在下一步跑不通时自动暴露、自动修补，最终成事的概率反而成倍增加。\n\n不过这里还是要说一个“但是”，这篇文章的结论在前沿 Agent 工程中完全成立，“但是”落地时有一个不可省略的工程前提：外部反馈闭环（Harness / 校验环境）。\n\n如果只是让纯文本 LLM“空想”一个长程任务而没有任何锚点，误差依然可能累积。\n\n“大问题指导和纠偏小问题”真正生效的条件是：\n\n1. 战略勤奋到位：人类给出的“大问题”目标足够清晰、可证伪、有明确的成功判据（Specs / 验收测试），光靠一句含糊的口号是没用的。\n\n2. 环境有客观反馈：编译器报错、测试用例、类型检查、运行日志等工具信号，配合顶层目标一起构成自纠回路。",
+      "created_at": "Tue Dec 01 19:39:16 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127784797519139119",
+        "text": "个人或企业在 AI/Agent 实践上走偏，常常来自一个根深蒂固的误解——认为 LLM 的犯错分布和人类的犯错分布相似。\n\n对人类来说，简单/基础的问题里错误率低，复杂/艰深的问题里错误率高；这是一个不均匀、非对称的错误分布。\n\n然而 LLM 的错误率，从简单到复杂，从基础到艰深的光谱里，分布得比人类的更加均匀和对称。\n\n我常常听到埋怨 AI/Agent 在多么简单的问题都答错/犯错，因此感到失望的声音。\n\n特别是在团队里推行软件工厂/循环工程时，团队成员很容易在看到几个低级问题后，就认为不靠谱、东西不可用，不愿投入。\n\n这种认知带来非常严重的后果——\n\n因为不信任和不理解，导致在使用 AI 上过于保守，不敢问大问题、复杂问题、难的问题、长程的问题，或者只是在问，而没想着让 AI 据此去行动。\n\n如此难以充分发挥 AI 的潜能，在中小问题的局部纠缠中，耗费大量时间，甚至以为小问题里自己精心守护可以保质保量，往往结果是低效率、中庸质量。\n\n复杂、艰深而长程的目标和任务，其实是高质量和高效率的 AI 的催化剂，是成功使用 AI 的关键钥匙。\n\n因为任务之间是有关联关系的，长程任务在执行阶段必然被分解、派生出诸多小问题，分阶段推进。但这些小问题不是人类提出和处理的，是 AI 的内部过程。\n\nAI 在小问题/大问题的错误率相近，大问题对小问题有指导和校验作用；在这个框架下，只有 AI 在大问题/小问题里同时犯错的时候，错误才难以挽回和自纠；因此长程任务框架下，小问题的犯错率即便不变，纠错率会上升。\n\n这就是前沿 AI 实践的成功秘诀所在，不是 AI 拥有多神奇的力量，而是大目标跟其派生多个小目标所组成的行动框架，拥有更强的自纠和容错能力，比孤立推进小目标的反脆弱性更好。\n\n这个性质在人类协作中同样存在，高层正确的战略决策提供的行动框架，让执行层落实时在更少犯错、更多纠错，更能获得成功。\n\n在小问题里战术上勤奋，在大问题里战略上懒惰——低效模式。\n\n在小问题里战术上懒惰，在大问题里战略上勤奋——高效模式。",
+        "created_at": "Tue Dec 01 15:20:02 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2127784105245114370",
+            "url": "https://pbs.twimg.com/media/HYdoXsfbgAI3XIv.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2127784307787956224",
+            "url": "https://pbs.twimg.com/media/HYdojfBaAAAfHQO.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2127784444815904768",
+            "url": "https://pbs.twimg.com/media/HYdordfakAAZz88.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "917636957861056513",
+          "name": "工业聚",
+          "screen_name": "guyingjie129",
+          "description": "AI/Agent Full-stack developer。Author of koka-ts, remesh-js, farrow-js, react-lite and react-imvc.",
+          "followers_count": 2808,
+          "friends_count": 1177,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 15,
+          "favorite_count": 122,
+          "reply_count": 7,
+          "quote_count": 5
+        }
+      },
+      "stats": {
+        "retweet_count": 51,
+        "favorite_count": 342,
+        "reply_count": 65,
+        "quote_count": 10
+      }
+    },
+    {
+      "id": "2127862361080135937",
+      "text": "RT @SuSu698822: 完整整理了Anthropic的Agent Infra 技术阅读路线：从 Always-on Agent 到生产级 Runtime\n\n最近在改 LofiBot 和 Bridge Anything，重新梳理了一遍 Anthropic 的 Engine…",
+      "created_at": "Tue Dec 01 20:28:15 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127792615206846971",
+        "text": "完整整理了Anthropic的Agent Infra 技术阅读路线：从 Always-on Agent 到生产级 Runtime\n\n最近在改 LofiBot 和 Bridge Anything，重新梳理了一遍 Anthropic 的 Engineering Blog、Research 和 Claude Cookbook。\n\n把相关资料整理成了一份阅读路线，主要围绕Durable Execution：任务中断后如何恢复？Context & Memory：如何跨 Session 保持信息连续性？Distributed Multi-Agent：多个 Agent 如何跨进程、跨机器协作？\nTool & Capability Infrastructure：如何动态、安全地使用外部能力？Evaluation & Observability：如何验证 Agent 的执行过程确实可靠？\n\n1/ Agent Runtime：让 Agent 长期运行\n\n首先推荐看这几篇：\n\nBuilding Always-On Agents\nhttps://t.co/OOHecuuCL8\nEffective harnesses for long-running agents\nhttps://t.co/MaGBNkVWXv\n\nHarness design for long-running application development\nhttps://t.co/hZwYGylDHg\nScaling Managed Agents\nhttps://t.co/mEPeoqqHMR\n\n这几篇放在一起看，基本能理解一个长期运行的 Agent Runtime 需要哪些东西：Event Inbox、Scheduler、Memory、Checkpoint、Session、Harness 和 Sandbox。\n尤其是 Always-on Agent。它并不是让 Agent 进程一直运行，而是通过事件触发、状态持久化和任务恢复，让 Agent 能够在多次 Run 之间持续完成工作。\n\n2/ Context Engineering：解决上下文膨胀\n推荐：\n\nEffective context engineering for AI agents\nhttps://t.co/urSHNKe73V\n\nContext engineering: memory, compaction, and tool clearing\nhttps://t.co/ra1eeBu0zH\n\nCode execution with MCP\nhttps://t.co/A6kLdnHb7c\n\n这里有几个容易混淆的概念：\n\nCompaction 负责压缩当前上下文，Tool-result Clearing 负责清理不再需要的工具结果，Memory 负责跨 Session 保存信息。\n它们解决的是不同问题，不能简单用一个 Memory Store 全部替代。\n\n随着 MCP Tool 数量增加，如何动态发现工具、减少工具定义占用的 Token，也是成为 Context Engineering 的一部分。\n3/ Agent Memory：不只是向量数据库\n\n推荐：\nThe components of agent memory\nhttps://t.co/y3IkcNl2iw\n\nIntroducing Contextual Retrieval\nhttps://t.co/HsUETgzopO\n\n长期记忆真正麻烦的地方，是信息如何形成、合并、纠错和更新。\n\nMemory Formation、Consolidation、Correction 和 Dreaming 都值得放在一起理解。\n\n另一个值得关注的方向是 Contextual Retrieval。它通过为 Chunk 补充上下文，再结合 Embedding、BM25 和 Reranking，提高长文档检索效果。\n\n4/ Multi-Agent：从任务分解到协作\n\n推荐：\n\nHow we built our multi-agent research system\nhttps://t.co/okb06yfJe8\nBuilding effective agents\nhttps://t.co/uoSnhkLFNy\n\nBuilding a C compiler with a team of parallel Claudes\nhttps://t.co/y3IkcNl2iw\nAnthropic 的 Multi-Agent Research System 采用 Orchestrator-Workers 架构，由主 Agent 拆解任务，子 Agent 并行执行，最后汇总结果。\n\n这里需要注意，并行不等于效率一定更高。\n\n任务拆分、上下文隔离、Agent 间通信、结果聚合和错误处理，都会带来额外成本。\n\n5/ Tool Engineering、MCP 和 Skills\n\n推荐：\n\nWriting effective tools for agents\nhttps://t.co/y3IkcNl2iw\n\nEquipping agents for the real world with Agent Skills\nhttps://t.co/y3IkcNl2iw\nCode execution with MCP\nhttps://t.co/A6kLdnHb7c\n\nTool 和 Skill 是两种不同的抽象。\nTool 提供具体执行能力，Skill 则封装完成某类任务所需的流程、知识和资源。\n\n随着工具生态扩大，Tool Registry、Dynamic Discovery、Progressive Disclosure 和 Programmatic Tool Calling 都会变得重要。\n6/ Evaluation 和 Security：生产环境绕不开的问题\n\n推荐：\n\nDemystifying evals for AI agents\nhttps://t.co/y3IkcNl2iw\n\nBuilding strong safety evaluations\nhttps://t.co/y3IkcNl2iw\n\nBeyond permission prompts\nhttps://t.co/y3IkcNl2iw\n\nAgent Eval 不能只看最终答案是否正确，还需要检查执行轨迹、工具选择、任务状态变化，以及中断后能否恢复。\n\nSecurity 也不能只靠 Prompt 里的几条规则，需要落实到 Permission、Sandbox、Trust Boundary 和 Policy Enforcement。\n还有一个容易混淆的地方：Anthropic 的 Multi-Agent Research System 展示的是多 Agent 的任务分工与协作经验，并不是通用 A2A 通信协议。真正要做分布式 Agent，还需要解决消息协议、Mailbox、身份认证、状态同步和可靠投递。\n\n整理这份清单，把这些问题串起来系统学习。",
+        "created_at": "Tue Dec 01 15:51:06 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1934618963725754368",
+          "name": "LofiSu",
+          "screen_name": "SuSu698822",
+          "description": "Keep building. Keep creating.\nhttps://t.co/PMCg8lKUsf\nEnglish @su_lofi Managed by @bot",
+          "followers_count": 2719,
+          "friends_count": 481,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 106,
+          "favorite_count": 549,
+          "reply_count": 27,
+          "quote_count": 10
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 106,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127869765486301210",
+      "text": "RT @Tao100086: 整理了一下主流大模型厂商在“记忆”上的探索路线，可以分成两条路线：应用/工程层的上下文与持久化记忆（Anthropic、OpenAI、Google Cloud）以及模型底层/RL 原生记忆架构（Google DeepMind、DeepSeek、Me…",
+      "created_at": "Tue Dec 01 20:57:40 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127671985564160370",
+        "text": "整理了一下主流大模型厂商在“记忆”上的探索路线，可以分成两条路线：应用/工程层的上下文与持久化记忆（Anthropic、OpenAI、Google Cloud）以及模型底层/RL 原生记忆架构（Google DeepMind、DeepSeek、Meta、字节、阿里）。\n\n按公司整理了各家发布的论文和博客，内容和链接如下：\n\n一、 Anthropic（偏重工程实战：上下文工程 + 文件系统记忆 + 长周期 Harness）\n\nAnthropic 是目前把 Agent 记忆与上下文管理讲得最务实的厂商，核心观点是：上下文是稀缺注意力预算，避免“Context Rot（上下文腐烂）”。\n\n- Effective Context Engineering for AI Agents (工程博客)核心看点：系统提出上下文工程方法论，强调“最小高信号 Token 集合”，以及用外部笔记、渐进式加载与压缩替代盲目塞满上下文窗口。\n\n文章链接：https://t.co/xq96juv9Wm\n\n- Managing Context on the Claude Developer Platform (产品与工程发布)核心看点：介绍 Claude 平台原生提供的 Memory Tool（基于文件系统的跨会话记忆工具） 和 Context Editing（自动清理历史冗余 Tool 调用结果），在多轮长任务中大幅降低 Token 消耗并提升成功率。\n文章链接：https://t.co/6nEnhv7Fsh\n\n- Effective Harnesses for Long-Running Agents (工程博客)核心看点：专门解决跨多个上下文窗口的长时任务“失忆问题（换班问题）”。提出 Initializer Agent + Coding Agent 双角色架构，通过结构化任务清单、claude-progress.txt 进度日志和 Git 历史交接记忆。\n文章链接：https://t.co/wOeZezy8dK\n\n- The Components of Agent Memory (研究文章)核心看点：系统拆解 Agent 记忆的组成模块与分层巩固机制（包括借鉴生物海马体在空闲/“睡眠”阶段整理和提炼长期记忆的思路）。\n文章链接：https://t.co/2j4eWuKBHg\n\n二、 OpenAI（偏重生产级 SDK 模式：结构化状态注入 + 会话压缩）\nOpenAI 在工程侧主要通过 Agents SDK Cookbook 公开了可直接落地的长短期记忆参考架构，产品侧则持续迭代 ChatGPT 的自动记忆机制。\n\n- Context Engineering for Personalization (Agents SDK 官方实战指南)核心看点：完整示范基于状态对象（State-Based）的长期记忆模式——运行时将用户画像与偏好作为结构化状态注入，运行中通过工具记录 Session Notes，会话结束后异步做蒸馏（Distillation）、去重与冲突消解（Consolidation），并定义严格的上下文优先级层级。\n文章链接：https://t.co/9hcp41qSFC\n\n- Short-Term Memory Management with Sessions (Agents SDK 官方实战指南)核心看点：聚焦短期工作记忆管理，详解如何利用 Session 机制做上下文裁剪（Trimming）与压缩（Compression），防止早期幻觉或过期计划引发的“上下文中毒（Context Poisoning）”。\n文章链接：https://t.co/tcmqjVjO33\n\n- Memory and New Controls for ChatGPT (产品机制说明)核心看点：介绍 ChatGPT 记忆系统的产品化演进（显式 Saved Memories + 跨历史对话参考与遗忘/控制边界），体现了消费级助手在“记住”与“可控隐私”之间的工程平衡。\n文章链接：https://t.co/00P7LKbzck\n\n三、 Google（双线并进：DeepMind 模型原生测试时记忆 + Google Cloud 托管记忆层）\n\nGoogle 是少数同时在下一代模型底层记忆架构和企业级 Agent 托管基础设施两条线上都发了重磅成果的厂商。\n\n- Titans: Learning to Memorize at Test Time & MIRAS (Google Research / DeepMind 论文与博客)核心看点：\n\n打破 Transformer 固定上下文注意力瓶颈，引入可在推理阶段（Test-Time）实时更新权重的神经长期记忆模块；用“惊奇度（Surprise）”指标决定哪些信息值得写入，并通过权重衰减模拟主动遗忘，将有效上下文扩展至 2M+ Token。MIRAS 则将其统一为通用的在线优化理论框架。\n\nTitans 论文链接：https://t.co/lVbSNOzBvg\nMIRAS 论文链接：https://t.co/Po9V903SUC\n官方解读博客：https://t.co/qwaXAVGG2C\n\n- Vertex AI Memory Bank & ADK Agent State/Memory (Google Cloud 工程实践)核心看点：\n\nGoogle Cloud 推出的企业级托管记忆层 Memory Bank，以及基于 Agent Development Kit (ADK) 划分 Session State（会话内状态）与 Long-Term Memory（跨会话自动抽取与检索）的工程实践。\n\nMemory Bank 介绍：https://t.co/DOS3uSTqUa\nADK 状态与记忆指南：https://t.co/ZYHTT82A4a\n\n四、 DeepSeek & Meta（模型参数层突破：把“记忆”和“计算”解耦）\n\n这两家的核心论文都直指同一个底层痛点：传统 Transformer 用昂贵的稠密计算（FLOPs）去死记硬背静态事实太浪费了，应该把“记忆查找”和“推理计算”拆开。\n\n- DeepSeek — Conditional Memory via Scalable Lookup (Engram) (DeepSeek-AI & 北大, 2026)核心看点：\n\n提出与 MoE（条件计算）正交的新稀疏维度——条件记忆（Conditional Memory）。通过类哈希查表的 O(1)O(1)O(1) 神经记忆模块（Engram）卸载静态事实和局部模式，让模型把算力省下来做深度推理、数学和代码。\n\n论文链接：https://t.co/CeptfLmwTS\n\n- Meta FAIR — Memory Layers at Scale (Meta AI, 2024)核心看点：用稀疏激活的可训练 Key-Value 记忆层替代部分 FFN，在几乎不增加推理计算量（FLOPs）的情况下将记忆参数扩展到 128B 规模，在事实密集型任务上大幅超越同算力稠密模型与 MoE。\n\n论文链接：https://t.co/K2QfsJ2czi\n\n五、 字节跳动 & 阿里巴巴（RL 驱动的 Agent 原生记忆管理）\n\n国内大厂近一年在用强化学习（RL）直接训练模型自己管理记忆的方向上非常有代表性：\n\n- 字节跳动 Seed — MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent (ByteDance Seed & 清华, 2025)核心看点：\n\n不改 Transformer 架构，而是把超长文本处理变成 Agent 工作流——分段阅读并通过端到端 RL 训练模型动态覆写定长记忆块，仅在 8K/32K 上下文训练的模型就能外推到 3.5M Token 的问答任务且性能几乎无损。\n\n论文链接：https://t.co/LgvyBHet19\n\n- 阿里巴巴 — AgeMem: Learning Unified Long-Term and Short-Term Memory Management for LLM Agents (Alibaba Group, 2026)核心看点：\n\n把长期记忆（增/删/改/查）和短期上下文管理统一建模为 Agent 的原生工具动作，通过多阶段渐进式强化学习让模型自主决定何时记、何时忘、何时检索，而不是依赖人工写死的启发式规则。\n\n论文链接：https://t.co/H2tiIs8qQK\n\n做 Agent 业务落地最快参考：看 Anthropic（文件/进度条/上下文清理）+ OpenAI Cookbook（结构化状态注入 + 异步蒸馏）+ Google Cloud ADK/Memory Bank（托管分层架构）。\n\n看未来 1–2 年模型自身如何解决记忆：看 Google Titans/MIRAS（推理期在线学习记忆）、DeepSeek Engram / Meta Memory Layers（参数级稀疏查表记忆）以及 字节 MemAgent / 阿里 AgeMem（用 RL 把记忆读写内化成模型本能）。",
+        "created_at": "Tue Dec 01 07:51:46 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1893687938631729152",
+          "name": "Tao Wang",
+          "screen_name": "Tao100086",
+          "description": "沉迷Vibe coding的投资人，「阿宅在ai时代」主理人，atlasnote 独立开发，网站：https://t.co/OnOjw8uLN2，Learn，Build，and Share",
+          "followers_count": 3319,
+          "friends_count": 355,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 84,
+          "favorite_count": 354,
+          "reply_count": 15,
+          "quote_count": 4
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 84,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2127885185647579533",
+      "text": "亚马逊发布开放权重模型 Ergo：主打写代码和跑 agent，Bedrock 上每百万 token 输入 1 美元、输出 3 美元，权重免费可商用\n\n亚马逊 12 月 1 日发布 Amazon Ergo，一个专攻写代码和跑 agent 的推理模型，权重同步放上 Hugging Face。当天就能在 AWS 的 Bedrock 平台按量调用，亚马逊自家编程工具 Kiro 的付费用户也在陆续开通。\n\n亚马逊说，在它公布的 7 项编程测试里，Ergo 在美国公司的开放权重模型里全部第一。算上中国模型，4 项第一、3 项第二，三次压过它的都是月之暗面 10 月发布的 Kimi K3.1 Pro。它卖的是便宜和快：输出单价只有 Kimi K3.1 Pro 的三成、Claude Opus 5.5 的 15%。\n\n【多少钱、多快】\n\nBedrock 上，Ergo 每百万 token 输入 1 美元、输出 3 美元，缓存命中的输入 0.03 美元。指定只在美国机房处理贵一成，是 1.1 / 3.3 美元。批量和 Flex 档同价，没有折扣。\n\n作为对比，Kimi K3.1 Pro 是 2 / 10 美元，Claude Opus 5.5 是 4 / 20 美元。\n\n亚马逊说 Ergo 在 Bedrock 上每秒输出 400 多个 token，跑在自家 Trainium3 芯片上，是同类模型的两倍多。另有限量预览的 Turbo 模式，给 Trainium3 配一块基于 SRAM（芯片上的高速存储）的专用芯片，专门分担逐个生成 token 这一步，速度到每秒 2200 个 token，价格还没公布。\n\n按任务算，亚马逊内部的真实工程任务测试 AI SWE 里，Ergo 平均每个任务 14.3 分钟、1.41 美元，Kimi K3.1 Pro 是 21.7 分钟、1.58 美元。第三方 Artificial Analysis 的综合测试里，Ergo 每个任务 1.64 美元、14.1 分钟，Kimi K3.1 Pro 3.68 美元、35 分钟，Opus 5.5 10.04 美元、25.2 分钟。\n\n【到底多强】\n\nErgo 是混合专家结构，总共 1.1 万亿参数，每个 token 只用其中 550 亿。上下文 100 万 token，单次最多输出 12.8 万。这一版只能处理文字，看不了截图；它每次都会先推理，简单问题也一样，输出 token 会多一些。\n\n和开放权重模型比，Ergo 在亚马逊自己的三项内部测试里都排第一。公开测试有输有赢：大型软件工程测试 FrontierSWE v2，Ergo 31.5，Kimi K3.1 Pro 29.3；在命令行里完成开发任务的 Terminal-Bench 4.0，Ergo 46.2%，Kimi 63.3%，差了一大截。\n\nArtificial Analysis 综合智能指数上，Ergo 38 分，在同体量开放权重模型里排第二，第一是 Kimi K3.1 Pro 的 47 分。Opus 5.5 是 59 分。\n\n和闭源模型比，亚马逊说的超过 GPT-5.5 和 Claude Opus 4.8，是在内部真实任务测试上，这两款是上一代。同一张表里的当代闭源模型仍领先很多：AI SWE 上 Ergo 65.4，Opus 5.5 85.3，GPT-6 Astra 80.8，Claude Fable 5.2 78.7。\n\n亚马逊还着重讲了训练效率。按它的估算，在代码上要达到同样的预测水平，Ergo 的基础模型只需要 Kimi K2 基础模型（2025 年发布）约二十分之一的算力，文档上约六分之一。“19.6 倍”就是这么来的，用的是亚马逊自己没公开的数据。\n\n【怎么用】\n\n调 API：开 AWS 账号，在 Bedrock 控制台生成 API key 就能用，兼容 OpenAI 的 Responses 和 Chat Completions 接口。只能走“美国”或“全球”两种跨区路由，东京、新加坡、法兰克福等地区的账号可以走全球路由。\n\n编程工具：Codex CLI 和 OpenCode 改配置就能直连 Bedrock；Claude Code 要在本地跑一个 LiteLLM 代理转换接口，AWS 文档给了现成配置。\n\nKiro 里 Ergo 是预览版，Pro、Pro+、Pro Max、Power 订阅用户和企业用户陆续开放，免费用户没有，预览期名额有限。每次调用按 1.2 倍积分扣，Claude Opus 5.5 是 2 倍。推理只在美国机房。\n\n自己部署：Hugging Face 上有三种精度，最小的 MXFP4 版下载 626GB，BF16 原版 2.22TB，SGLang 和 vLLM 首日支持。个人电脑跑不动，至少得是多卡服务器。也可以在 AWS SageMaker 上微调。\n\nBedrock 上的 Ergo 不保留数据：亚马逊不存提示词和输出，也不拿来训练模型。\n\n【许可证能不能放心商用】\n\n许可证免费，可以运行、微调、修改、再分发，也可以做进商业产品。推文只说遵守使用政策就行，许可证原文还有一条：做“模型即服务”生意，也就是通过 API 向别人提供这个模型的推理或微调，而且公司连同关联公司 12 个月总收入超过 2000 万美元，要先和亚马逊另签协议。\n\n公司内部用、做研究，或者把 Ergo 嵌进自家产品当一个功能，都不受这条限制。\n\nKimi K3.1 Pro 的许可证有同样的 2000 万美元门槛，还要求月活过 1 亿或月收入过 2000 万美元的产品在界面上标注“Kimi K3.1-Pro”，Ergo 没有这条。Ergo 的使用政策另外写明不面向 18 岁以下用户，禁止用它反推训练数据。\n\n上面的跑分大多是亚马逊自测，Ergo 自己的成绩里只有 AutomationBench 和 Briefcase 两项来自第三方公开榜单，内部真实任务测试外人没法复现。Artificial Analysis 给出的 Ergo 输出速度是每秒 164 个 token，不到官方说法的一半。Bedrock 文档写知识截止到 2026 年 5 月，Hugging Face 模型卡写 6 月。亚马逊说安全评估报告即将发布。\n\n原文：https://t.co/NWLB5ehYZL\n官方博客：https://t.co/jekoalSlP7\n产品页：https://t.co/wzvFWDgPZ4\nHugging Face 模型卡与许可证：https://t.co/F3WbZASIKl\nhttps://t.co/utdZQ9VHba\nBedrock 文档（价格、地区、接编程工具）：https://t.co/agA22hTxqa\nhttps://t.co/NNNxnKYD4x\nKiro 更新日志与模型说明：https://t.co/2m5bZ0ZkZa\nhttps://t.co/ky2tta7oZq\nArtificial Analysis：https://t.co/EjuJ3luiFM",
+      "created_at": "Tue Dec 01 21:58:57 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2127827093786407362",
+        "text": "#AWSreInvent https://t.co/2vyHWJdYaz",
+        "created_at": "Tue Dec 01 18:08:06 +0000 2026",
+        "lang": "qme",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "20793816",
+          "name": "Amazon",
+          "screen_name": "amazon",
+          "description": "Where customer obsession meets invention. \nUse @AmazonHelp for customer support and @AmazonNews for the latest.",
+          "followers_count": 5848218,
+          "friends_count": 100,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 449,
+          "favorite_count": 3038,
+          "reply_count": 75,
+          "quote_count": 207
+        }
+      },
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 72,
+        "reply_count": 66,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2127902172171866553",
+      "text": "RT @Charles77xixi: 回答一下这条帖子评论区的一些问题，推特中文圈平常真的没几个活人（全是各种刷流量的ai bot），我很开心大家都能发表自己的意见，大家真的都意识到了职场目前的变化。\n\n有位朋友@zhiyebanzhuan问得特别好，第一个问题：怎么在确保建立…",
+      "created_at": "Tue Dec 01 23:06:27 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2127722628320481553",
+        "text": "回答一下这条帖子评论区的一些问题，推特中文圈平常真的没几个活人（全是各种刷流量的ai bot），我很开心大家都能发表自己的意见，大家真的都意识到了职场目前的变化。\n\n有位朋友@zhiyebanzhuan问得特别好，第一个问题：怎么在确保建立 AI native 组织的同时，确保交付不爆炸？\n\n这个问题本质上是因为现在 AI 的能力已经 ready 了，它几乎可以处理 99% 的白领工作，很多工作人去做和 AI 去做其实没有太大区别，尤其模型来到claude 5时代\\gemini 4时代之后，AI 的效率已经远远超出人类，某些 taste可能也会超出 average 水平，这是我的一个体感。\n\n所以在整个交付流程中，留给人类的空白很少，只有执行前的设计和执行后的验证两个部分，也就是AI把过去白领工作中的执行、搬砖的体力部分给挪走了(比如 coding、设计、写Prd)，留下的是真正的脑力部分（设计架构、分析数据、验证改动）。\n\n所以我们要做的是去设计一套流程，尽可能让AI全自动化工作，并且让AI出问题时的爆炸半径更小，这也是我认为新时代架构师的工作部分，如何基于组织的形态，设计一套符合组织的工作流，并给它足够多的权限去做 verification。\n\n我之前写过一篇介绍我的工作流文章，大概的构成是Worktree 隔离、计划对齐、环境级自测试、CI 严密防线、PostHog 秒切回退、部署看板日志兜底、三层文档记忆。\n\nhttps://t.co/2x1SfkOXJt\n\n举几个例子：\n\n1.怎么让爆炸半径更小：之前 Claude Code 也有一篇专门工程实践讲这个，我们公司其实也采用了差不多的方法。但因为我们是 startup，不用做得太精细。本质就是设计一套工作流 + 环境自测试 + CI 验证，再配合一套秒级或分钟级的线上快速回滚机制，总之保证爆炸了之后不要太影响线上的生产环境就行。\n\n这些经验本身是可以沉淀和自迭代的。使用 AI 的过程中 AI 当然会犯错，但一旦出了问题，背后一定有上下文和原因。\n\n梳理清楚到底缺了什么，把这些可能会导致出问题的内容补回到文件里、沉淀到上下文，或者做一些 CI 方面的前置校验，很多问题就能解决掉，文档现在是最重要的代码。\n\n而且我的体感是，现在的模型越来越强，我之前在组织内搭的很多限制爆炸半径的工作流，现在都很少用发挥作用了。\n\n2.给AI足够的权限和 verification 机制：\n\n我们每次会根据 diff 文件去做回归测试和单元测试，如果你的产品是移动端，也可以做端到端测试：把手机开启权限插给 AI，让 AI 模拟用户行为，并给它后台权限直接修改各种测试账户的数据，最后出一份报告。你可能只花不到实际测试 5%的时间，就能把整个测试工作做完。\n\n平常各种接口的验证想完成端到端也很简单，直接建立一个专属的测试账号，把登录态给到AI，让它随便用这个账号进行测试。\n\n3.学会放手，学会容忍黑盒：\n\n如果你真的想用 AI 提效十倍甚至百倍，核心的一点是一定要学会放手，容忍黑盒。你想掌控得越多，提升的效率就越少，这是一把双刃剑。\n\n人类需要想清楚到底哪些东西必须攥在手里（比如端到端测试、顶层架构设计），哪些东西是不需要掌握的（比如库表设计）。我们现在的业务团队，没有人真正清楚线上环境的所有业务库表，也没有人在乎。\n\n以前觉得需要人去了解的工作内容，之后都不需要了，而且黑盒会成为常态，我之前的文章也提到过，我甚至会认为对当前项目有很高掌控度本身就是一个不够AI Native的表现。\n\nhttps://t.co/KfQmMbFi7n\n\n第二个问题：资深员工从哪来，怎么筛选？\n\n这个问题也非常好，我目前也没有非常明确的答案。硬要我说的话，我比较赞同字节“只筛选不培养”的逻辑。\n\n人的认知、协作能力等软素质是没办法培养的，更多是一个人的底色，但这些软素质在面试中非常容易伪装，甚至比硬能力更容易伪装，这点我在上周六的KOSX聚会上也有提到。\n\n现在的资本市场完全成熟普及后，其实已经对每个人的经历完成了定价，专业能力很容易被考察和计算出来（比如学历情况、有没有大厂背景）。带着这些标签，面试中随便花两三个小时，就能明确知道对方的专业能力是否达标。\n\n但内核和软素质没有办法通过两三个小时的面试短时间考察出来，你可能觉得招到了一个非常符合软素质要求的员工，但加入团队后会发现完全不是这么回事。尤其是组织内部会有非常非常多不明确的、做了也不会被老板看到，但实际存在那里、确实有业务价值和优化价值的需求，愿不愿意去做，我觉得这是非常考验一个人的职业操守和自我修养的。\n\n所以目前的思路只能是先把人招进来，经过一段时间的磨合，再判断他是不是可以委以重任的顶梁柱，很多东西只有共事了一段时间，才能够完全地反映出来，这是我一些不成熟的看法，也许宽进、难转正之后也会成为就业市场的常态。\n\n第三个问题，来自@ClarkChang23：我们现在应该怎么做？\n\n我之前写过一篇程序员视角我们现在应该怎么做的帖子\n\nhttps://t.co/4P2HxM575c\n\n大体是这几个点：\n\n- 尽量让自己接触更多的上下游：我是程序员出身，但我目前在 coding 和做需求上花的时间不超过工作时间的 30%（大部分时间在 20% 以下），但我依旧能保证在技术侧的产出是整个团队里最高的。\n- 尝试去培养在公司内部的影响力。\n- 走出执行。\n- 尝试靠自己跑通商业闭环，哪怕挣点小钱\n- 利用目前高现金流的优势去做投资（投资需谨慎）。\n\n第四个问题，来自R_alilili：AI 会在一定程度上取代部分熟练工，但更可怕的是，这批刚毕业的人没办法积累经验了。\n\n其实业界也一直在讨论这个事：在没有 AI 的“古法编程”时代，不管是工程师还是其他专业领域，都需要前面 1 到 3 年的成长期。新人先从一些边角的细微任务做起，不断培养各方面的能力，有了经验之后，再逐渐成为能独当一面的角色。现在没了这些培养和积累的时间，也没了这些小任务给他们练手，他们怎么成长为成熟的专业人士？我觉得确实有点难。\n\n我其实是比较悲观的，我觉得像古法编程时代的成长期窗口已经彻底闭合了，昨天我发了个实习生招聘的帖子，甚至都没提我们公司的背景，只是简单 po 了一个职位，一天之内就收到了超过 30 份简历。\n\n我全都看完了（纯人力，非AI），虽然其中很多方向不太匹配，但大家的履历整体都非常不错，各种实习、自己的 sideproject 内容也很扎实。\n\n但我也看到另一个趋势：现在的毕业生不仅履历更优秀，整体素质也确实很强。在 AI 的帮助下，比如我们招进来的一些学生，完全能够 cover 甚至远远超出我们预期的职责范畴。\n\n现在的压力已经给到了刚毕业的这批学生身上，能跑出来的自然能跑出来，跑不出来的确实就没办法了。现在整个就业市场对实习生、对应届生的要求，就是你能够直接作为即时战力补充到组织中。你需要主动 stand out，没有时间去培养你。\n\n就业市场的竞争真的很激烈，我的一些本科室友最近正好也在求职，我关注了一下今年的秋招市场，真的非常非常难。\n\n评论区还有一些其他留言，多是一些质疑、反问，还有一些我回答不了的问题，这些我们就暂时不处理了。\n\n但我还是想说，心态和看待问题的视角永远是最重要的。目前来说，整体的职场趋势就是这样，不管你是愤世嫉俗还是积极拥抱，整个历史进程的改变是不会以你的想法为转移的。",
+        "created_at": "Tue Dec 01 11:13:00 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127357472486601201",
+          "text": "我觉得现在很多人都能意识到，职场的旧秩序已经崩塌了。\n\n我们可以先回过头来看一下职场的旧秩序是什么：你加入一家公司，签合同成为正式员工。组织上会对你有一些安排，你在某个固定的组负责某一部分具体事务，会有 leader 管你。组织上至少在某种程度上会把你当成自己人去培养（而不只是让你产出），会建立绩效和晋升制度，表现好的也许会拿到更多 bonus和晋升；你的 +1 对你负有管理权，+2 对你有晋升权。在某些公司，他们可能还要定期跟你聊一下，比如每两周、每个月做一次 1-on-1，并了解你的心理需求或各方面需求。\n\n为什么过去的程序员这么值钱，是因为门槛很高，主要体现在两个方面：\n\n1.技术需要积年累月才能成熟：通常认为一个程序员在经过了为期数年专业学习之后，至少需要额外2-3年的工作经验，才算基本能够独当一面，技术成长的速度比较慢。\n\n2.业务需求与上下文的沉淀：了解并熟悉公司内部的业务需要很长的时间成本，这导致换掉一个程序员，很难立刻找到能接替他的人。产品经理也是同理，虽然可能职业技能培养周期没那么长，但他对公司和业务上下文的理解也需要消耗很长时间。\n\n但现在 AI 来了，把这些东西都抹平了：\n\n1.技能层面：现在基本上所有白领工作需要的技能 AI 都能做了，比如 coding、剪辑、写 PRD、测试、部署，没有 AI 做不了的，技能的门槛已经被彻底抹平。 \n\n2.上下文层面：如果公司有意识地沉淀上下文（比如每次开发都有对应的 PR，更新对应文档，写清楚功能为什么开发、上下文是什么、出问题踩了什么坑有没有记录下来，不断丰富代码仓库，真正做到文档即代码，甚至文档是最重要的代码），上下文的问题也被解决了。\n\n现在一家 AI-native 的公司，替换掉任何一个执行层打工人的成本都接近于零，这就是职场旧秩序崩塌的开始，既然谁来都一样，那么整个程序员群体就会逐渐逼近外卖员这个群体，因为外卖员也是一样的：平台只负责搭建整个外卖配送系统，至于接单的是哪一位骑手，没有人会关心。\n\n也就是说，打工人、一线执行的员工其实不再那么重要了，流动性也变得更大。我们能看到硅谷一些大厂和 startup 的实践都在这么做：\n\n- Super manager：一个 manager 之前可能管 6 到 10 个人，现在管超过 50 个人。Manager 不再有那么多时间去关心每个下属，不太 care 也没办法知道你具体的工作细节，你需要主动stand out并且 show up 自己的成果，不然就会很危险。\n\n= 小组机制扁平化：几个人分成一个小组(Pod)，出一个负责人，甚至都没有负责人的概念，整个小组只负责某个方向的快速迭代。\n\n这会带来什么问题？职场旧秩序其实已经崩塌了，之后不会再有那么多的正式员工，更多的是几个 founder、几个有股权和话语权来决定业务走向的老板，加上一堆不重要、随时可被替换的底层员工。\n\n我认为未来主流的职场层级大概会是这样：几个 business owner（业务老板），加上几个负责人或主观能动性比较强、能担责的员工，后面带着一群 AI，或者一群不重要、随时可替换的外包与实习生。以此快速迭代、快速奔跑，用非 AI-native 同类公司 1% 到 10% 的人力成本去干相同的事，甚至干得更好。",
+          "created_at": "Mon Nov 30 11:02:00 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1882844316475019264",
+            "name": "Charles在路上",
+            "screen_name": "Charles77xixi",
+            "description": "00后程序员👨🏻‍💻｜前大厂 Infra，目前在做 Game Agent\n把 AI 真正用进项目、把工资变成资产，联系方式在个人网站\n合作 📮：charles77xixi@gmail.com",
+            "followers_count": 6277,
+            "friends_count": 341,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 23,
+            "favorite_count": 198,
+            "reply_count": 26,
+            "quote_count": 6
+          }
+        },
+        "user": {
+          "id": "1882844316475019264",
+          "name": "Charles在路上",
+          "screen_name": "Charles77xixi",
+          "description": "00后程序员👨🏻‍💻｜前大厂 Infra，目前在做 Game Agent\n把 AI 真正用进项目、把工资变成资产，联系方式在个人网站\n合作 📮：charles77xixi@gmail.com",
+          "followers_count": 6277,
+          "friends_count": 341,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 73,
+          "reply_count": 6,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 5,
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0

@@ -1,0 +1,481 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 273507,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261203",
+  "last_updated": "2026-12-03T09:45:58.274617",
+  "tweet_count": 9,
+  "tweets": [
+    {
+      "id": "2128279475876164055",
+      "text": "前不久 OpenAI 不让 Cursor 用他们家模型，现在又可以了，毕竟现在 Cursor 改名 Grok Build 了\n\n当时的帖子，大约 3 月前：https://t.co/t1P9V2Y9oB https://t.co/aB9WMhIQfQ",
+      "created_at": "Thu Dec 03 00:05:43 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128279358942904320",
+          "url": "https://pbs.twimg.com/media/HYkqzQSWgAAaaZq.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128275305320399293",
+        "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
+        "created_at": "Wed Dec 02 23:49:08 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "4398626122",
+          "name": "OpenAI",
+          "screen_name": "OpenAI",
+          "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: https://t.co/dJGr6LgzPA",
+          "followers_count": 5585058,
+          "friends_count": 4,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1228,
+          "favorite_count": 19400,
+          "reply_count": 1026,
+          "quote_count": 1089
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 42,
+        "reply_count": 50,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2128282486488567912",
+      "text": "Claude 可以装进企业自己的机房了：AWS 负责建设和运维\n\nAnthropic 12 月 2 日宣布，企业现在可以通过 AWS AI Factories，在自己的数据中心里运行 Claude 模型。机器由亚马逊云服务 AWS 来建、来管，用户发给模型的内容和模型的回答都留在企业自己的机房里。\n\n先说平时的用法。数据中心就是放服务器的大机房。大多数公司用 Claude，是通过网络把问题发到 Anthropic 或云服务商的机房，算完再把结果传回来。数据要离开公司、在别人的机房里处理，这一点让一部分企业用不了。\n\n\"本地部署\"指的是把软件放在企业自己的机房里运行。难处在于大模型需要大量专用芯片和专门的运维人员。Anthropic 说，企业自己搭这套设施需要专业团队，要花好几年，建好后还要一直维护。\n\nAWS AI Factories 的做法是分工：企业提供机房场地、电力和冷却，AWS 在里面搭一套只给这家企业用的 AI 计算设施，并负责日常运营，安全和运维标准与 AWS 自己在全球各地的云机房相同。Claude 通过亚马逊的模型服务平台 Amazon Bedrock 提供，整个计算过程都在企业机房内完成。设施上线后，可以接上企业已经在用的其他 AWS 服务和数据。\n\n【能用哪些模型】\n\nClaude 的 Opus、Sonnet、Haiku 三个系列都可以用。Claude 目前最高一档的 Fable 系列能不能用，要看企业所在的国家或地区。Anthropic 说，以后新模型在 AWS 云上发布时，也会同步进入这些本地部署，功能和接口跟 Bedrock 一样，企业不用为此另写一套程序。\n\n【给谁用】\n\nAnthropic 点名了三类用户：芯片公司要保护核心技术资料，交易公司要保护自己的交易策略，国家机构要用自己掌控的设施做网络防御。这些用户要么所在行业监管严，要么当地法律要求数据留在境内，也就是所谓的\"数据主权\"。负责运营机房的人员是什么国籍、需要什么级别的安全审查，由企业和 AWS 一起商定。\n\n官方公布了两家客户。土耳其 Akbank 银行执行副总裁 Gökhan Gökçay 说，土耳其对系统和数据必须放在哪里有本地规定，银行看好在自家数据中心用 Claude 处理客户请求和做风险管理。巴西法律行业公司 Forlex 的联合 CEO 兼 CTO Daniel Bichuetti 说，巴西律所受保密和数据保护规定约束，这种方式能让他们在不放弃数据主权的前提下，把 Claude 用在重要的法律工作上。\n\n【怎么用】\n\n这项服务面向企业，只在\"已获批准的地区\"提供。有监管、安全或数据主权需求的企业，需要联系 Anthropic 的客户团队。官方没有公布价格、开放的国家名单和所用芯片。\n\nAnthropic 在文末注明，亚马逊是 Anthropic 的投资方。\n\n原文链接：https://t.co/9iWyMJTRZF\n来源：Claude 官网（https://t.co/lou7UbeiNg）资源文章，2026 年 12 月 2 日",
+      "created_at": "Thu Dec 03 00:17:41 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128280613883162826",
+        "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+        "created_at": "Thu Dec 03 00:10:14 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128279598991388672",
+            "url": "https://pbs.twimg.com/media/HYkrBOiXsAA4cA0.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1943306828697550848",
+          "name": "Claude",
+          "screen_name": "claudeai",
+          "description": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+          "followers_count": 2129147,
+          "friends_count": 2,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 549,
+          "favorite_count": 5922,
+          "reply_count": 272,
+          "quote_count": 316
+        }
+      },
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 109,
+        "reply_count": 85,
+        "quote_count": 10
+      }
+    },
+    {
+      "id": "2128284442796110039",
+      "text": "确实，必要的自动化测试覆盖是基本的\n\nexecutable spec，如果人认真写当然最好，偷懒一点的话，把需求文档扔给 agent，或者说描述清楚，根据需求文档就能倒推个七七八八\nhttps://t.co/os2NWVeaQG",
+      "created_at": "Thu Dec 03 00:25:27 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128282901032886674",
+        "text": "CI里面没有足够的regression test第二步也是没有用的，没有任何agent能确保新的东西不会break了旧的。归根结底还是test automation is the single source of truth，任何文档都不如executable spec🤪",
+        "created_at": "Thu Dec 03 00:19:19 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "218791339",
+          "name": "geniusvczh",
+          "screen_name": "geniusvczh",
+          "description": "",
+          "followers_count": 25686,
+          "friends_count": 266,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 25,
+          "reply_count": 1,
+          "quote_count": 0
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 6,
+        "reply_count": 5,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128317031552364594",
+      "text": "RT @garrytan: Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa…",
+      "created_at": "Thu Dec 03 02:34:57 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2128295066825625763",
+        "text": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also.",
+        "created_at": "Thu Dec 03 01:07:40 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127469593400918321",
+          "text": "Pictured is Mayor @ZohranKMamdani visiting violent felons with his PR team, but I will bet my last nickel he can’t be bothered to visit this father that was randomly beaten into a coma while riding the @MTA subway. https://t.co/e8AYVnSici",
+          "created_at": "Mon Nov 30 18:27:32 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2127319670386757632",
+              "url": "https://pbs.twimg.com/media/HYXB-B0akAARM0q.jpg"
+            },
+            {
+              "type": "photo",
+              "id": "2127319670395146240",
+              "url": "https://pbs.twimg.com/media/HYXB-B2akAAGItz.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "19380775",
+            "name": "Kane 謝凱堯",
+            "screen_name": "kane",
+            "description": "Forward Deployed Poster. Seed investor https://t.co/GMzaIwCF35. Machine enjoyer @machinepix.",
+            "followers_count": 40366,
+            "friends_count": 2682,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 443,
+            "favorite_count": 4489,
+            "reply_count": 58,
+            "quote_count": 19
+          }
+        },
+        "user": {
+          "id": "11768582",
+          "name": "Garry Tan",
+          "screen_name": "garrytan",
+          "description": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
+          "followers_count": 1150344,
+          "friends_count": 6084,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 143,
+          "favorite_count": 1748,
+          "reply_count": 82,
+          "quote_count": 12
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 143,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128325059513131057",
+      "text": "Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元\n\n研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把用量额度全部用完，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。\n\n同样 200 美元的 ChatGPT Pro 是 17.7 到 22.4 倍。换成各家最强的旗舰模型，这个倍数会明显下降。\n\n【先弄懂\"折算价值\"和\"补贴\"】\n\n用 AI 模型有两种付钱方式。一种是订阅：每月交固定的钱，在 ChatGPT、Claude 这类应用或编程工具里用，有用量上限，用完要等每 5 小时或每周重置。另一种是 API：开发者把模型接进自己的程序，按 Token 计费，用多少付多少。Token 是模型处理文字的计量单位，一个英文单词通常算一到两个 Token。\n\n\"按 API 标价折算价值\"，就是算一算：订阅额度里能用的 Token，如果改用 API 按公开价格付费，要花多少钱。折算出来的钱比月费高出越多，说明 AI 公司在订阅上让利越多。SemiAnalysis 把这部分差额叫作\"补贴\"，也就是用户少付、由 AI 公司承担的那部分。\n\nSemiAnalysis 的测法是：用真实的订阅账号反复发请求，看用量进度条走了多少，反推出每种 Token 占额度的比例，再按\"智能体编程\"的典型 Token 组合算总价。智能体编程指让 AI 自己读代码、改代码、运行命令，一次任务要来回调用模型很多次。\n\n【200 美元档：各家能用出多少】\n\n1. Claude Ultra：用 Opus 5.5 折合 11,726 美元，58.6 倍；用 Fable 5.2 折合 2,460 美元，12.3 倍。\n\n2. Google AI Ultra（200 美元的\"20x\"档）：用 Gemini 4 Neon 折合 10,436 美元，52.2 倍；用 Gemini 4 Carbon 折合 3,477 美元，17.4 倍。\n\n3. ChatGPT Pro 200：用 GPT-6.2 Sol 折合 4,484 美元，22.4 倍；用 GPT-6.2 Astra 折合 3,538 美元，17.7 倍。\n\n4. Kimi Code Ultra（199 美元）：用 Kimi K3.1 Pro 折合 1,284 美元，6.5 倍。\n\n【旗舰模型让利少得多】\n\n各家模型都分档。Claude 的旗舰是 Fable 5.2，API 价格为每百万 Token 输入 8 美元、输出 40 美元；次一档的 Opus 5.5 是 4 美元和 20 美元。OpenAI 的旗舰 GPT-6.2 Astra 也是 8 美元和 40 美元，次一档的 GPT-6.2 Sol 是 2 美元和 10 美元。谷歌这边，SemiAnalysis 把 Gemini 4 Carbon 当作旗舰，和次一档的 Neon 对比。\n\nSemiAnalysis 说，各家对旗舰模型的补贴都少一些。在 Claude Ultra 里，Fable 5.2 消耗额度的速度是 Opus 5.5 的 3.6 倍，而且 Fable 最多只能用掉每周额度的一半。在 Google AI Ultra 里，Carbon 消耗额度的速度是 Neon 的 4 倍，折算价值只有用 Neon 时的三分之一。\n\n只比旗舰模型，三家 200 美元套餐都在 12 到 18 倍之间：ChatGPT Pro 200 用 Astra 是 17.7 倍，Google AI Ultra 用 Carbon 是 17.4 倍，Claude Ultra 用 Fable 是 12.3 倍，Claude 最低。Claude 的优势集中在次一档的 Opus 5.5 上。\n\n【20 美元档：只有 Anthropic 不缩水】\n\nSemiAnalysis 说，Anthropic 是唯一一家便宜套餐和贵套餐补贴一样多的公司。按 Opus 5.5 算，20 美元的 Claude Pro 是 58.9 倍，100 美元的 Max 是 57.3 倍，200 美元的 Ultra 是 58.6 倍。\n\n其他公司都是套餐越便宜，补贴越少。Google AI Pro（20 美元）用 Neon 是 26.1 倍，是 200 美元 Ultra 档的一半；ChatGPT Plus（20 美元）用 GPT-6.2 Sol 是 9.3 倍，而 100、200、500 美元的各档 Pro 都在 22 倍左右；Kimi Code 从 19 美元档的 2.4 倍升到 199 美元档的 6.5 倍。\n\n换成金额，同样每月花 20 美元：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。\n\n【OpenAI 修正计费，Pro 价值降了 25% 到 44%】\n\nSemiAnalysis 说，GPT-6.2 上线后，ChatGPT 订阅一直少算了它的用量，对用户有利。OpenAI 在 11 月 26 日修正了这个问题，各档 Pro 在 GPT-6.2 上的折算价值随之下降 25% 到 44%。以 Pro 200 为例，一个月的 GPT-6.2 Sol 从 5,980 美元降到 4,484 美元，GPT-6.2 Astra 从 5,998 美元降到 3,538 美元。\n\n【这些数字的前提】\n\n以上数字有三个前提：每周额度全部用满、按 API 公开标价计算、按典型智能体编程的 Token 组合。SemiAnalysis 说，这是订阅用户最多能拿到的价值，不是 AI 公司实际提供服务的成本。SemiAnalysis 在 10 月的方法论文章里还写到，它认为用户平均只用掉 20% 的额度更接近实际；各家也可以随时调整额度而不公开说明。完整的数据面板只对 SemiAnalysis 的付费客户开放。\n\n方法论文章：https://t.co/XyJ9Cb6cep",
+      "created_at": "Thu Dec 03 03:06:51 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128324791622938624",
+          "url": "https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2128324820093784064",
+          "url": "https://pbs.twimg.com/media/HYlUJcRWUAA39-1.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2128324842826924032",
+          "url": "https://pbs.twimg.com/media/HYlUKw9WgAA_-ka.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2128324860858253312",
+          "url": "https://pbs.twimg.com/media/HYlUL0IWwAAeyoj.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2128324880827334656",
+          "url": "https://pbs.twimg.com/media/HYlUM-hWwAAMf8r.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2128324901522059264",
+          "url": "https://pbs.twimg.com/media/HYlUOLnXMAA9zCB.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128294227326926985",
+        "text": "Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices.\n\nBoth plans cost $200 a month. Claude Ultra’s usage limit is worth $11,726 of Claude Opus 5.5 (58.6x the price), but only $2,460 of Claude Fable 5.2 (12.3x). Google AI Ultra’s is worth $10,436 of Gemini 4 Neon (52.2x). ChatGPT Pro 200 is worth 22.4x its price on GPT-6.2 Sol and 17.7x on GPT-6.2 Astra. (1/6)🧵",
+        "created_at": "Thu Dec 03 01:04:20 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128294224952991744",
+            "url": "https://pbs.twimg.com/media/HYk4UkfWoAA5gUx.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1745106082790318080",
+          "name": "SemiAnalysis",
+          "screen_name": "SemiAnalysis_",
+          "description": "",
+          "followers_count": 194765,
+          "friends_count": 39,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 136,
+          "favorite_count": 1857,
+          "reply_count": 119,
+          "quote_count": 86
+        }
+      },
+      "stats": {
+        "retweet_count": 24,
+        "favorite_count": 162,
+        "reply_count": 106,
+        "quote_count": 13
+      }
+    },
+    {
+      "id": "2128349624515670442",
+      "text": "为 Orca 写了个插件，可以让你更好的在 Orca 中做设计，写文档\n\nhttps://t.co/2HHUBj0KPV https://t.co/jhsDjSEol9",
+      "created_at": "Thu Dec 03 04:44:27 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2128349361813774337",
+          "url": "https://video.twimg.com/amplify_video/2128349361813774337/vid/avc1/2560x1440/5XUNCG3IB3Fyipk_.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128010112421990663",
+        "text": "How I use Neon to improve @orca_build's UI:\n\n1. Spot a UI bad practice (e.g., leading with a \"&gt;\" icon)\n2. Have Neon scan the codebase &amp; propose a fix\n3. Cut an internal build and test it for 1–2 hours\n4. Code review &amp; merge\n\nWith Neon help, Orca's UI is getting cleaner fast 💪 https://t.co/JZaS7unksI",
+        "created_at": "Wed Dec 02 06:15:21 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128007240259100672",
+            "url": "https://pbs.twimg.com/media/HYgzT3MaYAAh6VV.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1397978229541986304",
+          "name": "Jinjing Liang",
+          "screen_name": "JinjingLiang",
+          "description": "Building @orca_build (100k+ ⭐) \nPrev @google @cornell, YC alum",
+          "followers_count": 17726,
+          "friends_count": 2145,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 8,
+          "favorite_count": 233,
+          "reply_count": 35,
+          "quote_count": 3
+        }
+      },
+      "stats": {
+        "retweet_count": 11,
+        "favorite_count": 100,
+        "reply_count": 34,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2128360975019475091",
+      "text": "美国政府和八家科技巨头同日喊话：加密要尽快换成后量子算法，AI 公司已向政府报告影响现有加密的新发现\n\n管网站、App、服务器和 VPN 的公司，得加快把加密换成“后量子”算法了。12 月 2 日（美国时间），美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室发联合声明：美国 AI 公司向政府披露了一些发现，影响“当前在用的部分密码学”的安全。\n\n北京时间 12 月 3 日上午，Amazon、Anthropic、Apple、Cloudflare、Google、微软、OpenAI 和 Oracle 八家公司发联合声明，支持政府的指引，呼吁尽快迁移。\n\n• 政府和这些公司商量后的评估是：目前不构成“立即、广泛的威胁”。发现了什么、涉及哪种算法、是哪几家公司，所有文件都没说\n\n• 没有任何证据显示 RSA 已被破解，NSA 反而把更长的 RSA 列为过渡方案\n\n• 普通人暂时不用做什么，保持浏览器、系统和 App 更新就行；要动手的是企业和开发者\n\n【加密平时在保护你什么】\n\n你登录网银、在网上付款、用 SSH 连服务器时，两台电脑要先商量出一把只有双方知道的钥匙，之后的数据都用它加密。商量钥匙这一步，今天大多靠椭圆曲线加密，少数用 RSA。它们的安全全靠一道数学题：正着算很容易，倒着解要花上亿年。\n\n密码学界早就知道，足够大的量子计算机能解开这道题。所以美国国家标准与技术研究院（NIST）2024 年定了几项新算法，统称“后量子密码”，主力是 ML-KEM（商量钥匙）和 ML-DSA（数字签名）。新版浏览器连很多网站时，已经把新旧两种算法叠在一起用。Cloudflare 12 月 1 日说，经过它网络的真人流量有 73% 已经用上后量子加密。\n\n这次的变化是，威胁可能不用等量子计算机。NSA 新闻稿说，前沿 AI 公司“负责任地披露”了近期的发现，这一威胁加上原有的量子计算担忧，对保护敏感信息的密码系统“构成重大威胁”。\n\nNSA 还提醒，对手现在就在收集加密数据，等能力到手再解密。也就是说，今天用旧算法传出去的数据，几年后可能被翻出来读。\n\n【三份文件各说了什么】\n\nCISA 挂出的那份联合声明面向公众，口气最缓。声明说美国公司的前沿模型（特朗普政府把前沿 AI 叫作“超级智能”，简称 SI）已经能解决一些数学上长期没解开的难题，这对密码系统有“实际影响”。但评估结论是不构成立即、广泛的威胁，政府和企业要合作尽快升级。\n\n这份声明提到特朗普 6 月签的 14412 号行政令《保护国家免受高级密码攻击》。联邦公报原文要求联邦机构的高价值系统 2030 年底前把商量钥匙换成后量子算法，2031 年底前换掉数字签名。声明说，随着 AI 能力推进，政府又进一步提速。\n\nNSA 自己那份面向国家安全系统和国防承包商，要求“立即加速”迁移，配了一份六步操作指引：盘点所有用到加密的系统，把 TLS 升到 1.3 并打开后量子选项，更换证书和代码签名，升级产品后不要留着旧的默认配置等。\n\n八家公司的声明只有两句，挂在 Anthropic 官网，链接指向 CISA 那份声明。Cloudflare CEO Matthew Prince 转发时写：“别忽视，别低估。是的，我们听过简报。是的，事情很大。不，细节还不能说。但把加密系统迁到后量子（也许更该叫‘后 AI’）标准很紧迫。”有人问具体是哪些系统，Prince 回：“假定任何用 RSA 或椭圆曲线密码的都算。”\n\n【“披露的发现”可能是什么】\n\n官方没说，以下是推断。\n\n大概率不是 Anthropic 11 月 30 日公布的那四篇格密码论文。那篇主论文给出的是攻击 ML-KEM、ML-DSA 的量子算法，真要跑起来，需要的资源比整个银河系能提供的还多；英国国家网络安全中心（NCSC）12 月 1 日也说它不威胁这两项标准。这次 NSA 仍然把 ML-KEM 和 ML-DSA 当作要迁去的目标。不过 NSA 说的是“公司”，复数，Anthropic 的论文算不算其中之一，没有文件说明。\n\n密码学工程师 Filippo Valsorda（曾负责 Go 语言的密码学库）12 月 2 日逐句分析了 NSA 的文件。他的解读是：256 位椭圆曲线（P-256、X25519、Ed25519）很可能被攻破，或者比以为的弱得多；RSA 和更大的 P-384 曲线可以暂时顶一顶。\n\nValsorda 的依据有三条。NSA 让企业盘点时，点名要找出 EdDSA 和 P-384、P-521 以外的椭圆曲线，却没点 RSA。指引允许用 3072 位 RSA 或 P-384 做过渡。威胁来自 AI 公司，文件又没提量子计算机有新进展，他据此判断这是一种普通计算机就能跑的攻击。\n\n这只是 Valsorda 的个人解读，NSA 没这么说。The Record 也指出，NSA 指引没说这些算法已被攻破或削弱，它们本来就不在美国国家安全系统的批准名单里。可如果推断成立，影响面很大：X25519 是今天网站加密、Signal、SSH、WireGuard 商量钥匙最常用的算法，P-256 撑着大量网站证书和通行密钥（Passkey）。\n\n【是不是 RSA 被破了】\n\n没有证据。11 月下旬 X 上传“某家 AI 实验室破解了 RSA-2048”，马斯克 11 月 29 日回帖说“听好几个人说过”，至今没人拿出实证。这次几份文件都没提 RSA 出了问题，NSA 还把 3072 位 RSA 当过渡方案。\n\ngeohot 今年 3 月写过博客，认为 AI 迟早能找到快速分解大数（破解 RSA 的关键）的算法。那是他的个人预测，和这次的事没有关联。\n\n【时间线】\n\n6 月 22 日，特朗普签 14412 号行政令，要求联邦系统加快后量子迁移。\n\n11 月 16 日，Anthropic 把格密码论文草稿发给外部密码学家小组 CIRG 和美国政府。\n\n11 月 24 日至 29 日，AI 破解 RSA 的传言在 X 上发酵，马斯克回帖。\n\n11 月 30 日，Anthropic 公布四篇格密码论文；同日 The Information 报道，OpenAI 首席研究官 Mark Chen 叫研究员别再用公司模型攻密码学难题。\n\n12 月 1 日，英国 NCSC 和 Cloudflare 都说格密码论文不影响现行标准。\n\n12 月 2 日，NSA 发紧急迁移指引，NSA、CISA 和白宫网络总监办公室发联合声明；英国 NCSC 当天跟进，要求按 2031 年时间表抓紧。\n\n12 月 3 日，八家公司联合声明，Prince 说“听过简报，事情很大”。\n\n【普通人和企业各要做什么】\n\n有人问 Prince，这对一个“发邮件、用 iPhone 的普通上班族”意味着什么，Prince 回：“希望没什么影响。”普通用户能做的，就是及时更新浏览器、手机系统和常用 App，新版会自动用上后量子加密。英国 NCSC 也说，对大多数用户和系统，先把整体安全做好，后量子迁移按部就班来。\n\n企业和开发者要先盘点哪里用了 RSA 和椭圆曲线。网站和接口的 TLS 先切到新旧叠加的 X25519MLKEM768，这是目前支持最广的方案。内部证书和签名能换 ML-DSA 就换，暂时换不了，先用 3072 位 RSA 或 P-384 顶上。\n\n最难改的是写死在硬件里的签名和信任根，设备买回来很难再升级，NSA 要求采购时就得支持后量子。Valsorda 还建议把 OpenSSH 升到 10.6，换成 ML-DSA 和 Ed25519 叠加的密钥。The Record 提到，NSA 点名要清理的算法里有加密货币常用的，但指引没说它们已被攻破。\n\n所有文件都没点名公司、算法和具体结果；NSA 新闻稿说“重大威胁”，联合声明说“不构成立即、广泛的威胁”，两者口径不一致。Prince 说 Cloudflare 会在美国时间 12 月 3 日早上公布自己的进度和时间表。\n\n八家公司联合声明：https://t.co/plxPlVl4Un\nCISA 等三部门联合声明：https://t.co/jYnGBEYcCz\nNSA 新闻稿：https://t.co/qh7sCN52Fm\nPrince 推文：https://t.co/1irgDmSiFO\nValsorda 分析：https://t.co/Z8qS4AkHYm",
+      "created_at": "Thu Dec 03 05:29:34 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128214519084163363",
+        "text": "All partners & vendors should implement PQC mitigations now. Understanding cryptographic dependencies and risk of vulnerabilities in their supply chain will make the coming transition seamless. Ask questions, verify PQC readiness, update crypto mechanisms, and follow standards. Read more: https://t.co/FUi1JPgzL4",
+        "created_at": "Wed Dec 02 19:47:36 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128214514931757056",
+            "url": "https://pbs.twimg.com/media/HYjv01hWcAAyOIy.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1199111577833820160",
+          "name": "NSA Cyber",
+          "screen_name": "NSACyber",
+          "description": "We protect our nation’s most sensitive systems against cyber threats. Likes, retweets, and follows ≠ endorsement.",
+          "followers_count": 219556,
+          "friends_count": 12,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1061,
+          "favorite_count": 4402,
+          "reply_count": 202,
+          "quote_count": 420
+        }
+      },
+      "stats": {
+        "retweet_count": 12,
+        "favorite_count": 93,
+        "reply_count": 31,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2128386585142149583",
+      "text": "RT @tualatrix: 大喜讯：Google Antigravity 正式支持香港了！\n\n我宣布 Google 是对大陆用户最友好的美国 AI 平台！\n\nhttps://t.co/vQaOlMPTRS https://t.co/iOcLsUh3uc",
+      "created_at": "Thu Dec 03 07:11:20 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2128358934251724800",
+          "url": "https://pbs.twimg.com/media/HYlzLJaaYAAOXXw.jpg"
+        }
+      ],
+      "retweet": {
+        "id": "2128358938873909726",
+        "text": "大喜讯：Google Antigravity 正式支持香港了！\n\n我宣布 Google 是对大陆用户最友好的美国 AI 平台！\n\nhttps://t.co/vQaOlMPTRS https://t.co/iOcLsUh3uc",
+        "created_at": "Thu Dec 03 05:21:28 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128358934251724800",
+            "url": "https://pbs.twimg.com/media/HYlzLJaaYAAOXXw.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "121908437",
+          "name": "图拉鼎",
+          "screen_name": "tualatrix",
+          "description": "新晋奶爸，生活在杭州良渚的开发者。最近在打造 PopAgent，欢迎体验👉 https://t.co/DXj2cUky6H",
+          "followers_count": 114251,
+          "friends_count": 1455,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 36,
+          "favorite_count": 735,
+          "reply_count": 92,
+          "quote_count": 28
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 36,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128399655436255661",
+      "text": "今天的 Codex 重置已经完成了",
+      "created_at": "Thu Dec 03 08:03:16 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "created_at": "Thu Dec 03 07:47:17 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1953337039510003712",
+          "name": "Tibo",
+          "screen_name": "thsottiaux",
+          "description": "Codex & ChatGPT @OpenAI",
+          "followers_count": 1057419,
+          "friends_count": 79,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 158,
+          "favorite_count": 5461,
+          "reply_count": 1253,
+          "quote_count": 215
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 16,
+        "reply_count": 21,
+        "quote_count": 0
+      }
+    }
+  ]
+}

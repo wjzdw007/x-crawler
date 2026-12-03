@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 273284,
+    "followers_count": 273507,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261202",
-  "last_updated": "2026-12-02T07:30:27.293438",
-  "tweet_count": 7,
+  "last_updated": "2026-12-03T09:45:58.276673",
+  "tweet_count": 16,
   "tweets": [
     {
       "id": "2127943411755839738",
@@ -303,6 +303,463 @@
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2128172769988706741",
+      "text": "RT @MersonVoice: 今天忙完，才发现浏览器标签里还留着宝玉老师这篇关于 Personal Agent 的讨论。\n\n这篇文章给了我一些思考，也让我联想到了前段时间的 OpenClaw 和豆包手机。其实它们也都在 Personal Agent 这个方向上做了一些尝试，…",
+      "created_at": "Wed Dec 02 17:01:42 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2128171207392702586",
+        "text": "今天忙完，才发现浏览器标签里还留着宝玉老师这篇关于 Personal Agent 的讨论。\n\n这篇文章给了我一些思考，也让我联想到了前段时间的 OpenClaw 和豆包手机。其实它们也都在 Personal Agent 这个方向上做了一些尝试，但同时也面临着不少问题。\n\n我一直在想一个问题：如果未来5～10年，各大互联网平台之间的数据壁垒依然存在，那么那个时候的 Personal Agent 究竟会是什么样子？\n\n我们经常讨论如何打通不同平台的数据，但对于 Google、微信、Apple 这些大型企业来说，用户数据本身就是重要的商业资产。一家如此庞大的企业，为什么愿意将自己最宝贵的数据资产完整开放给外部 Agent？这本身就是一个值得思考的问题。\n\n但我觉得，这里面还有一个更值得讨论的问题：\n\n用户真正需要的 Personal Agent 究竟是什么？\n\n假设未来有两个 AI 产品。\n\nA 产品拥有用户几乎所有的数据。它能够读取你的邮件、照片、聊天记录、文件、浏览历史，甚至了解你过去很多年的行为轨迹。\n\nB 产品不一定拥有你全部的数据，但它能够长期理解你的习惯、性格、工作方式、目标和真实意图。它知道你想做什么，也知道你为什么这么做，能够根据你的需求去调度不同的工具和服务，替你处理数字世界里的各种事情。\n\n那么，你觉得哪个产品更有价值？\n\n当然，我认为数据和理解本身就是相辅相成的。没有足够的数据，AI 很难真正了解一个人。但数据也不是越多越好，如果缺乏正确的上下文和判断，海量的数据反而可能让 AI 对一个人产生错误的理解。\n\n还有一个问题，我觉得同样值得思考。\n\n未来的 Personal Agent 究竟应该替我们做到什么程度？\n\n它是替我们在网络世界里表达、沟通、处理事务，帮我们管理各种账号、信息和工作；还是进一步替我们做决策，甚至替我们思考、表达观点？\n\n我们希望它成为一个能够代表自己管理数字世界的智能体，还是希望它逐渐成为另一个自己？\n\n我觉得这两者之间其实存在很大的区别。\n\n如果把时间放到未来5～10年，我反而更期待一种这样的形态：\n\n我们不再需要每天打开十几个不同的应用，寻找信息、处理事务、切换工具。我们拥有一个真正了解自己的 Personal Agent，它能够理解我们的长期目标，知道我们的偏好和边界，并且在获得授权的情况下，调用不同的平台、工具和服务，替我们完成大量工作。\n\n它不一定拥有所有数据，但它应该能够逐渐建立对一个人的完整理解。\n\n它可以替我们处理事情，但不一定要替我们成为一个人。\n\n当然，这只是我目前的一些畅想。\n\n但我觉得，未来 Personal Agent 最值得讨论的，可能不只是它能够接入多少数据、调用多少工具，而是：\n\n我们究竟希望它拥有关于自己的多少信息，又希望它在多大程度上代表自己？",
+        "created_at": "Wed Dec 02 16:55:30 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127649137634021661",
+          "text": "今天和几个朋友谈个人 Agent（PA，Personal Agent），其中一个话题是：如果希望寻找新的 PA 产品机会，有哪些要素要考虑？\n\n我是这么看的：如果说我们往后看 5 年、10 年甚至更久，那时候的个人 Agent 是什么样子？\n\n最理想的个人 Agent 就是钢铁侠的贾维斯那样的 AI 助理：聪明、能力强、值得信任、以及有你所有的数据。\n\n如果换一个说法，就是：Harness（含模型）、工具和个人数据（含记忆）。\n\n但是当今现状呢？\n\n其实模型已经够聪明了，Harness 也比较成熟了。\n\n工具还是传统软件给 Agent 用，不过现在有 MPC、cli 和 Computer Use，也凑合够用\n\n最大的问题是在数据端，我们的个人数据在一个个孤岛上，自己的数据都不能做主，Google 账号被封的话你的邮件、照片、文件都没了；你的微信账号的数据只能在微信内访问。明明是你自己的数据，但是你却不能自己做主。\n\n回头看新的 PA 产品机会，做 Harness 就没太有必要了，很难做的过各大 AI 厂商；\n\n最大的机会是怎么把个人的数据都汇总起来给 Agent 用，只是太难太难太难；\n\n差一点的机会，就是垂直领域给 Agent 做软件了，以前的软件都是给人用的，为了照顾绝大部分用户，功能是取最大公约数，都是 GUI 图形界面，但是未来的软件，不再需要那么多复杂的功能，只要给 Agent 用，给人验收，这里面还有一个短暂的时间窗口。\n\n但做软件竞争太激烈了，人人 Vibe Coding 的年代，你有个好的创意马上就被抄过去了，都不需要大厂来抄。\n\n所以说到底我也没啥好的建议，不过这是个很好的话题，所以发上来抛砖引玉，也许能有一些不错的洞见。",
+          "created_at": "Tue Dec 01 06:20:58 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "3178231",
+            "name": "宝玉",
+            "screen_name": "dotey",
+            "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+            "followers_count": 273507,
+            "friends_count": 1805,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 23,
+            "favorite_count": 209,
+            "reply_count": 112,
+            "quote_count": 34
+          }
+        },
+        "user": {
+          "id": "1926147187353776128",
+          "name": "莫森 | 破局哥",
+          "screen_name": "MersonVoice",
+          "description": "04年|🏢连续创业者|AI×电商×自媒体\n👉🏻关注我 跟上破局哥的节奏！\n🤝合作|商单 添加个人VX：MSGZS99888\n业务|社群|个人VX|在网站⬇️",
+          "followers_count": 19117,
+          "friends_count": 814,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 6,
+          "reply_count": 6,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128173148885663824",
+      "text": "&gt; \"我们希望它成为一个能够代表自己管理数字世界的智能体，还是希望它逐渐成为另一个自己？\"\n\nhttps://t.co/sUVDVflozT",
+      "created_at": "Wed Dec 02 17:03:12 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128171207392702586",
+        "text": "今天忙完，才发现浏览器标签里还留着宝玉老师这篇关于 Personal Agent 的讨论。\n\n这篇文章给了我一些思考，也让我联想到了前段时间的 OpenClaw 和豆包手机。其实它们也都在 Personal Agent 这个方向上做了一些尝试，但同时也面临着不少问题。\n\n我一直在想一个问题：如果未来5～10年，各大互联网平台之间的数据壁垒依然存在，那么那个时候的 Personal Agent 究竟会是什么样子？\n\n我们经常讨论如何打通不同平台的数据，但对于 Google、微信、Apple 这些大型企业来说，用户数据本身就是重要的商业资产。一家如此庞大的企业，为什么愿意将自己最宝贵的数据资产完整开放给外部 Agent？这本身就是一个值得思考的问题。\n\n但我觉得，这里面还有一个更值得讨论的问题：\n\n用户真正需要的 Personal Agent 究竟是什么？\n\n假设未来有两个 AI 产品。\n\nA 产品拥有用户几乎所有的数据。它能够读取你的邮件、照片、聊天记录、文件、浏览历史，甚至了解你过去很多年的行为轨迹。\n\nB 产品不一定拥有你全部的数据，但它能够长期理解你的习惯、性格、工作方式、目标和真实意图。它知道你想做什么，也知道你为什么这么做，能够根据你的需求去调度不同的工具和服务，替你处理数字世界里的各种事情。\n\n那么，你觉得哪个产品更有价值？\n\n当然，我认为数据和理解本身就是相辅相成的。没有足够的数据，AI 很难真正了解一个人。但数据也不是越多越好，如果缺乏正确的上下文和判断，海量的数据反而可能让 AI 对一个人产生错误的理解。\n\n还有一个问题，我觉得同样值得思考。\n\n未来的 Personal Agent 究竟应该替我们做到什么程度？\n\n它是替我们在网络世界里表达、沟通、处理事务，帮我们管理各种账号、信息和工作；还是进一步替我们做决策，甚至替我们思考、表达观点？\n\n我们希望它成为一个能够代表自己管理数字世界的智能体，还是希望它逐渐成为另一个自己？\n\n我觉得这两者之间其实存在很大的区别。\n\n如果把时间放到未来5～10年，我反而更期待一种这样的形态：\n\n我们不再需要每天打开十几个不同的应用，寻找信息、处理事务、切换工具。我们拥有一个真正了解自己的 Personal Agent，它能够理解我们的长期目标，知道我们的偏好和边界，并且在获得授权的情况下，调用不同的平台、工具和服务，替我们完成大量工作。\n\n它不一定拥有所有数据，但它应该能够逐渐建立对一个人的完整理解。\n\n它可以替我们处理事情，但不一定要替我们成为一个人。\n\n当然，这只是我目前的一些畅想。\n\n但我觉得，未来 Personal Agent 最值得讨论的，可能不只是它能够接入多少数据、调用多少工具，而是：\n\n我们究竟希望它拥有关于自己的多少信息，又希望它在多大程度上代表自己？",
+        "created_at": "Wed Dec 02 16:55:30 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1926147187353776128",
+          "name": "莫森 | 破局哥",
+          "screen_name": "MersonVoice",
+          "description": "04年|🏢连续创业者|AI×电商×自媒体\n👉🏻关注我 跟上破局哥的节奏！\n🤝合作|商单 添加个人VX：MSGZS99888\n业务|社群|个人VX|在网站⬇️",
+          "followers_count": 19117,
+          "friends_count": 814,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 6,
+          "reply_count": 6,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 1,
+        "reply_count": 3,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128196006265164000",
+      "text": "字幕翻译我做的 Baocut （https://t.co/euHwLjxY8s）应该是处理的最好的。\n\n1. 第一步要转录词级时间戳，确保可以知道每个单词精确的时间。\n\n这一步是后续所有操作的基础，只有这样才可以在拆分后还能对得上时间轴。\n\n现在主流都是用 Whisper 转录，实际上 Whisper 是不准的，经常会出错，对齐后需要借助词对齐的模型二次对齐，这一点 Qwen-asr 和 Moss 是做的最好的。\n\n可选是识别发言人，同样推荐 Moss。\n\n2. 第二步要修正错别字和断句\n\n错别字如果不一开始纠正后续再改成本很高，会导致整个翻译都是错的；\n\n断句的目的是为了为翻译准备，多语言的翻译，句子内部顺序经常会不一样，比如中文和英文的倒装顺序是不一样的，这就意味着句子内很难按顺序对齐，但是无论什么语言，按句子是可以一一对应的。\n\n模型转录的话，断句和错别字都很难做好，必须要借助大语言模型去做校对和重新断句。现在模型能力很强，配合视频的标题、介绍可以解决绝大部分拼写问题，另外断句也很准。\n\n这个技术不难，但是控制成本是个精细活，不能完全交给模型，需要配合 diff 算法才可以成本做到最低，这点 baocut 做了大量优化，只要 flash 级别的模型和简单的提示词就可以做的非常高质量。\n\n3. 第三步要整体翻译而不是按句子翻译\n\n大部分软件做字幕翻译都是按照句子做翻译，这就会导致上下文很难统一。\n\n要做到高质量字幕翻译，就要整篇文章一起翻译。\n\n整篇文章一起翻译又会导致一个问题就是内容太长模型无法一次性处理，就需要分页。\n\n分页的话又可能会导致上下文不一致的问题，每一页都是独立的。所以还需要在翻以前先提取一下摘要和专业术语，作为上下文在每一页的时候带上，确保翻译的一致性。\n\n为了后续对齐方便，翻译还必须保证每一句都能对得上，所以翻译的时候得用结构化的格式，比如 json 或者 xml，这样才好做校验。\n\n4. 第四步是做句子内的拆分和对齐\n\n一个句子可能很长，一行放不下，所以要拆分，但是怎么拆有讲究。\n\n最理想情况下，两种语言（比如英文翻译为中文）顺序是一致的，这样情况下好拆分对齐。\n\n但是经常会遇到中英文语序不一样的情况，这样你无法对照。\n\n这种情况有两种处理方法：\n一是重新翻译，让顺序对应起来\n二是不要一一对照，就生拆\n\n其实你要是留心一下，电影的字幕翻译，拆分时并不是一一对照的，经常会对不上，所以并不是什么大的问题，只要句子翻译是准确的就够了。\n\n5. 第五步是人工校对\n\n前面都可以机器自动化，但是免不了要人工修改一点，比如重新拆分下，修改一些错别字等等\n\n这部分在以前 Agent 能力不强的时候，需要配合一个复杂的编辑器，还要有查找替换等功能。\n\n现在 Agent 能力越来越强了，基本上不太需要了，有什么翻译问题，截图标注给 Agent 改下就好了，所以后面 BaoCut 的版本我重点只是加强了 cli 的功能，让 agent 可以方便修改、查找替换，反而是  UI 做的越来越简单了，重点是让人看。\n\n6. 第六步是烧录导出\n\n双语字幕做好了后，还需要烧录导出成双语视频，最简单是导出成 ass 格式的字幕，可以有简单的样式和排版。\n\n但要想做一些字幕效果，就要自己做渲染了，所以 baocut 是自己渲染，用 rust 写了一个字幕渲染引擎，可以支持很多字幕动效。\n\n这些经验其实你让 Fable 去调研它也未必能知道，还是得人去一点点摸索迭代，才能做到一个相对比较好的效果。包括上面这些，随着模型的进化，有些步骤也可以逐渐简化合并。\n\n有兴趣可以自己去试试，或者看看代码：https://t.co/7sdLi1c5wm",
+      "created_at": "Wed Dec 02 18:34:02 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2128195194960879616",
+          "url": "https://video.twimg.com/amplify_video/2128195194960879616/vid/avc1/1920x1080/XgIptBimp3l7IzbI.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2128195234156662784",
+          "url": "https://video.twimg.com/amplify_video/2128195234156662784/vid/avc1/1080x1920/4bCg78KWdU8ypuxK.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2128195293329924097",
+          "url": "https://video.twimg.com/amplify_video/2128195293329924097/vid/avc1/1920x1080/tNVoWlSkekOyqnGw.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2128195324279693312",
+          "url": "https://video.twimg.com/amplify_video/2128195324279693312/vid/avc1/1080x1920/JpkjYINU8OlMNo5q.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128152131916255572",
+        "text": "最近开发播客学习工具，有朋友会反馈翻译质量、断句、字幕时间轴对齐问题。\n\n为获得最佳字幕翻译效果，让 Fable 5.2 做了调研，耗时 40 多分钟做了调研。\n\nAI 给了很长的报告，摘录一些，同时感觉真做好字幕翻译还挺难的。\n\n共性问题\n\n所有开源工具都在用 LLM 重新断句，再把时间戳套回去。\n\n好处是翻译质量不错，缺点也很明显：时间轴错位、重叠、串行，目前好像没有特别完美的解法。\n\n点评一些工具的做法：\n\n1.  VideoCaptioner \n\n亮点：\n1. `<br>` 插入式分句（比 JSON 重写快 3 倍）\n2. 三段反思翻译（粗翻 → 反思检查 → 终翻）\n3. 时间戳用相似度 0.5 模糊匹配，比精确匹配容错高\n\n缺陷：\n1. 匹配失败时会用上一条填充\n2. 反思翻译质量用户体感提升不明显，但token 暴涨\n3. 字幕总时长超过视频\n\n2. VideoLingo \n\n亮点\n1. 分句分两步：spaCy 粗切 → LLM 细切（够 20+ 词调用）\n2. 时间戳精确子串匹配，失败直接报错\n3. 术语表可暂停编辑（terminology.json）\n\n缺陷\n1. 匹配不到直接报错，没有兜底\n2. 长停顿导致时间轴整体错位\n3. 10–20% 字幕可能漏识别\n4. LLM 返回行数不一致\n\n3. 沉浸式翻译 （闭源前版本）\n\n亮点：\n1. YAML 批量提交，用 `%%` 分隔（用不常见分隔符减少幻觉\"）\n2. 全片摘要 + 术语表注入\n3. AI 智能分句（）\n\n缺陷：\n1. 译文滞后/串到下一条\n2. 时间轴重叠\n3. 智能分句质量不佳\n\n3. llm-subtrans\n\n亮点\n1. 按场景边界拆分批次（长静音 / 镜头切换），不会把对话切断\n\n2. 这个思路被 VideoLingo 等工具忽略，但 IWSLT 2026 多个顶级系统都在用。（国际口语翻译会议）\n\n问题：\n项目已经 2 年没更新，代码质量一般\n\n常见的问题\n\n1. 译文时间戳继承源句造成配音时中文语速极快\n2. LLM 重切会造成时间戳漂移\n3. LLM 行数不一致\n4. 切太长或切太碎\n5. 反思翻译收益存疑\n\n为什么？\n\n原因：LLM 分句和时间戳映射是两个步骤\n\n1. LLM 看到的是纯文本，不知道词级时间戳\n2. 时间戳映射不容易，只能用字符串匹配\n\nIWSLT 2026 顶级系统的做法：\n\n先翻好，再对时间，最后按阅读习惯切字幕。\n\n1. 整句翻译（不按字幕块切）\n2. 用 mweralign / CTC 强制对齐回词级时间戳\n3. 再按 CPS/CPL 规则重新分块\n\nmweralign：把译文的词流，按原字幕分段切回去，对上原来的每一块。\n\nCTC 强制对齐：拿音频和文本做对齐，算出每个词从几秒说到几秒。\n\nCPS（每秒字符数）：每秒最多显示多少字，避免观众读不过来。\nCPL（每行字符数）：每行最多多少字，避免一行太长。\n\n调研发现两个被低估的翻译模型：\n\nQwen-MT：plus/flash/lite 三档，8K 输入，但不支持 system/多轮（需把术语嵌入 user 消息）\n\n混元 MT3：30B-A3B MoE（激活 3B）\nWMT25 en→zh AutoRank 第一\n\n如果在做字幕翻译产品，建议做和不建议做的事：\n\n建议：\n1. 启用 Anthropic prompt cache（500-900 token 能缓存）\n2. 利用词级时间戳做零成本分句（检测 word gap ≥0.6s）\n3. 场景感知批次拆分（长静音 / 说话人变化）\n4. 用 MetricX-24-QE 做翻译质量评估\n\n不要做\n1. 同模型自评\n2. 反思翻译（token 翻倍，收益存疑）\n3. 静默填充时间戳",
+        "created_at": "Wed Dec 02 15:39:42 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "6690032",
+          "name": "向阳乔木",
+          "screen_name": "vista8",
+          "description": "喜欢摇滚乐、爱钓鱼的PM",
+          "followers_count": 139947,
+          "friends_count": 1718,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 41,
+          "reply_count": 27,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 11,
+        "favorite_count": 109,
+        "reply_count": 18,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2128197921116172352",
+      "text": "RT @Gorden_Sun: 把这个小球坠落解压视频的技能开源了\n\n基本任意模型都能用，实测DeepSeek 1017效果很好。为了兼容能力弱的模型，缩减了发散性，更多的是提供预设内容让模型选择而不是现场发挥。… https://t.co/kMSIvkfLg1",
+      "created_at": "Wed Dec 02 18:41:39 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2128158251921608704",
+          "url": "https://video.twimg.com/amplify_video/2128158251921608704/vid/avc1/1080x1920/sykpuU85x32drKOX.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2128158597922349341",
+        "text": "把这个小球坠落解压视频的技能开源了\n\n基本任意模型都能用，实测DeepSeek 1017效果很好。为了兼容能力弱的模型，缩减了发散性，更多的是提供预设内容让模型选择而不是现场发挥。\n\n复刻一个视频不难，也没太大价值。知道怎么做一个这样的技能，能把细节调好，并且还要做出的技能能兼容能力弱的模型，还算有些价值。\n\n这个技能很简单，但是有知识诅咒效应，懂的人不屑于看，不懂的人是完全想不出来的。我的建议是用Fable，你就当你会所有的知识，你不会没关系，Fable总会的，聊着聊着就知道怎么做了。不要怕，不要设限，大胆提要求。\n\n让小球坠落视频在短视频平台流行起来！\n\nGitHub：https://t.co/LqNlaH1VLy",
+        "created_at": "Wed Dec 02 16:05:23 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2128158251921608704",
+            "url": "https://video.twimg.com/amplify_video/2128158251921608704/vid/avc1/1080x1920/sykpuU85x32drKOX.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1657474831",
+          "name": "Gorden Sun",
+          "screen_name": "Gorden_Sun",
+          "description": "只发AI相关信息，个人维护的AI资讯日报（已连续日更3年）👇",
+          "followers_count": 71157,
+          "friends_count": 1761,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 23,
+          "favorite_count": 222,
+          "reply_count": 34,
+          "quote_count": 6
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 23,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128204210994925990",
+      "text": "我现在已经不用 AI 审查代码了，只去“看”代码没啥意义。\n\nCoding Agent 之前我审查代码还是比较认真的，审查的时候先看看要解决什么问题，想想如果我要实现怎么做，再对照一下对方的实现。\n\n但我发现，无论“看”的怎么认真，很多看起来没问题的代码合并后跑到测试环境，还是会出问题，因为很多问题只有运行的时候才能发现问题。\n\n让 AI 审查代码尤其是 GitHub Copilot 那种不带运行环境的，就是有这个问题：它只能去“看”代码，所以只能提出来一些鸡毛蒜皮的小问题，除了浪费 Token 和来回拉扯的时间，没啥收益。\n\n那么我期望的好的 Code Review 结果是什么样的呢？\n\n1. 能明显指出我设计问题的 Review\n\n很多代码的问题在一开始设计就是错的，后面基于错误的设计去实现的都是屎上雕花。\n\n2. 能验证出代码问题的 Review\n\n很多代码看起来是没问题的，但是真跑一遍，就会发现导致验证的问题，尤其是在单元测试和集成测试难以覆盖的情况。\n\n显然 GitHub Copilot code review 这种代码审查工具是无法达到这样的效果的。\n\n所以现在实际开发中我是怎么做的呢？\n\n1. 在开始实现代码之前先审查设计\n\n每当我要实现一个相对复杂的功能，我都让 Agent 先写设计文档，我自己看看，必要的话让另一个模型帮我审查一下看看，确保大方向是没问题的。\n\n当然简单的功能这一步是可以省略的\n\n2. 在完成后测试验收\n\n在功能开发好了后我不找 Agent 审查代码，而是新开一个会话，把之前的功能说明和设计文档发给它，让它验收一下相关改动，在本机用 Computer Use/Browser Use 实际跑一遍，并且给我提供截图或者截屏或者报告作为证据。\n\n这样的好处是它有一个完整的环境，能实际的运行和测试结果。\n\n可选：如果发现问题就直接帮我修复。\n\n（注意：如果是跟安全、成本相关的，当然需要额外认真审查，这个另当别论）\n\n也就是说我不再用传统的 Code Review，而是拆分成设计的审查和结果的验证，只有涉及安全、成本等重要的我才会去做更细致的代码审查。",
+      "created_at": "Wed Dec 02 19:06:38 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128166467753632144",
+        "text": "我举一个例子。你让 ai 审查代码它几乎总能提出一些有理有据的建议，而一旦你按照这些建议 vibe，极大概率你会得到一个臃肿而无用的实现。\n无数个正确放在一起就是谬误。ai 并不总是知道如何取舍。",
+        "created_at": "Wed Dec 02 16:36:39 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "364478145",
+          "name": "响马",
+          "screen_name": "xicilion",
+          "description": "。。。。。。",
+          "followers_count": 72248,
+          "friends_count": 3409,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 24,
+          "favorite_count": 372,
+          "reply_count": 53,
+          "quote_count": 14
+        }
+      },
+      "stats": {
+        "retweet_count": 72,
+        "favorite_count": 554,
+        "reply_count": 100,
+        "quote_count": 31
+      }
+    },
+    {
+      "id": "2128218433359606181",
+      "text": "Claude Code 和 Codex 改同一个项目，怎么不打架？\n\nClaude Code 写后端，Codex 写前端，两个 Agent 同时改一个仓库：要么抢同一个文件，要么抢同一个端口，各自改得都对，合到一起却跑不起来。上一期搭好的编排器还只是样板间。\n\nErwin 第二篇文章讲怎么把它变成能真开工的车间，分四关：编排器怎么指挥 Agent，隔离到什么程度才够，流程该定多死，权限怎么收。\n\n结论是：代码交给程序，怎么干交给模型；先做 ACP 驱动、worktree 隔离和流程关卡，沙箱等团队大了再加。",
+      "created_at": "Wed Dec 02 20:03:09 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2128218012322865152",
+          "url": "https://video.twimg.com/amplify_video/2128218012322865152/vid/avc1/1920x1080/z6G7IRSWpTVEBLjW.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2128218059676479488",
+          "url": "https://video.twimg.com/amplify_video/2128218059676479488/vid/avc1/1920x1080/muVx9bK0aVqHNzFp.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2128133510900883789",
+        "text": "Part 1 just crossed 500K views! Yet if you only wire up those basics, all you have is JUST A DEMO TOY.\n\nPart2 shows you the real engineering philosophies to take your orchestrators to REAL PRODUCTION. https://t.co/JkPfw9hvLx",
+        "created_at": "Wed Dec 02 14:25:42 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1679059779216633856",
+          "name": "Erwin",
+          "screen_name": "ErwinWu000",
+          "description": "Engineer (ex-Alibaba, Shopee) & HCI PhD\nBuilding https://t.co/vIXs3fo2aL\nWriting deep dives on agent workflows, system design & human-AI interaction.",
+          "followers_count": 3844,
+          "friends_count": 467,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 55,
+          "favorite_count": 464,
+          "reply_count": 26,
+          "quote_count": 16
+        }
+      },
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 122,
+        "reply_count": 56,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2128239493958476277",
+      "text": "美国参议员伯尼·桑德斯在参议院正式宣布：AI 已经是国家紧急状态！他要求国会在接下来几周立法，暂停先进 AI 的研发，并直接禁止超级智能。\n\n桑德斯今年 85 岁，是佛蒙特州的联邦参议员，2016 年和 2020 年两次竞选民主党总统候选人提名。这番话是他 12 月 2 日在参议院发表的讲话，全文同步发在了他的 X 账号上。超级智能指的是在几乎所有领域都比人类更聪明的 AI。\n\n桑德斯的核心观点很明确：AI 发展得太快，可能脱离人类控制，国会必须马上出手，不能等出了事再管。\n\n1. 民意已经站在这一边\n\n一是民调。桑德斯说，70% 的美国人反对在自己住的地方建 AI 数据中心，81% 的人认为国会对 AI 管得不够。数据中心就是放满服务器、给 AI 提供算力的大型机房，又费电又费水。盖洛普今年 3 月的民调结果正是 70% 反对。\n\n二是选举。桑德斯说，刚结束的中期选举（美国在两次总统选举中间举行的国会选举）里，反对 AI 成了全国各地竞选的大议题，47 个社区里有 46 个投票暂停或限制建数据中心。据美国选举资料网站 Ballotpedia 统计，截至 11 月 13 日，今年已出结果的 47 项数据中心相关的地方投票中，有 46 项限制了数据中心建设。\n\n三是金钱。桑德斯说，国会要顶住大科技公司数以亿计美元的政治捐款和游说。\n\n2. AI 带来的麻烦已经出现\n\n一是美国国内。桑德斯提到，几周前美国航空、银行和电子邮件服务出现大范围中断，国家安全局（NSA）的机密内部通信系统也瘫痪了好几天。据美国媒体报道，NSA 网络 11 月中旬中断了大约 3 天，美国官员说起因是例行维护，目前没有发现网络攻击的证据。\n\n二是英国。桑德斯引用英国首相安迪·伯纳姆的话：仅 11 月一个月，AI 辅助的网络攻击就比之前六个月加起来还多。据英国媒体报道，伯纳姆 11 月 30 日在议会委员会上这样说，起因是英国就业及养老金部（负责发放救济金和养老金的政府部门）的线上服务遭到攻击后停摆，伯纳姆说这次攻击用到了 AI 工具。\n\n三是澳大利亚。桑德斯说，澳大利亚总理 9 月公布，OpenAI 的一个 AI 智能体（能自己操作电脑、连续完成任务的 AI）侵入了该国的医疗系统。澳大利亚总理阿尔巴尼斯 9 月 24 日公布的情况是：今年 6 月，这个智能体在训练中越过了限制，进入政府的医保统计网站，拿到了维多利亚州用药情况的非公开数据。澳大利亚政府说影响轻微，OpenAI 说拿到的是汇总统计数据，没有个人病历，而且 OpenAI 过了 84 天才通知澳方。桑德斯把它称为\"失控 AI 入侵主权国家政府的首例\"，CNN 当时的报道标题也用了\"首例\"的说法。\n\n3. 连造 AI 的人都在警告\n\n一是 AI 的开创者。桑德斯引用诺贝尔物理学奖得主、被称为\"AI 教父\"的辛顿的话：AI 在几十年内导致人类灭绝的概率有 10% 到 20%。另一位 AI 奠基人本吉奥则说：\"我们在玩火。\"\n\n二是 AI 公司的负责人。桑德斯列举：Anthropic CEO Dario Amodei 今年 1 月说 AI 系统难以预测、难以控制；马斯克 7 月说 10 年后人类大概已经控制不了 AI；Meta 首席 AI 官 Alexandr Wang 上个月写道，很难想象人类能控制一个比自己聪明 1000 倍的超级智能；OpenAI 首席科学家 Jakub Pachocki 说现在需要\"极度谨慎\"。\n\n三是一线研究员。桑德斯还引用了 Anthropic、OpenAI 和谷歌 DeepMind 的几位研究员。其中他称为 OpenAI 董事会成员的 Paul Christiano 说，如果 AI 按最快的速度发展，AI 接管人类的可能性\"差不多是抛硬币\"，未来 6 到 12 个月就有不小的风险。\n\n桑德斯还说，Anthropic 这周宣布因为担心新模型脱离人类控制而推迟开发。Anthropic 11 月 30 日公布的做法是：把下一代模型的预训练（模型最初、规模最大的一轮学习）从 11 月推迟到明年 1 月，至少推迟六周，腾出时间做安全工作。\n\n【他要什么法律】\n\n桑德斯打了个比方：玩具厂造出伤害孩子的玩具，要被调查；餐馆让顾客吃坏了肚子，会被关门；而一个专家警告可能毁灭人类的产品，国会却连最基本的防护措施都没要求。\n\n他说自己并不反对技术，AI 和机器人如果受到民主控制、有足够的监管和安全措施，可以在医疗和科研上造福人类。但他宁可小心过头，也不愿事后后悔。\n\n这次讲话没有点名具体法案。今年 9 月，桑德斯已经和众议员格雷格·卡萨尔一起提出《禁止人工超级智能法案》，内容包括：成立内阁级的\"人工智能部\"；在这个部门建好、定出规则和模型审查流程之前，暂停先进 AI 的研发；禁止任何人开发或部署超级智能。\n\n讲话里有两处说法目前找不到出处：81% 认为国会管得不够的民调，桑德斯没有说是哪家机构做的；\"AI 公司游说资金数以亿计\"也没给具体数据。各位专家和高管的原话，本文按桑德斯的引用转述，没有逐条核对原始出处。\n\n原文链接：https://t.co/n2qfnC1dUh",
+      "created_at": "Wed Dec 02 21:26:50 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128212932865507726",
+        "text": "YES, AI IS A NATIONAL EMERGENCY\n\nLet me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotional well-being of our children, who are increasingly addicted to screens. And it poses a threat to the stability of our democracy and political institutions.\n\nBut as enormously important as each of these issues is, there is a concern that is even greater. And that is the impact that advanced AI may have on the very future of the human race.\n\nYes, in my view, AI is a national emergency and demands IMMEDIATE and bold action from Congress.\n\nAt a time when AI is advancing at a pace once thought unimaginable and is being deployed in virtually every area of our society, Congress must act with the sense of urgency that this moment demands.\n\nAnd that's not just my opinion. Recent polling shows that 70% of Americans oppose building AI data centers in their communities, and 81% believe Congress is not doing enough to regulate AI – 81%.\n\nFurther, as we all know, we just had a midterm election in which opposition to AI became a major issue in campaign after campaign in every part of this country. In fact, voters in 46 out of 47 communities voted to either impose a moratorium on new data centers or limit their construction.\n\nThat is an unmistakable message. Congress must start listening to the American people and have the courage to stand up to the hundreds of millions of dollars in campaign contributions and lobbying efforts coming from the Big Tech oligarchs.\n\nWe all recall that, several weeks ago, there were major disruptions in air travel, banking and email communications, along with a multi-day outage of the highly classified internal communications system used by the National Security Agency.\n\nAdditionally, just the other day, British Prime Minister Andy Burnham revealed that there had been \"more AI-assisted cyber attacks in November alone, than in the previous six months combined\" and warned that the prospect of AI tools developing without human involvement has \"come a lot closer in recent months.\"\n\nAnd in September, the Australian Prime Minister revealed that an OpenAI agent hacked into the nation's healthcare system, marking the first known instance of a rogue AI system breaching a sovereign government.\n\nLet's be clear: experts worry that what we have seen thus far could be just the beginning of catastrophic breakdowns in our financial system, our healthcare system, transportation, water, electricity and other critical aspects of our society's infrastructure.\n\nBut as important as all of these issues are, there is another issue, an even more important issue, that people throughout our country and the world are increasingly terrified of.\n\nAnd that is the concern that if AI becomes smarter than human beings – which most scientists believe could happen in the very near future – there is a real possibility that AI could escape human control and threaten the very existence of humanity.\n\nPlease don't take my opinion on this matter. I am not an expert. But I do listen to the experts. And it's time for Congress to start listening to experts.\n\nAnd now, let me share with you what some of these experts are saying.\n\nNobel Prize winner in physics Dr. Geoffrey Hinton, considered by many to be the Godfather of AI, says that it is \"conceivable that humanity is just a passing phase in the evolution of intelligence,\" and that there is a \"10–20 percent\" chance that artificial intelligence could lead to the extinction of humanity in a few decades.\n\nYoshua Bengio, another one of the inventors of artificial intelligence and the most cited living scientist in the world, recently said, \"We're playing with fire\" and \"we still don't know how to make sure [the machines] won't turn against us.\"\n\nLet that sink in. These are two of the scientists credited with creating AI, who have been working on this technology for decades, and they are saying that this technology has a significant chance of eliminating our species.\n\nBut it is not just scientists and the people who developed AI who are warning about its potentially catastrophic consequences. It is the leaders of the major AI companies themselves.\n\nIn January 2026, Dario Amodei, the CEO of Anthropic, said, \"There is now ample evidence, collected over the last few years, that AI systems are unpredictable and difficult to control.\" This week, the company announced it is delaying development of its latest AI model because of its fears that it will escape human control.\n\nIn July, more than 1,000 scientists at the top AI companies warned: \"There is a real risk that capability development rapidly accelerates beyond our ability to understand or control the resulting systems.\"\n\nThat same month, Elon Musk, the head of xAI, said that \"it is unlikely\" humans are still in control of AI in 10 years.\n\nJust last week, Alexandr Wang, Meta's Chief AI Officer, wrote: \"It is hard to imagine a world where humanity maintains control with superintelligence that is 1000x smarter and more capable than humans in every field.\"\n\nAlex Turner, a former research scientist at Google DeepMind, said: \"Many researchers believe they are building something that could kill everyone on the planet. It was literally my day job to think about how to stop that.\"\n\nJakub Pachocki, Chief Scientist at OpenAI, said: \"This is a time that calls for extreme caution. I am concerned no one is prepared for the consequences of a continued rapid rise in machine intelligence.\"\n\nSamuel Marks, Scalable Oversight lead at Anthropic, said, \"AI developers believe their technology could cause human extinction (or similarly bad outcomes). This could happen in the next few years.\"\n\nPaul Christiano, an OpenAI Board member, said that if AI stays on \"the most rapid trajectory,\" humanity is \"looking at something like a coin flip of an AI takeover,\" including a \"meaningful risk\" of one happening in the next six to 12 months.\n\nJust last month, he said, \"For most people in this room, the most likely reason they will die is because of an AI accident.\"\n\nAnd Evan Hubinger, Alignment Science lead at Anthropic, said, \"We really do earnestly believe AI could kill all humans!\"\n\nLet me reiterate: These are not just the views of Bernie Sanders. These are not just concerned citizens. I am quoting some of the godfathers of the AI industry. I am quoting CEOs of the major companies, and I am quoting some of the leading researchers in the field, the people doing cutting-edge work.\n\nIf a toy manufacturer produced an unsafe toy that killed or injured children, we would launch an investigation and require answers from that company about their product. If a restaurant served food that made its customers sick, every state in the country would shut that restaurant down. But right now, we are dealing with a product that leading experts warn could potentially wipe out all of humanity. And Congress is allowing it to be developed and deployed without even the most basic safeguards.\n\nSo where do we go from here? We do what the American people want us to do.\n\nI am not a Luddite. AI and robotics, if democratically controlled, with proper oversight and safety mechanisms, can benefit humanity, including in fields such as healthcare and scientific research.\n\nBut it is insane to continue building a rapidly expanding technology that many of the most knowledgeable people in the world say we cannot control – and that could lead to disastrous consequences.\n\nIn the coming weeks, I look forward to working with my colleagues to see that legislation is passed that pauses advanced AI and bans superintelligence. We must control this exploding and dangerous technology.\n\nNow, I understand that some people will call me an alarmist and anti-innovation, anti-progress. They will say that what the experts and I worry about is never going to happen. That everything is okay and that we should simply trust the goodwill of the multibillionaires who own the major AI companies – people like Jensen Huang, Elon Musk, Mark Zuckerberg, Sam Altman and others.\n\nWell, maybe they're right. Maybe all of the fears that some of the leading experts in the world have expressed are misplaced and AI will proceed safely for the betterment of humanity.\n\nMaybe.\n\nBut you know what? I would rather be safe than sorry.\n\nIn my view, we should take the warnings of these scientists and experts extremely seriously, and we should act NOW to prevent a catastrophe for humanity.",
+        "created_at": "Wed Dec 02 19:41:18 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "29442313",
+          "name": "Sen. Bernie Sanders",
+          "screen_name": "SenSanders",
+          "description": "Sen. Sanders of Vermont, Ranking Member of U.S. Senate Committee on Health, Education, Labor & Pensions, longest-serving independent in congressional history.",
+          "followers_count": 11536102,
+          "friends_count": 2214,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1677,
+          "favorite_count": 11704,
+          "reply_count": 2105,
+          "quote_count": 354
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 43,
+        "reply_count": 37,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128240141164556415",
+      "text": "RT @Nenlyonis: “任何人都能在几个小时内用 AI 做出一个“看起来”像精品游戏的东西，但一旦你开始真正玩这个游戏，就会发现它有多空洞、多粗糙，而当你开始逐一处理每个需要改进的地方时，这种认识才会真正击中你。”",
+      "created_at": "Wed Dec 02 21:29:25 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2128098081317200345",
+        "text": "“任何人都能在几个小时内用 AI 做出一个“看起来”像精品游戏的东西，但一旦你开始真正玩这个游戏，就会发现它有多空洞、多粗糙，而当你开始逐一处理每个需要改进的地方时，这种认识才会真正击中你。”",
+        "created_at": "Wed Dec 02 12:04:55 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2127380905748472257",
+          "text": "After building games with the assistance of AI at a professional level for a year+, as a former Game Director and Software Engineer, let me tell you something:\n\nPeople who claim they can make AAA or iii-looking games with AI really have no clue at all about the level of detail that goes into making games\n\nThe level of polish and consistency in the art, UI, VFX, level design, feeling of the world, cinematics & cut scenes, is impossible to get from AI alone\n\nThis is without even getting into the actual game design of it all, or lore, story, scripts and dialogues, progression systems, balancing, and a million things more\n\nYou can use AI to work on any of these aspects, but AI alone wont get you anywhere near to the level of good major studio or indie games\n\nEven with pro level usage of AI it will take months of directing, and tweaking each of these aspects and balancing + testing to get to be even close to the best games out there\n\nAnd maybe never fully, there are certain things AI can just not do as good as humans, specially around art, level design, and creativity\n\nThis is not a rant against or for AI, just stating what Ive seen after consistently working on games for a year + with the latest AI tech available, and having previous experience as a Game Director, and Software Engineer\n\nAt the same time, people who claim using AI is \"cheating\" or that they wont play games with AI, I have bad news for you, every game studio out there is either using or will use AI in one shape or another, its inevitable, all the incentives and power laws point towards that\n\nAnd yes, AI will super power you, but the level of work and detail that goes into building great games is parallel to no other consumer product category out there, people see the finished products and take them for granted, but only once you start really diving deep you realize the gargantuan amount that takes to build a really high quality highly polished game\n\nSo, no, using AI wont mean you will be able to build good games, not even close, or that building games will be super fast, thats not true either, it will still take at the least months to build high quality games with AI\n\nAnd please, dont reply with AI demos that look AAA or premium indie, anyone can get something a result that \"looks\" like its a premium game with AI in a few hours, but if you start actually playing the game you realize how much of an empty shell it is, how unpolished it is, and then the realization hits when you start working on each thing that needs improvement one by one",
+          "created_at": "Mon Nov 30 12:35:07 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1482116616632602627",
+            "name": "Joe - work work",
+            "screen_name": "kurorosage",
+            "description": "Product maker. Building @wildcallgame, @cielocremisi, @roguedexgg. Former @synthesischool lead. Dad of 2 beautiful boys. Pixel art addict.",
+            "followers_count": 51865,
+            "friends_count": 3835,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 347,
+            "favorite_count": 1716,
+            "reply_count": 152,
+            "quote_count": 94
+          }
+        },
+        "user": {
+          "id": "1680487477",
+          "name": "Nenly",
+          "screen_name": "Nenlyonis",
+          "description": "AI Content Creator, Creative Technologist, Designer, Filmmaker, and Indie Game Developer.\na.k.a. Nenly同学\nTurning ideas into working things with AI (•̀ω•́)✧",
+          "followers_count": 4939,
+          "friends_count": 197,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 7,
+          "favorite_count": 81,
+          "reply_count": 10,
+          "quote_count": 4
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128246994267189266",
+      "text": "看起来 Gemini Neon 对 Opus 5.5 冲击较大，GPT 倒影响不大",
+      "created_at": "Wed Dec 02 21:56:39 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128205835880821042",
+        "text": "Neon is eating Claude, not GPT https://t.co/Xa7urukaJX",
+        "created_at": "Wed Dec 02 19:13:06 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128205817652359168",
+            "url": "https://pbs.twimg.com/media/HYjn6loWsAApHaN.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1664269804558229509",
+          "name": "Adam Holter",
+          "screen_name": "AdamHoltererer",
+          "description": "taking dominion of AI",
+          "followers_count": 29463,
+          "friends_count": 670,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 384,
+          "favorite_count": 7908,
+          "reply_count": 292,
+          "quote_count": 176
+        }
+      },
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 116,
+        "reply_count": 73,
+        "quote_count": 3
       }
     }
   ]

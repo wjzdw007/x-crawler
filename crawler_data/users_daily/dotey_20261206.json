@@ -1,0 +1,105 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 273949,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261206",
+  "last_updated": "2026-12-06T01:27:10.988343",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2129365734069329958",
+      "text": "美东时间 12 月 5 日，Anthropic 和 OpenAI 两家公司罕见地在官网发了同一份联合声明。两家测试未发布的 AI 模型时，各自在保护日常互联网的部分加密算法里，找到了底层数学弱点。\n\n核心信息有三点：\n\n1. 弱点藏在底层数学公式里，不是新造出来的漏洞。它不影响新一代后量子加密标准，对公众没有现实威胁。\n2. 涉及哪种算法、用了什么方法、哪天发现的，声明没有提。两家拒绝公布方法和发现时间，防止有人拿去搞破坏。\n3. 两家把自家系统换成后量子加密的期限，从“几年后”提前到 2027 年上半年，核心系统排在前面完成。\n\n【防量子的锁，为什么能防 AI？】\n\n有人疑惑：AI 找出的是数学弱点，为什么要换“后量子加密”？\n\n可以把现行加密算法看作一把用了几十年的老锁。AI 没有制造新病毒，它看穿的是锁芯图纸天生的设计缺陷。图纸有缺陷，所有用这种锁的地方得换锁。\n\n美国在 2024 年敲定的“后量子加密”，是为防范未来量子计算机设计的新标准。它采用的数学原理和老锁不同，能避开这次的缺陷，成了现成的替代方案。\n\n把这几天的事按时间排开：\n\n12 月 2 日，NSA 发通知催促各方换锁，称收到“前沿 AI 公司”的非公开通报，没有点名。\n\n12 月 3 日，市场陷入恐慌。受底层密码被波及的担忧影响，比特币单日跌幅超 10%，跌至两年多低点。\n\n12 月 5 日，OpenAI 和 Anthropic 出面认领，称发现问题后向美国政府做了报告，并与官方商讨公开范围与时机。几分钟后，白宫账号转发国家情报总监 Jay Clayton 的表态，称双方做了“前所未有的协调”。\n\n【哪把锁出了问题？】\n\n声明隐去了技术细节：没说是哪种算法、哪个模型，没说人类和 AI 分担了多少工作，没提距离实战攻击差多少步。\n\n两家表示，内部缩小了知情范围，升级了前沿模型的安保，给商用和内部模型加了防护，阻止 AI 协助他人开发密码攻击。\n\n这和先前的媒体报道吻合。11 月 30 日 The Information 报道，OpenAI 首席研究官要求研究员停止用公司模型攻克密码学难题。12 月 3 日《纽约时报》援引知情人称，NSA 前几周要求两家暂停密码学研究，后续工作交给一个与 NSA 配合的小团队。\n\n外界根据线索做了推断：\n\n《金融时报》援引知情人称，老牌算法 RSA-2048 没有被攻破。密码学工程师 Filippo Valsorda 对照 NSA 的排查清单，用排除法推断问题出在“256 位椭圆曲线”上。\n\n今天多数网站加密、聊天软件 Signal、程序员登录服务器的 SSH 靠它运行。比特币钱包签名用的算法属于它的近亲，这引发了前几天的币圈抛售。\n\n这是专家的个人推断，官方没有证实。\n\n【和前几天的“量子论文”无关】\n\n11 月 30 日，Anthropic 公开过四篇论文，提出一种攻击新一代“后量子标准”的量子算法。不少人以为 NSA 的警告冲着这篇论文来。\n\n联合声明做了澄清：两件事无关。\n\n外部密码学专家组、英国网安中心和美国 NIST 评估了那几篇公开论文，结论是算法跑不起来。运行它所需的量子算力是天文数字，现实中没有这种机器，新标准安全。\n\n眼下是两件独立的事：公开论文针对“新锁”，停留在纸面；保密发现针对今天主流的“老锁”，这是全行业着急换锁的原因。\n\n【全行业抢在 2027 年换锁】\n\n对比几份时间表：\n\n美国政府今年 6 月给联邦核心系统定的期限是 2030 到 2031 年底。12 月 3 日，Cloudflare 把整体迁移的期限从 2029 年提前到 2027 年。OpenAI 和 Anthropic 定在 2027 年上半年，比政府要求早三年多。\n\n棘手之处在于，“数字证书和签名”得跟着赶工。\n\n密码学在网上承担两项工作。第一项是“说暗语”防偷听。黑客今天解不开密文，可以把数据存下来，等几年后算力够了去破解。各大公司前几年启动了这部分的升级。\n\n第二项是“盖公章”防冒充，证明用户打开的是真银行网站，而不是钓鱼网站。过去业内认为换公章不用急，因为核验身份发生在当下，日后破解了旧公章，改不了过去的交易记录。\n\nAI 加快了密码破解的进度。如果短期内有人具备伪造公章的能力，互联网的身份信任体系会失效。全网更换证书需要好几年周期，留给行业的时间不多了。\n\n【图灵奖得主的看法】\n\n声明引用了图灵奖得主、MIT 密码学教授 Shafi Goldwasser 12 月 4 日在《财富》发表的文章。\n\n她认为现代密码学的数学根基稳固，AI 找出弱点是好事。发现隐患后做非公开通报、给防守方留出换锁时间，做法合理。\n\n但她反对把“谨慎披露”变成“放慢研究”。数学规律不分国界，停掉本国的正当研究，挡不住对手靠自己算出相同的结果。\n\n两家公司在声明里引用了这句话，补充说：“美国的实验室不是唯一的研究实验室。”他们表态，今后发布新模型前，会继续测试模型的密码学能力。\n\n【普通人和企业需要做什么】\n\n普通人不用恐慌，不用做特殊操作。保持手机系统、电脑和浏览器的自动更新，新版软件会换上后量子加密。科技公司在后台承担了升级工作。Cloudflare 公布的数据显示，经过它网络的真人连接中，73% 用上了后量子加密。\n\n企业和开发者需要行动起来。按照 NSA 的六步指引，盘点系统里使用 RSA 和椭圆曲线的位置：网站和接口升级到 TLS 1.3，开启新旧叠加的后量子密钥交换；进度慢的证书、代码签名和写死在硬件里的底层验证，需要列入排期。\n\n【补充说明】\n\n两家公司没有公开具体方法，外界无法核实弱点的严重程度。《纽约时报》和《金融时报》的消息源是匿名知情人，官方没有证实。Goldwasser 参与创办的公司销售同态加密产品，她在《财富》文章后半段介绍了这类技术，《财富》在文中做了说明。\n\n相关链接：\n• Anthropic 声明：https://t.co/4vpkNFrYzU\n• OpenAI 声明：https://t.co/ugi844WqzE\n• NSA 新闻稿：https://t.co/qh7sCN52Fm\n• NIST 声明：https://t.co/cLigK0WLL0\n• Goldwasser《财富》文章：https://t.co/AgAOqMzxWv\n• Cloudflare 新时间表：https://t.co/9PijjU7UX0",
+      "created_at": "Sun Dec 06 00:02:07 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2128932614069444731",
+        "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://t.co/u7jSSrQkbB https://t.co/YSPor3KMnh",
+        "created_at": "Fri Dec 04 19:21:03 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2128932130839523328",
+            "url": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1353836358901501952",
+          "name": "Anthropic",
+          "screen_name": "AnthropicAI",
+          "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://t.co/FhDI3KQh0n.",
+          "followers_count": 2067728,
+          "friends_count": 2,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1583,
+          "favorite_count": 17149,
+          "reply_count": 1137,
+          "quote_count": 1123
+        }
+      },
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 75,
+        "reply_count": 39,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2129368468474699855",
+      "text": "RT @VesselGhost1984: The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang. Even past midnight last night, they w…",
+      "created_at": "Sun Dec 06 00:12:59 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2129263575667515602",
+        "text": "The Asian American \"elites\" from Princeton and Harvard are hunting Jensen Huang. Even past midnight last night, they were still skinning him alive. Gleefully.\n\nNot one of them, not a single one, has said a word for Jacky Liang.\n\nNot one.\nAnd @RepGraceMeng , chair of the Congressional Asian Pacific American Caucus, is still out there thanking the mayor. Thanking him.",
+        "created_at": "Sat Dec 05 17:16:10 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2129262253417349120",
+            "url": "https://pbs.twimg.com/media/HYyovPiWwAAfd7i.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "320716790",
+          "name": "Leo Underwood",
+          "screen_name": "VesselGhost1984",
+          "description": "National award-winning publisher. Editorial Board Member of The Effective Altruism Ledger (IEAP). Research: AI safety, Anthropic&EA political action. AKA梁一梦",
+          "followers_count": 9408,
+          "friends_count": 808,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 107,
+          "favorite_count": 749,
+          "reply_count": 65,
+          "quote_count": 17
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 107,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    }
+  ]
+}

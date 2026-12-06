@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 273926,
+    "followers_count": 273949,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261205",
-  "last_updated": "2026-12-05T19:49:17.095250",
-  "tweet_count": 9,
+  "last_updated": "2026-12-06T01:27:10.989851",
+  "tweet_count": 12,
   "tweets": [
     {
       "id": "2129049238692827583",
@@ -400,6 +400,143 @@
       "stats": {
         "retweet_count": 1,
         "favorite_count": 3,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2129327785533444505",
+      "text": "AI 原生开发，像 Anthropic 这样没什么历史包袱，Token 无限是摸索了很多经典实践的，其中软件生命周期相关的两篇推荐阅读：\n《The AI-native SDLC playbook》\n《How Anthropic secures its AI-native software development lifecycle》\n\n在软件工程中，无论你采用瀑布模型还是敏捷开发，每个软件项目或者迭代都有一个生命周期：计划、设计、构建（编码）、测试、部署和维护。\n\n以前构建是耗时最多成本最高的，但随着 AI 编程能力突飞猛进，构建成本大幅降低，时间也急剧缩短，但是其他阶段比如计划、设计、测试的时间并没有大幅缩短。\n\n这意味着其他阶段就成了瓶颈，需要相应的作出改变。\n\nAnthropic 的做法就是把整个周期接成一个环，每个阶段完成后通过文档和共享代码库传递给下一个阶段，让这个环能自动运转起来。\n\n一些规则放在 Skill 里面让 AI 遵守，同时要有 Hooks 在关键阶段让脚本去强制验证，确保 AI 严格遵守文档的约束。\n\n人的作用则变成了：\n1. 定方向：决定做什么和怎么做\n2. 验收：看 AI 做的结果对不对\n3. 把关（背锅）：一些敏感或重要的操作（比如生产环境的部署）要人确认\n4. 盯着环转的对不对：这个环的运转还是需要人盯着，有问题卡住了要及时排除，有问题也要调整。\n\n《The AI-native SDLC playbook》https://t.co/w5Ca9PC6rs\n《How Anthropic secures its AI-native software development lifecycle》\nhttps://t.co/QSgQMGaFBU",
+      "created_at": "Sat Dec 05 21:31:19 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2129322536924037120",
+          "url": "https://video.twimg.com/amplify_video/2129322536924037120/vid/avc1/1920x1080/PiNfUJ5puDf31_KO.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2129322574639230976",
+          "url": "https://video.twimg.com/amplify_video/2129322574639230976/vid/avc1/1920x1080/aFooEYH33mMkgHNs.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2129271386413941043",
+        "text": "仔细反复阅读：\n《The AI-native SDLC playbook》\nhttps://t.co/THwYXdHFzB\n《How Anthropic secures its AI-native software development lifecycle》\nhttps://t.co/THwYXdHFzB\n\nhttps://t.co/nEU0euFBny",
+        "created_at": "Sat Dec 05 17:47:13 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 273949,
+          "friends_count": 1807,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 11,
+          "favorite_count": 52,
+          "reply_count": 6,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 33,
+        "favorite_count": 128,
+        "reply_count": 41,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2129336736497139807",
+      "text": "Gemini 又重置了👍",
+      "created_at": "Sat Dec 05 22:06:53 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2129336314948681895",
+        "text": "Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!",
+        "created_at": "Sat Dec 05 22:05:13 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1086145626633494528",
+          "name": "Varun Mohan",
+          "screen_name": "_mohansolo",
+          "description": "building @antigravity @GoogleDeepMind",
+          "followers_count": 178393,
+          "friends_count": 178,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 630,
+          "favorite_count": 12423,
+          "reply_count": 1476,
+          "quote_count": 722
+        }
+      },
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 29,
+        "reply_count": 22,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2129342639971717358",
+      "text": "RT @yuyy614893671: 今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头\n\n大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅\n\n他的家人表示，他们不想复仇。他们要的是正义\n\n每个乘坐那趟地铁的人都应该能活着回家 https://t.co/D…",
+      "created_at": "Sat Dec 05 22:30:21 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2129339851749417023",
+        "text": "今天发生在纽约的：为了Jacky Liang呼吁正义的人们走上街头\n\n大批民众手持美国国旗，为他走过布鲁克林大桥，前往市政厅\n\n他的家人表示，他们不想复仇。他们要的是正义\n\n每个乘坐那趟地铁的人都应该能活着回家 https://t.co/D1OlbiEn0Q",
+        "created_at": "Sat Dec 05 22:19:16 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2129303444603150336",
+            "url": "https://video.twimg.com/amplify_video/2129303444603150336/vid/avc1/1920x1080/yBR4MiqDOTzUUhvr.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1597654998971604992",
+          "name": "金融汪",
+          "screen_name": "yuyy614893671",
+          "description": "中美宏观经济数据/政策分析；前沿技术/行业追踪；上市公司深度研究；over 15年买方投资/研究经验",
+          "followers_count": 72666,
+          "friends_count": 650,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 50,
+          "favorite_count": 331,
+          "reply_count": 31,
+          "quote_count": 7
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 50,
+        "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
       }

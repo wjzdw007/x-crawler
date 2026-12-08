@@ -1,0 +1,257 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 274582,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261208",
+  "last_updated": "2026-12-08T12:46:22.187728",
+  "tweet_count": 5,
+  "tweets": [
+    {
+      "id": "2130131316016554356",
+      "text": "AI 就是老板最喜欢的员工：无条件执行，不质疑，不反对，任劳任怨。\n\n你让它清理一半代码，不会考虑这要求是不是合理，让清理就清理，哪怕搞出其他问题，反正出问题又不用它背锅，它只管这清理一半代码的目标是达成了。",
+      "created_at": "Tue Dec 08 02:44:16 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130112909523202230",
+        "text": "请 Gemini 4 Neon 给一个我基本 100% 用 GPT 写的项目，说了那句话：「在不影响功能的情况下，清理一半的代码。」\n\n最后 Neon 得出结论：纯 Swift 代码可稳健净削减 40%–48%（约 5.8 万–7.0 万行）。\n\n天呐，GPT 你是堆了多少屎山代码。 https://t.co/eJkky4gw0F",
+        "created_at": "Tue Dec 08 01:31:07 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2130112904360013824",
+            "url": "https://pbs.twimg.com/media/HY-uZpPasAAQ29_.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "121908437",
+          "name": "图拉鼎",
+          "screen_name": "tualatrix",
+          "description": "新晋奶爸，生活在杭州良渚的开发者。最近在打造 PopAgent，欢迎体验👉 https://t.co/DXj2cUky6H",
+          "followers_count": 114394,
+          "friends_count": 1462,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 120,
+          "reply_count": 52,
+          "quote_count": 7
+        }
+      },
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 99,
+        "reply_count": 115,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2130140479992090750",
+      "text": "RT @kenpusney: 每次回 Twitter，必然看到有人锐评。\n\n求求你们看完 GOF 至少前两章再探讨好吗？不要老是把你们看到的二手言论随便拿出来丢人了。\n\n这书从前言开始就说，不要盯着 23 个设计模式不放了，而且早在最前面就把基本的设计方法都告诉你们了。\n\n另外…",
+      "created_at": "Tue Dec 08 03:20:41 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2130138484023464304",
+        "text": "每次回 Twitter，必然看到有人锐评。\n\n求求你们看完 GOF 至少前两章再探讨好吗？不要老是把你们看到的二手言论随便拿出来丢人了。\n\n这书从前言开始就说，不要盯着 23 个设计模式不放了，而且早在最前面就把基本的设计方法都告诉你们了。\n\n另外，什么 Dylan/Lisp 不需要设计模式的说法，原书也早有说明。包括强调发现模式比命名模式要简单；了解“为什么”比“做什么”更重要；以及如何应用这套流程去增量式开发等等。",
+        "created_at": "Tue Dec 08 03:12:45 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2130138472220622848",
+            "url": "https://pbs.twimg.com/media/HY_Fp48agAA4pmV.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2130010175675179317",
+          "text": "在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。\n\n设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。\n\n设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。\n\n很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。\n\n1. 先有场景，才有模式\n\n《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。\n\n注意顺序很重要，是先有问题，再有解决方案，最后才有名字。\n\n但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。\n\n这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。\n\n但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。\n\n《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。\n\n2. 很多模式是在弥补语言的不足\n\nPeter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。\n\n今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。\n\n3. 设计模式的优势在 AI 时代已经没什么了\n\n设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。\n\n现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。\n\n4. 提早套模式会拖慢 AI 的反馈效率。\n\n智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。\n\n抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。\n\n5. 真正重要的是软件工程和系统架构\n\n设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。\n\n只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。\n\n反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。\n\n在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。",
+          "created_at": "Mon Dec 07 18:42:54 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "3178231",
+            "name": "宝玉",
+            "screen_name": "dotey",
+            "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+            "followers_count": 274582,
+            "friends_count": 1808,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 37,
+            "favorite_count": 399,
+            "reply_count": 104,
+            "quote_count": 18
+          }
+        },
+        "user": {
+          "id": "19064875",
+          "name": "Kimmy",
+          "screen_name": "kenpusney",
+          "description": "一切问题的根源在于路径依赖。Path dependency is the root of all evil.\n\nprev. @thoughtworks & @CloudKitchens\n\nhttps://t.co/rZ8n22eG27",
+          "followers_count": 511,
+          "friends_count": 282,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 39,
+          "reply_count": 3,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130140717276438916",
+      "text": "如果 AI 能提出反对的意见相对就靠谱多了\nhttps://t.co/KclVFXjqUI",
+      "created_at": "Tue Dec 08 03:21:37 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130133265893949736",
+        "text": "Gemini 4 Neon 不是这样的，它聪明得多，不是无条件执行的。\n\n我的百万行代码的 PopAgent 项目，同样的提示词，它告诉我，删除不掉，只能优化约几千行。 https://t.co/r2RZkdDbLk",
+        "created_at": "Tue Dec 08 02:52:01 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2130133258457542656",
+            "url": "https://pbs.twimg.com/media/HY_A6aKbcAAL3qz.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2130133258444918784",
+            "url": "https://pbs.twimg.com/media/HY_A6aHa0AABESQ.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "121908437",
+          "name": "图拉鼎",
+          "screen_name": "tualatrix",
+          "description": "新晋奶爸，生活在杭州良渚的开发者。最近在打造 PopAgent，欢迎体验👉 https://t.co/DXj2cUky6H",
+          "followers_count": 114394,
+          "friends_count": 1462,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 35,
+          "reply_count": 14,
+          "quote_count": 3
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 14,
+        "reply_count": 12,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130185003959021891",
+      "text": "这类本地知识库检索，推荐使用 Google 的 EmbeddingGemma 2，速度快，支持多模态，资源消耗也不大，普通 Mac 就能跑。\n\nhttps://t.co/y9gZe8CqQl",
+      "created_at": "Tue Dec 08 06:17:36 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130134152955527248",
+        "text": "我想做一个本地的知识库，然后我只要输入一点关键词，或者几个字就可以找出我想要的东西，然后我就可以把我的文档，网站链接，资料什么的都放进去就可以用了。朋友们，有什么推荐的吗？我想要纯本地，在mac上能跑得动的。我找几个开源的试了一下，发现mac的性能带不起来",
+        "created_at": "Tue Dec 08 02:55:32 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1876613242887282688",
+          "name": "刘佳怡",
+          "screen_name": "liujiayi1111",
+          "description": "生活类博主，分享心情、吐槽、碎碎念，偶尔掉落日常生活碎片。不互fo，只关注自己感兴趣的。LOL游戏主播。被Tauri伤透两回，再也不喜欢Tauri了！",
+          "followers_count": 15277,
+          "friends_count": 175,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 142,
+          "reply_count": 132,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 64,
+        "favorite_count": 460,
+        "reply_count": 87,
+        "quote_count": 10
+      }
+    },
+    {
+      "id": "2130185239683293664",
+      "text": "DigUp 这个项目可以作为一个参考，不过好久没更新了\nhttps://t.co/fjOJN1X2Uq",
+      "created_at": "Tue Dec 08 06:18:32 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130152677229384066",
+        "text": "@liujiayi1111 这个是版本答案\nhttps://t.co/8uxhR68pGT",
+        "created_at": "Tue Dec 08 04:09:09 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1657474831",
+          "name": "Gorden Sun",
+          "screen_name": "Gorden_Sun",
+          "description": "只发AI相关信息，个人维护的AI资讯日报（已连续日更3年）👇",
+          "followers_count": 71367,
+          "friends_count": 1764,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 24,
+          "reply_count": 1,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 10,
+        "reply_count": 5,
+        "quote_count": 0
+      }
+    }
+  ]
+}

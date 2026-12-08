@@ -1,0 +1,552 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 274435,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261207",
+  "last_updated": "2026-12-08T01:09:28.963840",
+  "tweet_count": 11,
+  "tweets": [
+    {
+      "id": "2129962742786277793",
+      "text": "MCP 解决了工具调用的统一标准\nSkill 解决了 LLM 专业领域技能不足的问题\nArtifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。\n\n1. 所见即所得\n\nSkill 很好，但是它的结果除非你起个浏览器页面，否则看不到。\n\n比如你让 Agent 做一个视频，你希望马上就能看到做成了什么样子，而不是等半小时以上才看到最终成品视频，这时候想调整已经烧了很多 Token 了。\n\n2. Agent 和 人一起更好的协作\n\n比如说你让 Agent 帮你写一篇文章，你需要修改，最佳交互不是你截图或者写一堆提示词，而是像 word 里面的批注，写几句评论让 Agent 去修改，Agent 可以给你建议，并且 Agent 修改的记录在 History 里面可以查可以看。\n\n比如说团队设计师做好了设计稿，除了可以让 Agent 修改，还应该可以让团队其他同事在设计稿上评论批注给出反馈，最后设计师让 Agent 直接去基于批注去统一调整修改。\n\n3. Agent 友好的作品\n\n所有传统软件都是为人设计的，就算你加上 MCP，Agent 用起来并不一定顺手。\n\n让 Agent 直接操作 PowerPoint，做出来的多半不好看，因为这不是它熟悉的格式，而 HTML 就不一样，它有足够的训练，能做的很漂亮，并且生成的结果交给其他 Agent 也很容易读取和修改。\n\nFigma 很专业，通过 MCP 也能操作，但是当 AI 把有效的注意力都花在怎么操作时，就难用它做出好看的页面。\n\n剪映很专业，通过 MCP 也能操作，但是不如 Agent 自己写脚本编辑视频高效。\n\n4. 本地优先\n\nClaude Artifacts 做的最好，但是你所有的数据都在它的云端，你无法本地做版本管理，你的账号一被封就都没有了。\n\n所以 Artifacts 作品应该是你本地的资产，让你随时随地可以访问和管理。\n\n这就是 Open Artifacts 在做的事情。\n\n你可能不需要再多一个 Agent Harness 了，但每个 Harness 都需要 Artifacts。\n\nhttps://t.co/dQQSmtTA4A",
+      "created_at": "Mon Dec 07 15:34:25 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2129962594601402369",
+          "url": "https://video.twimg.com/amplify_video/2129962594601402369/vid/avc1/1920x1080/BmZ1RPd-UcFB-vmw.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2129920597895348266",
+        "text": "卧槽，感觉宝玉这个开源项目是 aiagent 下一阶段必争之地啊\n\n初看介绍还以为是 orca 内置浏览器的编辑功能\n让 ai 掰扯了一番，发现大有不同\n最主要是所见即所得！\n\n想想每次看 ai 给的 prd、流程是否痛苦\n但又不得不看，如果做成适合人阅读的可视化界面\n是不是就轻松多了\n\n然后再在上面拖拽、增删改\n避免多次交互的同时还能保持效果\n\n想想就牛，，接下去得看看如何结合自己的场景用好它～",
+        "created_at": "Mon Dec 07 12:46:57 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2129919689501384704",
+            "url": "https://pbs.twimg.com/media/HY7-rDzXIAAVcXa.png"
+          },
+          {
+            "type": "photo",
+            "id": "2129920588718194689",
+            "url": "https://pbs.twimg.com/media/HY7_fZpWwAEW2kz.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1923215615227199489",
+          "name": "赖叔 | LaiShu.ai",
+          "screen_name": "hiheimu",
+          "description": "前制造业 IT 研发经理｜曾带百人团队\n记录重返 AI 时代的学习、思考与判断\nAI in use · thinking out loud",
+          "followers_count": 1772,
+          "friends_count": 578,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 13,
+          "reply_count": 3,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 44,
+        "favorite_count": 268,
+        "reply_count": 41,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2129965825423806904",
+      "text": "作为《软件工程之美》作者，我是懂软件工程的。\n\n1. 是不要“过早” 优化，不是不要优化\n\n2. 过早优化不是说没价值，而是你花了大量精力收益是有限的\n\n3. 要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。\n\n4. Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化\n\n5. 真正有效的性能性能优化是：先度量 -> 找瓶颈 -> 再优化 -> 后复测，也是一个 Loop\n\n6. 有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）\n\nhttps://t.co/B4wm1piDo9",
+      "created_at": "Mon Dec 07 15:46:40 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2129935053497270427",
+        "text": "@dotey 你根本不懂软件工程，等屎山了在优化？ 设计模式估计你也听不懂，算了",
+        "created_at": "Mon Dec 07 13:44:23 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1339474375905406976",
+          "name": "Jan cai",
+          "screen_name": "Jason_yes1",
+          "description": "AI Dev",
+          "followers_count": 18,
+          "friends_count": 229,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 0,
+          "reply_count": 2,
+          "quote_count": 0
+        }
+      },
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 62,
+        "reply_count": 5,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2129979792091197727",
+      "text": "RT @beiligarden: 在反对亚裔歧视这件事上，韩裔群体觉悟高，必须给他们点赞！\n美国韩裔作家 Euny Hong（洪允熙）曾于2020年在《纽约时报》发表过一篇评论文章：\n《为什么我不再告诉别人我不是中国人》(Why I’ve Stopped Telling Peo…",
+      "created_at": "Mon Dec 07 16:42:10 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2129860481162653802",
+        "text": "在反对亚裔歧视这件事上，韩裔群体觉悟高，必须给他们点赞！\n美国韩裔作家 Euny Hong（洪允熙）曾于2020年在《纽约时报》发表过一篇评论文章：\n《为什么我不再告诉别人我不是中国人》(Why I’ve Stopped Telling People I’m Not Chinese)。\n她在文章中回忆，自己小时候在美国经常遭遇反亚裔言语攻击。父母和教会里的长辈曾教孩子们，当别人把他们误认为中国人时，应该回答：“我不是中国人，我是韩国人。”\n新冠疫情暴发初期，她也曾担心自己被误认为中国人，从而遭受歧视。\n但后来她开始反思：当别人歧视中国人时，如果自己的第一反应是赶紧证明自己不是中国人，实际上就已经在默认这种歧视可以被接受，只要受害者不是自己。\n她最终意识到，面对针对任何族裔的种族歧视，我们应该感到愤怒，而不是急着撇清关系。\n反对歧视，不应该以证明自己不属于受歧视的群体为前提。",
+        "created_at": "Mon Dec 07 08:48:04 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2129860474955051008",
+            "url": "https://pbs.twimg.com/media/HY7I0UbXMAA_CA6.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2129765339411943706",
+          "text": "目前给梁杰才捐款第一名的是\n\nKen Jeong（中文常译作郑肯，捐款 $15,000）是美国著名的韩裔喜剧演员、脱口秀艺人！！！同时也是一名拥有行医执照的内科医生。\n\n哥们，我常看你的脱口秀啊。\n\n目前捐款榜头两位皆为韩裔。\n\n在美国面对种族歧视的时候，韩国人最猛。要干仗，人家敢动枪，要捐款，人家也是第一名。韩裔这一波好感度刷满了。有事是真上啊。😭😭😭😭😭😭😭😭😭😭",
+          "created_at": "Mon Dec 07 02:30:00 +0000 2026",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2129765071157161984",
+              "url": "https://pbs.twimg.com/media/HY5yDFlbcAAmJ48.jpg"
+            },
+            {
+              "type": "photo",
+              "id": "2129765071169683456",
+              "url": "https://pbs.twimg.com/media/HY5yDFoagAAI3ez.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1239436070292320257",
+            "name": "铁手（3卧槽版）",
+            "screen_name": "0427SMtieshou",
+            "description": "每日精进，日拱一卒。\n卧槽卧槽卧槽，三卧槽理论创始人。",
+            "followers_count": 95761,
+            "friends_count": 3527,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1746,
+            "favorite_count": 22623,
+            "reply_count": 608,
+            "quote_count": 183
+          }
+        },
+        "user": {
+          "id": "200245546",
+          "name": "北藜",
+          "screen_name": "beiligarden",
+          "description": "定居北欧 / 乡下人的牧歌 / 无党无派 / 键政纯属好奇",
+          "followers_count": 6655,
+          "friends_count": 1421,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 485,
+          "favorite_count": 5109,
+          "reply_count": 116,
+          "quote_count": 60
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 485,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130001114451890401",
+      "text": "RT @MagicLizi: 最近大家用 GitHub 管项目越来越多，但对游戏开发来说，GitHub 原生 LFS 在 国内确实太折磨人（国外网络不太清楚），反正我自己拉取动辄 1 MB/s 上下、大批量经常超时断连，流量包还贵、超额直接锁库。  \n\n所以顺手用 Rust 写…",
+      "created_at": "Mon Dec 07 18:06:53 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2129911842718024165",
+        "text": "最近大家用 GitHub 管项目越来越多，但对游戏开发来说，GitHub 原生 LFS 在 国内确实太折磨人（国外网络不太清楚），反正我自己拉取动辄 1 MB/s 上下、大批量经常超时断连，流量包还贵、超额直接锁库。  \n\n所以顺手用 Rust 写了个开源方案 fp-super-lfs：代码依然留在 GitHub，只把 Git LFS 大文件切到自己团队的阿里云 OSS。服务端只负责鉴权和签发预签名链接，大文件流量零中转、不吃服务器带宽。 \n\n两个我自己真实项目的数据\n\n1. 中型游戏项目（约 5 万个 LFS 对象 / 20 GB+） 拉取 924 个文件（213 MB）： - 原生 GitHub LFS：190.1s（3 分 10 秒），均速 1.1 MB/s - 切到 OSS 后：15.5s，均速 13.7 MB/s 综合提速 12.2 倍（大文件 15.8 倍，密集小文件 10.4 倍），省掉 92% 等待时间。\n\n2. 大型商业游戏项目（54 万+ 历史 LFS 对象 / 87 GB，全量迁完逐字节零丢失） - 同批 30 个真实资产（15.4 MB，16 并发）：原生 9.6s（1.6 MB/s）→ OSS 1.3s（12.0 MB/s），提速 7.5 倍；Batch API 响应 1.9s → 0.07s（快 27 倍+） - 同批 80 个真实资产（47 MB，16 并发）：原生跨境直接超时失败（>120s），切 OSS 后 3.7s（12.9 MB/s）零报错拉完\n\n有兴趣的自取，我觉得核心优势还是快和省钱....Github 的lfs 太蛋疼了\n\nhttps://t.co/RCuJPg86F9",
+        "created_at": "Mon Dec 07 12:12:09 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1448486272394166272",
+          "name": "神奇的梨子",
+          "screen_name": "MagicLizi",
+          "description": "Flash Party x Cindy",
+          "followers_count": 283,
+          "friends_count": 157,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 17,
+          "reply_count": 2,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130001959339852248",
+      "text": "RT @ryolu_: went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a cho…",
+      "created_at": "Mon Dec 07 18:10:15 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2129929845006303729",
+        "text": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance\n\nwatch on YouTube:",
+        "created_at": "Mon Dec 07 13:23:41 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2129898976619135356",
+          "text": "@ryolu_ 完整節目：https://t.co/BO4IBoijUU",
+          "created_at": "Mon Dec 07 11:21:02 +0000 2026",
+          "lang": "ja",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "7007922",
+            "name": "fox hsiao",
+            "screen_name": "pirrer",
+            "description": "https://t.co/ADltMSqInz A starter, Founder of iCook / INSIDE",
+            "followers_count": 28425,
+            "friends_count": 1429,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1,
+            "favorite_count": 34,
+            "reply_count": 1,
+            "quote_count": 1
+          }
+        },
+        "user": {
+          "id": "18233920",
+          "name": "Ryo Lu",
+          "screen_name": "ryolu_",
+          "description": "Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
+          "followers_count": 102556,
+          "friends_count": 1863,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 17,
+          "favorite_count": 312,
+          "reply_count": 25,
+          "quote_count": 7
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 17,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130002039350468708",
+      "text": "RT @pirrer: 我在 X 上追蹤 @ryolu_ 好一段時間，某天忽然看到他宣布離開 Cursor、離開舊金山；過了一陣子，人已經搬到台北。\n\n這位大大拒絕過 Notion 開出的 1% 股份，也在 SpaceX 收購之前離開了 Cursor；沒想到，他就這樣申請了就業…",
+      "created_at": "Mon Dec 07 18:10:34 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2129898954250940897",
+        "text": "我在 X 上追蹤 @ryolu_ 好一段時間，某天忽然看到他宣布離開 Cursor、離開舊金山；過了一陣子，人已經搬到台北。\n\n這位大大拒絕過 Notion 開出的 1% 股份，也在 SpaceX 收購之前離開了 Cursor；沒想到，他就這樣申請了就業金卡來到台灣，我們也很榮幸邀請他來上節目。\n\nRyo Lu 在舊金山科技圈待了將近十年，先後在 Stripe、Notion、Cursor 做設計。他 8 月 10 日宣布離職，比 SpaceX 完成收購早 4 天；9 月搬到台北。他在《塞掐 Side Chat》說，那張就業金卡，其實是 AI 幫他申請的。\n\n他說，這個決定起於 7 月底的一頓火鍋。那天他和 Notion 執行長 Ivan Zhao 吃飯，兩人隨口聊到，他要不要去台灣開一家東北菜混法國菜的餐館。\n\n後來，他問 AI 代理 Grok Bot，說在舊金山的生活會讓他壞掉，該搬去哪裡，得到的答案是台灣、新加坡、香港。\n\n他接著叫 Grok Bot 把這幾個地方的簽證都申請一遍，再自己比較哪裡更適合生活，最後選了台灣。\n\n搬來 2、3 個月，他說台灣跟他想像的很像，有自然、有海、有山，也有人味。他也覺得台灣該好好宣傳，因為很少有人會想到要搬來台灣生活；美國人辭掉工作想搬家，想到的是日本、巴黎。\n\n如果你想知道：\n- 他為什麼在收購完成前離開 Cursor\n- Notion 開出 1% 股份，他為什麼說不要\n- 他在 Cursor 裡找到的那個隱藏開關\n- AI 時代做產品，他看到的兩條路\n\n完整節目連結放在回覆 👇",
+        "created_at": "Mon Dec 07 11:20:56 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2129898944432128000",
+            "url": "https://pbs.twimg.com/media/HY7rziZbQAAkRs-.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "7007922",
+          "name": "fox hsiao",
+          "screen_name": "pirrer",
+          "description": "https://t.co/ADltMSqInz A starter, Founder of iCook / INSIDE",
+          "followers_count": 28425,
+          "friends_count": 1429,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 17,
+          "favorite_count": 172,
+          "reply_count": 8,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 17,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130010175675179317",
+      "text": "在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。\n\n设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。\n\n设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。\n\n很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。\n\n1. 先有场景，才有模式\n\n《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。\n\n注意顺序很重要，是先有问题，再有解决方案，最后才有名字。\n\n但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。\n\n这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。\n\n但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。\n\n《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。\n\n2. 很多模式是在弥补语言的不足\n\nPeter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。\n\n今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。\n\n3. 设计模式的优势在 AI 时代已经没什么了\n\n设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。\n\n现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。\n\n4. 提早套模式会拖慢 AI 的反馈效率。\n\n智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。\n\n抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。\n\n5. 真正重要的是软件工程和系统架构\n\n设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。\n\n只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。\n\n反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。\n\n在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。",
+      "created_at": "Mon Dec 07 18:42:54 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2129965825423806904",
+        "text": "作为《软件工程之美》作者，我是懂软件工程的。\n\n1. 是不要“过早” 优化，不是不要优化\n\n2. 过早优化不是说没价值，而是你花了大量精力收益是有限的\n\n3. 要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。\n\n4. Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化\n\n5. 真正有效的性能性能优化是：先度量 -> 找瓶颈 -> 再优化 -> 后复测，也是一个 Loop\n\n6. 有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）\n\nhttps://t.co/B4wm1piDo9",
+        "created_at": "Mon Dec 07 15:46:40 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 274435,
+          "friends_count": 1808,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 62,
+          "reply_count": 5,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 22,
+        "favorite_count": 214,
+        "reply_count": 52,
+        "quote_count": 8
+      }
+    },
+    {
+      "id": "2130010707324440917",
+      "text": "在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。\nhttps://t.co/pGwObj3kpl",
+      "created_at": "Mon Dec 07 18:45:00 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130010175675179317",
+        "text": "在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。\n\n设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。\n\n设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。\n\n很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。\n\n1. 先有场景，才有模式\n\n《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。\n\n注意顺序很重要，是先有问题，再有解决方案，最后才有名字。\n\n但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。\n\n这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。\n\n但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。\n\n《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。\n\n2. 很多模式是在弥补语言的不足\n\nPeter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。\n\n今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。\n\n3. 设计模式的优势在 AI 时代已经没什么了\n\n设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。\n\n现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。\n\n4. 提早套模式会拖慢 AI 的反馈效率。\n\n智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。\n\n抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。\n\n5. 真正重要的是软件工程和系统架构\n\n设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。\n\n只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。\n\n反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。\n\n在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。",
+        "created_at": "Mon Dec 07 18:42:54 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 274435,
+          "friends_count": 1808,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 22,
+          "favorite_count": 214,
+          "reply_count": 52,
+          "quote_count": 8
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 6,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130038327827206483",
+      "text": "RT @mengdi_en: My Downloads folder is full of random files I've saved on the fly: school forms to print, my son's homework, asset images, s…",
+      "created_at": "Mon Dec 07 20:34:46 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2129991330462122316",
+        "text": "My Downloads folder is full of random files I've saved on the fly: school forms to print, my son's homework, asset images, slide decks from coworkers... I wanted an AI agent to maintain this folder long-term -- not just a one-time cleanup, but safely, consistently, and without burning tokens every run.\n\nSo I built tidybot.\n\nJust telling an agent \"clean up my Downloads folder\" usually runs into three problems:\n\n- Trust: it tends to write scripts and run raw shell commands, which makes accidents way too easy.  (We've all seen the horror stories on X of agents accidentally deleting important files!)\n- Consistency: every run, it either spends time re-learning your folder structure or just invents a new one.\n- Token Cost: writing code or taking screenshots to read PDFs and Office docs burns through tokens fast.\n\ntidybot is built to solve all three:\n\nSafe & controllable: the agent only proposes a plan. Nothing touches disk until you review and approve it in the terminal or browser UI—and you can undo the entire batch in one click.\n\nLong-term consistency: define your folder rules in plain language, and every future run follows the exact same logic.\n\nLow token cost: built-in parsing for PDFs (CJK supported), DOCX, PPTX, and XLSX, automatic duplicate detection, secret redaction, and cached file summaries so future runs don't re-read old files.\n\nAs a bonus, those summaries are saved for later use. After a cleanup, you can run \"tidybot find\" to search inside your files, not just their filenames.\n\nI also built a dedicated web UI so you can easily inspect and tweak the plan before applying it.\n\nGive it a try! Install it from npm and tell your agent: \"Run tidybot guide and set up\"",
+        "created_at": "Mon Dec 07 17:28:01 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2129989830671032320",
+            "url": "https://video.twimg.com/amplify_video/2129989830671032320/vid/avc1/3810x2160/FLdvq7C0l45D6RVf.mp4?tag=29",
+            "bitrate": 25128000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1499830214565765125",
+          "name": "Mengdi Chen",
+          "screen_name": "mengdi_en",
+          "description": "👋 • engineering @NormalComputing • Ex-Meta (React Core team @reactjs, @reactdevtools)",
+          "followers_count": 2094,
+          "friends_count": 287,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 60,
+          "reply_count": 11,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130072345351987495",
+      "text": "Lenny 上次发行业招聘报告，其中关于  UXR 这个职业，他问了句：“UXR 岗位会不会消亡”，估计这话争议挺大，所以他又修改了原文，删除了这句话，对 UXR 的职业前景重新做了解读：\n\n“UXR 这个岗位不会消失，只是公司招得更少、要的人更资深。”\n\n同样的结论，换了一种说法，好让 UXR 的同行看的时候能好受一点。其实没关系，软件工程师已经接受这种改变了。\n\nUXR 是 User Experience Researcher 的缩写，中文叫用户体验研究员。他们的工作是访谈真实用户、观察用户怎么用产品、发问卷，再把发现告诉设计师和产品经理，帮团队判断用户到底需要什么、哪里用着不顺手。\n\nJenny Wen 对这个问题看得透彻：\n“过去开发一个产品很贵，要花几个月、几个季度甚至几年，所以动手之前必须先验证值不值得做，这是公司需要 UXR 的一大原因；现在做东西的成本降下来了，这部分需求少了很多。”\n\n现在靠 AI 写代码，几天甚至几小时就能做出能用的半成品。先花一个月在开工前反复调研，反倒比“直接上线让真实用户试、不行马上改”更慢更贵，已经不需要专门的人去事前验证了。\n\n除了试错成本下降，新一代 AI 调研工具也在压缩人手。\n\nLenny 在报告里提到了 Listen Labs、Outset 和 Simile 等新平台：前两者能让 AI 自动给真人打视频电话做访谈并追问细节，后者干脆生成大批“AI 虚拟用户”先跑模拟测试。\n\n和设计岗位类似，公司会招更少、更资深的研究员。这些人借助 AI 自己完成更多工作，同时带着团队其他人自己做用户研究。\n\nLenny 的前同事、曾在 Airbnb 负责用户研究的 Judd Antin 说，现在整体是“招得少、裁得也少”的就业市场：公司很少裁人，也很少招新人，所以找新工作难，用户研究这种从业人数较少的职业更明显。\n\n无论 Lenny 怎么重新解释，现实就是这样以前需要专门细分的岗位在减少甚至消失，虽然相应的需求还在，但是实现方式已经随着 AI 的冲击发生了巨大的变化。\n\n也没必要像以前一样用职业标签约束自己，不一定从事什么岗位就只能做什么事，借助 AI 能做的事情比以前多多了。",
+      "created_at": "Mon Dec 07 22:49:56 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2130069548657152000",
+          "url": "https://pbs.twimg.com/media/HY-G-AqWEAASG21.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2130052233106731030",
+        "text": "UXR is not going extinct.\n\nI pissed off many UXR people with my job report a few weeks ago, where I asked if the role is going extinct. After reflecting on the data and the conversations I've had with UXR folks, I’ve updated my thinking:\n\n1. I do not believe the UXR role is disappearing. Just like I don't think design will disappear (which is also seeing a decline). Companies will continue to need and hire experienced skilled user researchers. I've worked with many incredible UXR people over the years, and I can't imagine companies doing significant user research well without a great UXR person involved. Many people think they can do this jobs, but in my experience, people just do it badly and end up with incorrect lessons.\n\n2. That being said, the UXR role is indeed seeing the biggest decline of all product-related roles, and the job market for UXR roles is incredibly tough. There are only ~100 open UXR roles globally at tech companies right now. As compared to 2k open design roles, 8k PM roles, 10k DS roles, and 65k eng roles.\n\n3. There is hiring data from @Indeed that shows UXR hiring is not as bad as my data showed—that the demand for UXR people is simply back to the levels it saw around 2018. Though there are issues with this data (it only goes through 2025 and is thus missing this entire year, it's unclear how they categorize UXR roles, and it includes only US companies), I do buy that the role isn't collapsing as much as it's returning to the levels it saw a decade ago.\n\n4. I believe what's happening, similar to design, is companies hiring fewer, senior UXR people, who do more of the work themselves (thanks to AI), and enable teams to do efficient and effective user research with a bit of guidance.\n\n5. I agree with my buddy @beh_zod, who pointed out that the explosion of new interfaces and interaction patterns, and the rise of more FDE and embedded customer-facing roles, bodes well for UXR. We’ll need to have a deeper interrogation of human behavior, and all of these are ripe for UXR to be more valuable. At the same time, UXR people need to adapt, as they have before: https://t.co/7syBAegA8X\n\n6. As my former colleague @juddantin also noted, \"It’s a low-hire, low-fire job market overall. That makes the market tough in many fields, especially relatively smaller ones like research. There are also still plenty of UXR job openings.\"\n\ntl;dr There will continue to be demand for great UXR people, especially if they adapt their ways of working. As my friend and research lead @noamseg put it, UXR as a community needs to shift its thinking from “everything’s ok” (while in fact everything’s on fire, like the GIF) to “how do we evolve to ensure everything stays OK for the foreseeable future.”\n\nI feel for all of my friends in user research who are having a hard time, and I'm excited to see how this role evolves over the coming years.",
+        "created_at": "Mon Dec 07 21:30:01 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2130036820083945472",
+            "url": "https://pbs.twimg.com/media/HY9pM9ObMAANkYY.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "7958322",
+          "name": "Lenny Rachitsky",
+          "screen_name": "lennysan",
+          "description": "Deeply researched product, growth, and career advice",
+          "followers_count": 466849,
+          "friends_count": 2998,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 7,
+          "favorite_count": 86,
+          "reply_count": 30,
+          "quote_count": 5
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 12,
+        "reply_count": 24,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130073315322581010",
+      "text": "Jenny Wen 说 UXR 的推文\nhttps://t.co/Obhd7YPA1d",
+      "created_at": "Mon Dec 07 22:53:47 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130054293474431369",
+        "text": "one other thought around UXR: building used to be *expensive*. months, quarters, years of work. \n\nso it was really important to validate and make sure something was worth building, before building. a lot of the burden of proof that demanded UXR is gone now.",
+        "created_at": "Mon Dec 07 21:38:12 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "26312789",
+          "name": "jenny wen",
+          "screen_name": "jennywen",
+          "description": "generalist, realist, escapist. head of design @cursor_ai @bot.",
+          "followers_count": 44380,
+          "friends_count": 1626,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 103,
+          "reply_count": 11,
+          "quote_count": 5
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    }
+  ]
+}

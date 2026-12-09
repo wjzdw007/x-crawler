@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 274582,
+    "followers_count": 274677,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261208",
-  "last_updated": "2026-12-08T12:46:22.187728",
-  "tweet_count": 5,
+  "last_updated": "2026-12-09T00:32:13.244546",
+  "tweet_count": 9,
   "tweets": [
     {
       "id": "2130131316016554356",
@@ -251,6 +251,207 @@
         "favorite_count": 10,
         "reply_count": 5,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2130335571763478865",
+      "text": "RT @monday_chen: 推一下我做的小工具：为 agent 设计的文件夹整理器。\n如果你想让你的 agent 长期帮你维护你的“下载”“桌面”文件夹的话，tidybot 可以做到安全、稳定、省token，还能帮你建立索引方便找回。\n再也不怕 agent 误删文件啦！…",
+      "created_at": "Tue Dec 08 16:15:54 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2130333593134039160",
+        "text": "推一下我做的小工具：为 agent 设计的文件夹整理器。\n如果你想让你的 agent 长期帮你维护你的“下载”“桌面”文件夹的话，tidybot 可以做到安全、稳定、省token，还能帮你建立索引方便找回。\n再也不怕 agent 误删文件啦！\nnpm i -g tidybot https://t.co/kmeQYfmOsr",
+        "created_at": "Tue Dec 08 16:08:02 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2129991330462122316",
+          "text": "My Downloads folder is full of random files I've saved on the fly: school forms to print, my son's homework, asset images, slide decks from coworkers... I wanted an AI agent to maintain this folder long-term -- not just a one-time cleanup, but safely, consistently, and without burning tokens every run.\n\nSo I built tidybot.\n\nJust telling an agent \"clean up my Downloads folder\" usually runs into three problems:\n\n- Trust: it tends to write scripts and run raw shell commands, which makes accidents way too easy.  (We've all seen the horror stories on X of agents accidentally deleting important files!)\n- Consistency: every run, it either spends time re-learning your folder structure or just invents a new one.\n- Token Cost: writing code or taking screenshots to read PDFs and Office docs burns through tokens fast.\n\ntidybot is built to solve all three:\n\nSafe & controllable: the agent only proposes a plan. Nothing touches disk until you review and approve it in the terminal or browser UI—and you can undo the entire batch in one click.\n\nLong-term consistency: define your folder rules in plain language, and every future run follows the exact same logic.\n\nLow token cost: built-in parsing for PDFs (CJK supported), DOCX, PPTX, and XLSX, automatic duplicate detection, secret redaction, and cached file summaries so future runs don't re-read old files.\n\nAs a bonus, those summaries are saved for later use. After a cleanup, you can run \"tidybot find\" to search inside your files, not just their filenames.\n\nI also built a dedicated web UI so you can easily inspect and tweak the plan before applying it.\n\nGive it a try! Install it from npm and tell your agent: \"Run tidybot guide and set up\"",
+          "created_at": "Mon Dec 07 17:28:01 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2129989830671032320",
+              "url": "https://video.twimg.com/amplify_video/2129989830671032320/vid/avc1/3810x2160/FLdvq7C0l45D6RVf.mp4?tag=29",
+              "bitrate": 25128000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1499830214565765125",
+            "name": "Mengdi Chen",
+            "screen_name": "mengdi_en",
+            "description": "👋 • engineering @NormalComputing • Ex-Meta (React Core team @reactjs, @reactdevtools)",
+            "followers_count": 2121,
+            "friends_count": 287,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 36,
+            "favorite_count": 439,
+            "reply_count": 22,
+            "quote_count": 3
+          }
+        },
+        "user": {
+          "id": "55776299",
+          "name": "monday | 和你走到 Sunday",
+          "screen_name": "monday_chen",
+          "description": "Mengdi Chen / aka 辰光 / Dad of two tiny angels  / Ex-Doubaner. 个人闲聊号。English tech tweets 👉 @mengdi_en",
+          "followers_count": 1506,
+          "friends_count": 451,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 13,
+          "reply_count": 2,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130369392919900410",
+      "text": "Google 发布 Nano Banana 3：能只改图里的一个物体、拆图层、出透明背景，Gemini App 免费可用，API 价格和上一代相同\n\nGoogle 今天（12 月 8 日）发布图像模型 Nano Banana 3，说它是自家“最好、最精准”的图像模型。这一代主攻改图：点一下画面里的某个东西就能单独改，其余部分不动。\n\nGemini App 里 18 岁以上用户都能用，免费用户也有，只是额度更少。开发者走付费 API，价格和上一代 Nano Banana 2.1 一样，新增 8K 输出。\n\n【能干什么】\n\n用 AI 改图，最常见的麻烦是改一处、乱一片：让它把海报标题换个词，背景和人物也跟着变了。Nano Banana 3 能认出画面里的每个物体，点一下、圈一下或用文字描述，就能只改那一个，换颜色、挪位置、擦掉都行。\n\n它还能把一张图拆成背景、物体、文字几层，被挡住的部分自动补全，之后单独动某一层。API 文档写的是一次拆 3 到 6 层。\n\n颜色可以直接给十六进制色号，字体可以点名，做品牌物料不用再靠“偏橙一点的红”碰运气。透明背景也能直接出，做贴纸、图标、Logo 省掉抠图。在 API 和 Google 的创作工具 Flow 里，还能输出 SVG，里面的文字可以继续改。\n\nGoogle 自己公布的分数里，透明背景这一项从 2.1 的 0.429 涨到 0.930；拆图层是 2.1 没有的能力。\n\n【Gemini App 里怎么用】\n\nApp 同时换了新的做图界面。有模板和现成风格库，不用从空白提示词开始；提示词改成填空式，换上自己的照片、改场景、换画风就行。一次最多出 4 张，Google AI Pro 和 Ultra 用户一次能出 10 张。\n\n常用的颜色、字体、参考图和画风可以存成一个“风格”，之后在提示词里写 @风格名 调用，一套邀请函、海报、社交媒体配图就能保持同一个样子。风格还能分享给别人。\n\nApp 里最高出 2K，而且只给 Pro 和 Ultra 用户。Nano Banana 官方推文说的“放大到 8K”是 API 里的能力，App 的说明里没有。免费用户能出多大的图，官方没说。Pro、Ultra 和 AI Pro 教育版用户还能在 Google Pics、Docs、Slides、Drive 里用到它，Adobe、Figma Weave、Comfy、虚幻引擎的集成也在陆续上线。\n\n【开发者：价格没变，多了 8K】\n\nAPI 模型名是 gemini-nano-banana-3，没有免费层。AI Studio 里要用付费 API Key，或者是 Pro、Ultra 订阅用户。\n\n价格和 Nano Banana 2.1 完全一样：1K 图约 0.034 美元一张，2K 约 0.05 美元，4K 约 0.11 美元；新增的 8K 约 0.34 美元一张，批量模式半价。原生输出是 1K 和 2K，4K、8K 是放大出来的。\n\nOpenAI 的 GPT-Image 系列图像输出也是每百万 Token 30 美元，单价相同，但一张图耗多少 Token 不同，单张价格没法直接比。OpenAI 文档写的尺寸上限是长边 3840 像素，也就是 4K。\n\n【跟 GPT Image 比】\n\nGoogle 在模型页拿 Nano Banana 3 和 2.1、OpenAI 的 GPT-Image-2.5 Sunburst 做了对比。大多数项目 Nano Banana 3 领先：拆图层 1109 分对 997 分，精准修改 0.824 对 0.794，人物一致性 1053 对 1016。\n\n也有输的项目。颜色控制 GPT-Image-2.5 Sunburst 是 1146 分，Nano Banana 3 是 1033；字体控制 1045 对 1034，也是 OpenAI 略高。画风转换这一项，Nano Banana 3（1040）还不如上一代 2.1（1098）。\n\n这些评测都是 Google 自己做的，页面没写评委是谁、怎么打分。对比对象是 OpenAI 9 月发布的 GPT-Image-2.5，11 月 4 日发布、同样能输出 SVG 的 GPT-Image-2.6 不在其中，字节 11 月的 Seedream 5.5 也不在。\n\nGoogle 博客（Gemini App）：https://t.co/e0ZCYdZstf\nGoogle 博客（模型）：https://t.co/qpxAwCl711\n评测图：https://t.co/GgmbF561Xw\nAPI 价格：https://t.co/BvraIw1zaM",
+      "created_at": "Tue Dec 08 18:30:18 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130358851186958754",
+        "text": "Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience 🍌 \n\nHere’s what’s new:",
+        "created_at": "Tue Dec 08 17:48:24 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1806359170830172162",
+          "name": "Google Gemini",
+          "screen_name": "GeminiApp",
+          "description": "The Gemini app turns research into reality, bringing frontier AI experiences like Omni, Nano Banana, and more to over a billion people.",
+          "followers_count": 658379,
+          "friends_count": 53,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 144,
+          "favorite_count": 1832,
+          "reply_count": 74,
+          "quote_count": 62
+        }
+      },
+      "stats": {
+        "retweet_count": 9,
+        "favorite_count": 108,
+        "reply_count": 20,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2130395451685851206",
+      "text": "很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。\n\ngemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），Google 的这个能支持多模态，所以除了文本，视频、图片都没问题。\n\n5.8TB 素材，4.6 万多个视频和照片。以前想找一段特定镜头，只能一小时一小时地拖进度条，跳过黑乎乎的房间、晃糊的镜头、台上放幻灯片的演讲。这次按一个具体的选片要求给每段视频设了 9 个检查项，160 段 x 9 项 = 1440 次判断，模型一遍看完，直接选出前 7 名。\n\n按这个价格，全部 11,479 个视频各打约 60 个标签，总共只要 1 到 6 美元，每 TB 不到 1 美元，几年没法搜的素材一夜之间变成能查询的数据库。\n\n如果你用 Google AI Studio 的话，可以免费试用，API 也有免费额度用来做原型。\n\n不想写代码，可以直接让能操作文件的 AI Agent（比如 Claude Code、Codex） 帮你做：\n\"我有一个文件夹的视频（或通话录音、照片、PDF）。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题列表】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。\"\n\n能做的事很多，凡是那种你需要反复做并且结果只要回答是否或者打分的事都可以试试。\n\n比如：\n手机相册几万张照片，逐张问：是不是糊了、有没有人闭眼、是不是截图等等，一次清掉废片。\n\n公司报销，对每张发票 PDF 问：抬头对不对、金额有没有超标、是不是餐饮类。\n\n客服中心的通话录音，逐条问：客服有没有道歉、客户有没有提退款、挂电话前是不是还不满意。\n\n餐馆后厨监控，按时段问：厨师有没有戴帽子和手套、地上有没有积水。\n\n签合同前，对一摞合同问：有没有自动续约条款、违约金是不是超过合同金额的 20%。",
+      "created_at": "Tue Dec 08 20:13:51 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130049568788427189",
+        "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!",
+        "created_at": "Mon Dec 07 21:19:26 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2130049505928380416",
+            "url": "https://video.twimg.com/amplify_video/2130049505928380416/vid/avc1/1920x1080/zE_CeCEia3O04-uo.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1434834940554891267",
+          "name": "timour kosters",
+          "screen_name": "timourxyz",
+          "description": "Co-founder, Edge City @joinedgecity ☀️ Building a society incubator.",
+          "followers_count": 8673,
+          "friends_count": 4090,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 158,
+          "favorite_count": 2915,
+          "reply_count": 78,
+          "quote_count": 29
+        }
+      },
+      "stats": {
+        "retweet_count": 19,
+        "favorite_count": 211,
+        "reply_count": 30,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2130438265517830420",
+      "text": "还记得当年 Meta 的 Segment Anything（SAM）吗？能把照片里的东西一个个分离出来，现在 Nano Banana 3 一句话就能抠图、算远近，分割测试全部领先，但缺点是成本要高一些，速度也慢些。\n\nMeta 2023 年发布第一代 SAM：在照片上点一下或画个框，它就把那个物体的轮廓完整抠出来。模型开源，后来成了很多抠图、修图和数据标注工具的底层。\n\n第二代 SAM 2 能在视频里一路跟住同一个物体。2025 年 11 月的 SAM 3 能直接输入\"雨伞\"这样的短词，把图里所有雨伞都圈出来。\n\n一张图里有 100 多个物体时，SAM 3 在一块 H200 显卡上 30 毫秒就能处理完；今年 3 月的 SAM 3.1 又把视频处理速度提高了一倍。Facebook Marketplace 的\"放到房间里看看\"功能就用了它。\n\nSAM 3 也有短板，就是自己不带大模型，像\"顶层书架右数第二本书\"这样的长描述，它自己处理不了，要配一个大语言模型帮它理解。另外 SAM 只管分割，算远近、算朝向得换别的模型。\n\nNano Banana 3 能做的三件事\n\n1. 分割：把照片里每个物体的轮廓精确描出来，也就是 SAM 做的事。手机修图的\"一键抠图\"用的就是这项技术。\n\n2. 深度估计：算出照片里每一点离镜头有多远。手机人像模式判断哪里该虚化，靠的就是它。\n\n3. 表面法线：算出照片里每一处表面朝哪个方向，比如桌面朝上、墙面朝前。知道朝向，软件才能在照片上重新打光，算出哪里亮、哪里暗。\n\n谷歌的测试全部是\"零样本\"，意思是没有针对这些任务专门训练，也不给示例，直接用。\n\n【怎么做到的】\n\n生图模型只会输出图片，所以分析结果也画成一张图。用户在提示里先约定颜色规则，比如\"每颗玉米粒涂一种不同的纯色，其余涂黑\"，或者\"朝左的面涂粉红、朝上的涂浅绿、正对镜头的涂浅蓝\"。模型画出一张和原图逐个像素对齐的 PNG 图片，再用一小段程序按颜色规则换算回轮廓、距离或方向。必须用 PNG，因为这种格式不压缩颜色，换算才准。\n\n【SAM 做不到的：规则可以用一句话改】\n\nSAM 3 接受的文字只是短词，Nano Banana 3 可以在提示里写完整的要求：\n\n1. 购物车：加一句\"当最前面那辆购物车不存在\"，模型会推算出被它挡住的另一辆购物车、水泥墩和路沿的形状。\n\n2. 镜子：可以只算镜面玻璃这个平面，也可以算镜子里映出来的那个房间。\n\n3. 旧照片：一张起皱的老照片，可以只算照片里那个人的立体形状，忽略皱褶；也可以反过来只算相纸的皱褶，把人像抹掉。\n\n4. 按常识排序：把 12 种交通工具按速度快慢涂上由暗到亮的灰色，从热气球、自行车排到战斗机、火箭。\n\n它也能做 SAM 擅长的事：只给几个方框和点的坐标，圈出对应的物体；把玉米棒上几百颗挤在一起的玉米粒一颗颗分开。\n\n【测试成绩】\n\n分割的 6 个测试里，和 SAM 系列有关的几项：\n\n1. 高精度抠图测试 DIS-VD：Nano Banana 3 得分 88.7%，SAM 的高精度改进版 HQ-SAM 是 66.2%，这是 6 项里差距最大的一项。\n\n2. 需要推理才能找到目标的 ReasonSeg 测试：81.9% 对 81.4%，对手是\"谷歌大语言模型 Gemini 4 Hydrogen + SAM 3\"的组合，基本持平。\n\n3. 城市街景测试 Cityscapes：76.6% 对 73.0%，对手 ActiveSAM 是在 SAM 3 上改出来的。\n\n4. SA-Co/Gold 是 Meta 为 SAM 3 做的测试集：Nano Banana 3 得分 57.6%，表里其他零样本模型最好是 47.5%。谷歌这张表没列 SAM 3 自己在这项上的成绩。\n\n表面法线的 3 个测试有输有赢。深度估计的 6 个测试都没有领先：判断\"谁近谁远\"的准确率在 95% 到 99%，接近专用模型；但直接算几米远时，误差在 1.25 倍以内的像素只占 36% 到 66%，最好的专用模型是 75% 到 99%。\n\n【能用来干什么】\n\n1. 照片重新打光：对同一张照片同时生成深度图和法线图，就能在照片里放一盏可以拖动的灯，实时算出光照和影子。\n\n2. 游戏角色拆件：从角色设计图里把帽子、斗篷、腰带等部件分开，输出干净的参考图，交给美术或\"图片转 3D\"工具做成模型。以前这一步靠美术手工抠图、重画。\n\n3. 数据标注：训练视觉 AI 需要大量人工描好轮廓的图片，这部分工作可以先交给它做。\n\n【限制】\n\n谷歌自己列了四条：\n1. 偶尔不按约定颜色画，或残留原图纹理，改写提示或多跑几次能解决大部分；\n2. 把深度图还原成 3D 时，物体边缘会出现飘在空中的杂点，需要过滤；\n3. 真实距离算不准；\n4. 比专用小模型慢、每张图成本更高，不适合在手机、摄像头这类设备上实时出结果。\n\n需要实时处理视频、或者想在自己的电脑上免费跑的场景，可以免费下载的 SAM 3 仍然是现成的选择。\n\n调用时模型名填 gemini-nano-banana-3，输出格式选 PNG，分辨率可选 1K 或 2K，谷歌在 GitHub 上提供了提示模板和解码代码。文章没给单张图的价格。\n\n原文链接：https://t.co/uqP1OI76qF\n来源链接：\n谷歌 DeepMind Nano Banana 3 页面 https://t.co/wtBAuTOPrO\nMeta SAM 3 / SAM 3.1 官方博客 https://t.co/Yno54I8Clv\nSAM 3 论文 https://t.co/czTHwPHXpo\n提示模板和解码代码 https://t.co/J1Q0Xt2JxU",
+      "created_at": "Tue Dec 08 23:03:58 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130352899301728466",
+        "text": "Earlier this year we shared Vision Banana. Today, we ship its visual perception capability directly into Nano Banana 3 🍌 and goes way further.\n\nOne model. Prompt your favorite vision tasks in plain English, in any way you want.\n\nStart building at https://t.co/e0dqEEx0ov https://t.co/NNe5nC2QfY",
+        "created_at": "Tue Dec 08 17:24:45 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2130352142565429248",
+            "url": "https://video.twimg.com/amplify_video/2130352142565429248/vid/avc1/1280x720/uJU_UpXFJkoNiOwy.mp4?tag=14",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1089103279282282496",
+          "name": "Songyou Peng @NeurIPS Atlanta",
+          "screen_name": "songyoupeng",
+          "description": "Teaching multimodality to Gemini, Nano Banana, and more @GoogleDeepMind.\n\nPhD from @ETH and @MPI_IS.",
+          "followers_count": 9454,
+          "friends_count": 819,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 109,
+          "favorite_count": 1366,
+          "reply_count": 36,
+          "quote_count": 38
+        }
+      },
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 38,
+        "reply_count": 20,
+        "quote_count": 1
       }
     }
   ]

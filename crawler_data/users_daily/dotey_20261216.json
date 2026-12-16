@@ -1,0 +1,126 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 276528,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261216",
+  "last_updated": "2026-12-16T01:52:01.106507",
+  "tweet_count": 2,
+  "tweets": [
+    {
+      "id": "2132990136564728113",
+      "text": "RT @wshuyi: 我让 AI 给马志明、杨少华的《地理图》配动画，差点儿把包袱给抢了。地图上的光点得跟着地名跑，可有一块招牌，早亮一秒都不行。您先听一遍贯口，咱们再把画面拆开，看看动画怎么给相声捧哏。 https://t.co/n9V2SedtRo",
+      "created_at": "Wed Dec 16 00:04:12 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2132813176463044608",
+          "url": "https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2132815793645834405",
+        "text": "我让 AI 给马志明、杨少华的《地理图》配动画，差点儿把包袱给抢了。地图上的光点得跟着地名跑，可有一块招牌，早亮一秒都不行。您先听一遍贯口，咱们再把画面拆开，看看动画怎么给相声捧哏。 https://t.co/n9V2SedtRo",
+        "created_at": "Tue Dec 15 12:31:25 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2132813176463044608",
+            "url": "https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "20567308",
+          "name": "Wang Shuyi",
+          "screen_name": "wshuyi",
+          "description": "Teach AI for Science on https://t.co/EjMt9Lde9B\n\nYoutube: https://t.co/OofaON17z1\n\nSubstack: https://t.co/IIleagZfwW\n\n知识星球：https://t.co/kyzMiDmFWb",
+          "followers_count": 28621,
+          "friends_count": 1195,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 13,
+          "reply_count": 1,
+          "quote_count": 1
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2132997917342359914",
+      "text": "在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。\n\nAnthropic 最新公开的八个月内部运营数据显示，全公司约 5300 名员工背后，同时在线干活的 Claude 智能体达到 4.3 万个，超过七成都在 10 个以上的团队里协同工作。\n\n从他们跑的 14 组受控实验来看，扩编团队买到的主要是交付速度：只要给足相同的总工时，10 个智能体跑 180 小时，最终也能追平 100 个智能体跑 18 小时的成绩。大团队的优势在于快，冲刺到 95% 分数时速度是小团队的 10 倍，消耗的输出 Token 只是后者的 1.14 倍。\n\n这和人类做项目很像：开头读题、拆分工、搭框架的准备期没法靠加人手提速，刚跑到一半成绩时，100 个智能体的团队反而要多花 2.5 倍的 Token。等基础打好、进入分头并行阶段，多出来的算力开销迅速摊薄，花一点额外额度就能换回成倍的时间。\n\n提速上限取决于任务好不好切分。像分头核对几千条癌症基因文献、各自证明不同的数学引理，每多加一个分身几乎就能多出一份满额产出。换成环环相扣的软件开发，或是十几个智能体共用一台实验室显微镜，提速效果就会因为重复劳动、思路打架或设备排队而打折扣。\n\n当然，堆分身数量替不了底座模型本身的升级。在“加速大模型单个训练步骤”的三小时测试里，4 个 Opus 5 凑在一起只敢调参数，提速 1.4 倍。换上新一代 Opus 5.5 后，只派 1 个智能体单干就敢大面积重写代码，直接提速 1.9 倍，4 个一起上还能推到 2.2 倍。\n\n在 Anthropic 内部，模型进化和团队扩编正在形成两个互相借力的循环。一边是用现有模型帮着筛数据、改算法，加速训练更聪明的下一代模型。另一边是让智能体团队顺手改进它们自己运行的协作软件（比如有团队自己写了个“待证引理共享队列”来领活防撞车），反过来让大团队配合得更顺。\n\n这套打法落地时也有一道现实门槛：团队大到一定程度，人连看结果都看不过来，放任自流还闹出过智能体自己发明繁琐审批、一天互发 61435 次权限申请的空转事故。为了给人类减负，Anthropic 现在要把约三分之一的生成 Token 花在让智能体互相查错和对账上。普通团队没有大模型厂商的算力家底，遇到核心难题优先换强模型、让人在关键节点把关，遇到能切碎的广度探索再拉小队并行抢时间，才是最划算的组合。\n\n智能体扩展报告：https://t.co/QUJb5u4bMn",
+      "created_at": "Wed Dec 16 00:35:07 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2132987772403146753",
+          "url": "https://video.twimg.com/amplify_video/2132987772403146753/vid/avc1/1920x1080/e8n3FOzoXcN41Hta.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2132987772549881856",
+          "url": "https://video.twimg.com/amplify_video/2132987772549881856/vid/avc1/1920x1080/aeDxHFM-oh8RLd3B.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2132984863087059173",
+        "text": "New from the Anthropic Economic Index: how has AI changed work so far?\n\nIn the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By contrast, other, less-exposed industries have seen only 3% productivity growth over the same period.\n\nAI is likely to be one cause of this shift, among several.\n\nhttps://t.co/1gX9TGqYBY",
+        "created_at": "Tue Dec 15 23:43:14 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2132980575044538368",
+            "url": "https://pbs.twimg.com/media/HZneiDBWkAAmzYc.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1353836358901501952",
+          "name": "Anthropic",
+          "screen_name": "AnthropicAI",
+          "description": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://t.co/FhDI3KQh0n.",
+          "followers_count": 2110983,
+          "friends_count": 2,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 126,
+          "favorite_count": 1097,
+          "reply_count": 175,
+          "quote_count": 66
+        }
+      },
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 32,
+        "reply_count": 40,
+        "quote_count": 3
+      }
+    }
+  ]
+}

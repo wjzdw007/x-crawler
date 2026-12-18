@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 277177,
+    "followers_count": 277218,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261218",
-  "last_updated": "2026-12-18T14:39:36.187900",
-  "tweet_count": 6,
+  "last_updated": "2026-12-18T20:18:41.813894",
+  "tweet_count": 13,
   "tweets": [
     {
       "id": "2133771907992277316",
@@ -261,6 +261,391 @@
         "favorite_count": 43,
         "reply_count": 35,
         "quote_count": 3
+      }
+    },
+    {
+      "id": "2133958346654830720",
+      "text": "RT @tianyi: 最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？\n\n答案很简单：其实分数没啥本质区别（可以自己测下）。…",
+      "created_at": "Fri Dec 18 16:11:31 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2133951673626144982",
+        "text": "最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？\n\n答案很简单：其实分数没啥本质区别（可以自己测下）。但我们想要展示出模型在不同 Harness 上优异的泛化表现，我们的通用模型并不是只适配自家 Harness。\n\n我们认为，训练模型在不同 Harness 上泛化的能力，有助于训练出更好的模型。DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。",
+        "created_at": "Fri Dec 18 15:45:00 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2133932072242921472",
+            "url": "https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1473591",
+          "name": "Tianyi Cui",
+          "screen_name": "tianyi",
+          "description": "Work on @DeepSeekHarness and other projects at @deepseek_ai Product Division.\n\nDM is open. Opinions are my own.",
+          "followers_count": 64013,
+          "friends_count": 499,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 77,
+          "favorite_count": 1827,
+          "reply_count": 166,
+          "quote_count": 33
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 77,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133959087134232782",
+      "text": "RT @purshow04: 我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：\n\n从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。\n\n我们用这套算法预…",
+      "created_at": "Fri Dec 18 16:14:28 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2133775729540342175",
+        "text": "我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：\n\n从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。\n\n我们用这套算法预测了测试视频的 token 用量，全部完美吻合。更有意思的是，我们还能反过来利用这套算法，构造出一些让 Astra 稳定误判的视频。\n\n具体的逆向过程、算法伪代码，以及一些有趣的 corner cases，都写在这篇 Blog 里了 👇\n\nhttps://t.co/dNixydu59M\n\n欢迎大家关注和讨论！",
+        "created_at": "Fri Dec 18 04:05:52 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2133628622401601651",
+          "text": "I may have reverse-engineered GPT-6.3 Astra’s video compression.\n\nIt greedily pairs adjacent frames from left to right. The first frame is kept intact. For the second, it computes SSIM over 32×32 patches and drops those above 0.95, always keeping the top-left and bottom-right patches.\n\nPretty similar to DIVE-Bench’s GRT. @wenhaocha1 @zowlonoak\n\nMy token predictions matched every test video exactly.\n\nFull blog, pseudocode & some fun corner cases 👇\n\nLink: https://t.co/dNixydu59M",
+          "created_at": "Thu Dec 17 18:21:19 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2133628485373730816",
+              "url": "https://video.twimg.com/amplify_video/2133628485373730816/vid/avc1/1920x1080/MX2godvdukfcTQgE.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1603783176425725952",
+            "name": "Yuwei Niu",
+            "screen_name": "purshow04",
+            "description": "MSc student @PKU1898, Pretrain Intern @Alibaba_Qwen. Prev @ByteDanceSeed_\nOpinions are my own.",
+            "followers_count": 2164,
+            "friends_count": 2492,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 47,
+            "favorite_count": 386,
+            "reply_count": 13,
+            "quote_count": 21
+          }
+        },
+        "user": {
+          "id": "1603783176425725952",
+          "name": "Yuwei Niu",
+          "screen_name": "purshow04",
+          "description": "MSc student @PKU1898, Pretrain Intern @Alibaba_Qwen. Prev @ByteDanceSeed_\nOpinions are my own.",
+          "followers_count": 2164,
+          "friends_count": 2492,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 71,
+          "favorite_count": 639,
+          "reply_count": 10,
+          "quote_count": 8
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 71,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133971856021434780",
+      "text": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到\n\nGoogle 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT-6.1 Terra。\n\n自家分工照旧是“大模型规划、小模型干活”：Neon 或 Carbon 负责拆任务、定方案，Helium 负责改代码、跑测试，或者当并行的子 agent 去查资料、翻文件。只做分类、路由这类简单高频活的，Google 建议继续用 3.5 Flash-Lite。\n\n【多少钱、谁能用】\n\nAPI 每百万 Token 输入 1.5 美元、输出 7.5 美元，和 Hydrogen 一样；批量和 Flex 档半价，缓存命中的输入 0.075 美元，免费层也能调。对手的价格：Sonnet 5.5 是 2 / 10 美元，Terra 是 1 / 5 美元。\n\n单价没变，实际花费会降。Google 说 Helium 用默认档就能拿到 Hydrogen 最高档的分数，输出 Token 少 40% 以上；在 Google 内部的编程测试里，medium 档的预估成本低 20% 到 30%。\n\nGemini App 里，模型列表上的 Hydrogen 已经换成 Helium。免费用户不能手选，自动模式会在 Helium 和一款轻量模型之间分配，Tasks 用的是 Helium；Plus、Pro、Ultra 可以手选。本周一上线的新版 Gemini agent，默认模型也换成了 Helium。Google 搜索的 AI Mode 只给 Pro 和 Ultra 订阅用户。\n\n开发者今天就能在 Gemini API 和 AI Studio 里用。Antigravity 的桌面 App、命令行和 IDE 插件对所有用户开放，Orchestrator 可以让 Neon 或 Carbon 规划、Helium 执行。企业通过 Gemini for business 的 API 使用。\n\n【强在哪】\n\nGoogle 跑分表里，Artificial Analysis 综合指数 v5.1 上 Helium 最高档 55 分，Hydrogen 50，Sonnet 5.5 52，Terra 47。表里 11 项评测 Helium 拿了 10 项第一，只有命令行任务 Terminal-Bench 4.1 输给 Sonnet 5.5（60.0% 对 63.9%）。\n\n进步最大的是超长材料。GraphWalks 测的是在 25.6 万到 100 万 Token 的内容里顺着线索来回查找，Helium 86.8%，Hydrogen 只有 58.5%，Sonnet 5.5 是 77.9%。把几百页的合同或一整个代码仓库丢进去、要它前后对照着找东西，Helium 比 Hydrogen 强了一大截。\n\n能在第三方网站核对的一项：Zapier 的办公自动化测试 AutomationBench v1.5，Helium 最高档 52%，排第三，前两名是 Neon 的两档；GPT-6.3 Astra、Claude Fable 5.2 都是 45%。Helium 每个任务花 0.83 美元，Neon 最高档要 2.15 美元。\n\n改代码也更守规矩。Google 内部评测里，跟 Hydrogen 比，Helium 做没被要求的操作少了一半以上，编造的说法少了近一半，重复读同一个文件少 54%，开发者撤销或回滚它改动的次数少 40%。遇到网页、文件里藏的恶意指令（提示词注入），Gray Swan 测试中攻击成功率 1.3%，Hydrogen 是 3.7%。\n\nAPI 还加回了 minimal 档，几乎不思考、延迟最低，方便把原来跑在 Flash 上的高频小任务迁过来。\n\n来源：\nGoogle 官方博客《Introducing Gemini Helium》（Koray Kavukcuoglu，2026-12-18）\nhttps://t.co/Z0AFng3SCc",
+      "created_at": "Fri Dec 18 17:05:12 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2133963942745776573",
+        "text": "Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.\n\nIt scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class. Compared with Gemini Hydrogen, Helium delivers stronger performance at lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens, and completes coding turns up to 2x faster in our internal tests at xhigh.\n\nRolling out today in the Gemini API, in @GoogleAIStudio, Gemini for business via the API, Google @Antigravity, the @Geminiapp, and AI Mode in Google Search (for Google AI Pro and Ultra subscribers).",
+        "created_at": "Fri Dec 18 16:33:45 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2133950916479090689",
+            "url": "https://pbs.twimg.com/media/HZ1RDWjbAAE1u3r.png"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "14130366",
+          "name": "Sundar Pichai",
+          "screen_name": "sundarpichai",
+          "description": "CEO, Google and Alphabet",
+          "followers_count": 11897074,
+          "friends_count": 212,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 616,
+          "favorite_count": 8927,
+          "reply_count": 497,
+          "quote_count": 283
+        }
+      },
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 48,
+        "reply_count": 26,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2133981150892728435",
+      "text": "Anthropic 开源编程语言 Rattle：代码的正确性一路证明到机器码，研究预览版不建议生产使用\n\nAnthropic 刚刚被发现在 GitHub 开源了一门新编程语言 Rattle。它的写法和 Rust 很像，不同的是每个函数可以写上“承诺”：输入要满足什么条件，输出保证是什么。编译器会检查这些承诺对所有输入都成立，一直检查到最后生成的 x86 机器码。\n\n项目标的是“研究预览”。README 开头写着不维护、不接受贡献，也提醒没做过安全审计，别拿去做生产项目。\n\n【它要解决什么问题】\n\n平时判断代码对不对靠测试，但测试只覆盖你想到的那些输入。形式化验证走另一条路：像做数学题一样给程序写证明，证明它对所有输入都成立，再由机器检查证明有没有漏洞。\n\n这套方法过去很少有人用，因为写证明比写代码累得多。Anthropic 在 README 里说了现在做它的理由：以后大部分代码会由大模型来写，模型也会越来越会写证明，形式化验证是保证这些软件正确、安全的关键技术。仓库里附了两个 skill，专门给 AI 编程工具读，教它们写 Rattle 代码和证明。\n\n“证到机器码”是 Rattle 和多数验证工具的区别。很多工具只证明源代码对，编译器把源码翻成机器码时出了错，前面的证明就白做了。Rattle 的编译器后端每一步翻译都要证明没改变程序的意思。证明用的是 Anthropic 自己做的证明工具 AnTT，和数学家常用的 Lean 是同一类东西。\n\n【仓库里的演示】\n\n一个经过验证的 zlib 压缩库。正确性规格只有约 500 行，三种实现都证明满足这同一份规格，连手写的 AVX-512 汇编也证了。Anthropic 的初步测试里，整文件解压速度约是 libdeflate 的 1.5 倍，libdeflate 是这次对比里最快的未验证库。\n\n一个光线追踪渲染器，从实数上的物理公式（渲染方程）一路证到浮点数、SIMD 和多线程代码。在几百万个物体的大场景上，它和 Intel 的 Embree 速度持平，小场景要多花 20% 到 60% 的时间。\n\nAnTT 这边，Lean 的数学库 Mathlib 几乎整个翻译了过来，23 万多条定理只差 88 条，全部重新检查了一遍。上个月 Levent Alpöge 和 Claude 做的广义黎曼猜想 Lean 证明，也被翻译成 1.4GB 的证明重新检查，README 注明这份证明还没经过同行评审。\n\n还有一个 x86 处理器加 Linux 的形式化模型，能在上面启动 Linux 7.0，跑 GCC、Python、Java、nginx 和 Doom。Rattle 的所有证明最后都落在这个模型上。\n\n【网上流传的几个说法】\n\nX 上流传的介绍说“改完代码 100 毫秒出二进制，比 Rust 快 10 倍”，这在 README 里写的是目标（aims for），仓库没有给编译速度的实测数据。“优化后端能和 LLVM O3 比”也是 README 的说法，能对照的证据只有 zlib 和光线追踪两个例子。\n\n“能跑 Doom 的 x86 模型”是一个可以运行的处理器模型，它和真实 CPU 是否一致靠测试对照，没有证明。README 自己说这些例子对模型的检验很弱：故意把模型规则改错，很多例子照样跑通。Doom 在模型上画 70 帧要 15 分钟左右。\n\n【现在能用吗】\n\n能下载，Apache 2.0 开源，但门槛不低：只支持 x86-64 Linux，编译器要从源码自举构建，要好几个小时；跑一遍测试要 32GB 内存、100GB 硬盘。\n\nREADME 也列清了哪些部分是“信任”而没证明的：从源码到中间表示的编译前端；新写的 AnTT 内核，还没人逐行审过；处理器和 Linux 内核本身没有 bug。证明也不管运行时间、内存占用，以及靠测量耗时偷数据这类攻击。\n\n上个月 OpenAI 董事会主席 Bret Taylor 也发布了一门可验证的语言 Truss，思路相近：在代码里写合同，由编译器检查证明。Truss 的编译器只有部分规则用 Lean 审过，Rattle 把整个编译器后端纳入了证明，还配了一个能跑真实软件的 x86 模型。\n\n项目地址：https://t.co/sJV9vpQmn9",
+      "created_at": "Fri Dec 18 17:42:08 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 17,
+        "reply_count": 14,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2133993112263590192",
+      "text": "RT @RJDAIGOGO: 梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用来帮助那些遇到困难的人。\n\n他的演讲大部分用中文完成。几次说到动情处，身后懂中文的人无不掩面而泣。… https://t.co/KPfBio9zAQ",
+      "created_at": "Fri Dec 18 18:29:40 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2133978287794008064",
+          "url": "https://video.twimg.com/amplify_video/2133978287794008064/vid/avc1/1920x882/ba6hmDo6V25cdabS.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2133979639815287161",
+        "text": "梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用来帮助那些遇到困难的人。\n\n他的演讲大部分用中文完成。几次说到动情处，身后懂中文的人无不掩面而泣。\n\n在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？",
+        "created_at": "Fri Dec 18 17:36:08 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2133978287794008064",
+            "url": "https://video.twimg.com/amplify_video/2133978287794008064/vid/avc1/1920x882/ba6hmDo6V25cdabS.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2133964824422089017",
+          "text": "马姆达尼在悼词的最后，用中文向梁杰财的家属说：“请节哀！” 然后他退回到人群中，与梁杰财的表弟吴继明站在一起，并与他手握手，表达慰问。 https://t.co/FEGIfKYbC3",
+          "created_at": "Fri Dec 18 16:37:15 +0000 2026",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "video",
+              "id": "2133964766062469120",
+              "url": "https://video.twimg.com/amplify_video/2133964766062469120/vid/avc1/1920x882/pRee0eQMjrMRseGO.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1506847564171124736",
+            "name": "RJ",
+            "screen_name": "RJDAIGOGO",
+            "description": "理性，中国，客气",
+            "followers_count": 59206,
+            "friends_count": 4887,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 6,
+            "favorite_count": 57,
+            "reply_count": 3,
+            "quote_count": 2
+          }
+        },
+        "user": {
+          "id": "1506847564171124736",
+          "name": "RJ",
+          "screen_name": "RJDAIGOGO",
+          "description": "理性，中国，客气",
+          "followers_count": 59206,
+          "friends_count": 4887,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 171,
+          "favorite_count": 1347,
+          "reply_count": 35,
+          "quote_count": 18
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 171,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134000114926567477",
+      "text": "RT @yangyi: 如何写出好故事 https://t.co/70KjYYqvAI",
+      "created_at": "Fri Dec 18 18:57:29 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2133817330610372608",
+          "url": "https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg"
+        }
+      ],
+      "retweet": {
+        "id": "2133817610664133099",
+        "text": "如何写出好故事 https://t.co/70KjYYqvAI",
+        "created_at": "Fri Dec 18 06:52:17 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2133817330610372608",
+            "url": "https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133817450789838848",
+            "url": "https://pbs.twimg.com/media/HZzXqoHboAAx9Uc.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133817468754046976",
+            "url": "https://pbs.twimg.com/media/HZzXrrCbsAAQBqq.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133817484792963072",
+            "url": "https://pbs.twimg.com/media/HZzXsmyaIAADp6_.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133817504019668992",
+            "url": "https://pbs.twimg.com/media/HZzXtuaaYAANwqF.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2133817517969997824",
+            "url": "https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3122661542",
+          "name": "Yangyi",
+          "screen_name": "yangyi",
+          "description": "AI Builder & Marketer\n构建NewMax并实践Reverb Marketing营销方法\n在这里分享AI，产品，营销，商业的一些经验和思考",
+          "followers_count": 126722,
+          "friends_count": 635,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 39,
+          "favorite_count": 228,
+          "reply_count": 5,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 39,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134018767328100826",
+      "text": "Gemini Helium 用来做翻译相当不错，便宜速度快质量好。配合 Antigravity + Open Artifacts 只要把 URL 给它让它翻译就可以。\n\n翻译效果：\n\nhttps://t.co/BpovEbFAKD\n\nhttps://t.co/ZLPLxiRUjv https://t.co/dzuAl73YzZ",
+      "created_at": "Fri Dec 18 20:11:36 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2134017763064614912",
+          "url": "https://pbs.twimg.com/media/HZ2N2VfXEAAArTi.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2134018158470041600",
+          "url": "https://pbs.twimg.com/media/HZ2ONWfXEAA94hj.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2133971856021434780",
+        "text": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到\n\nGoogle 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT-6.1 Terra。\n\n自家分工照旧是“大模型规划、小模型干活”：Neon 或 Carbon 负责拆任务、定方案，Helium 负责改代码、跑测试，或者当并行的子 agent 去查资料、翻文件。只做分类、路由这类简单高频活的，Google 建议继续用 3.5 Flash-Lite。\n\n【多少钱、谁能用】\n\nAPI 每百万 Token 输入 1.5 美元、输出 7.5 美元，和 Hydrogen 一样；批量和 Flex 档半价，缓存命中的输入 0.075 美元，免费层也能调。对手的价格：Sonnet 5.5 是 2 / 10 美元，Terra 是 1 / 5 美元。\n\n单价没变，实际花费会降。Google 说 Helium 用默认档就能拿到 Hydrogen 最高档的分数，输出 Token 少 40% 以上；在 Google 内部的编程测试里，medium 档的预估成本低 20% 到 30%。\n\nGemini App 里，模型列表上的 Hydrogen 已经换成 Helium。免费用户不能手选，自动模式会在 Helium 和一款轻量模型之间分配，Tasks 用的是 Helium；Plus、Pro、Ultra 可以手选。本周一上线的新版 Gemini agent，默认模型也换成了 Helium。Google 搜索的 AI Mode 只给 Pro 和 Ultra 订阅用户。\n\n开发者今天就能在 Gemini API 和 AI Studio 里用。Antigravity 的桌面 App、命令行和 IDE 插件对所有用户开放，Orchestrator 可以让 Neon 或 Carbon 规划、Helium 执行。企业通过 Gemini for business 的 API 使用。\n\n【强在哪】\n\nGoogle 跑分表里，Artificial Analysis 综合指数 v5.1 上 Helium 最高档 55 分，Hydrogen 50，Sonnet 5.5 52，Terra 47。表里 11 项评测 Helium 拿了 10 项第一，只有命令行任务 Terminal-Bench 4.1 输给 Sonnet 5.5（60.0% 对 63.9%）。\n\n进步最大的是超长材料。GraphWalks 测的是在 25.6 万到 100 万 Token 的内容里顺着线索来回查找，Helium 86.8%，Hydrogen 只有 58.5%，Sonnet 5.5 是 77.9%。把几百页的合同或一整个代码仓库丢进去、要它前后对照着找东西，Helium 比 Hydrogen 强了一大截。\n\n能在第三方网站核对的一项：Zapier 的办公自动化测试 AutomationBench v1.5，Helium 最高档 52%，排第三，前两名是 Neon 的两档；GPT-6.3 Astra、Claude Fable 5.2 都是 45%。Helium 每个任务花 0.83 美元，Neon 最高档要 2.15 美元。\n\n改代码也更守规矩。Google 内部评测里，跟 Hydrogen 比，Helium 做没被要求的操作少了一半以上，编造的说法少了近一半，重复读同一个文件少 54%，开发者撤销或回滚它改动的次数少 40%。遇到网页、文件里藏的恶意指令（提示词注入），Gray Swan 测试中攻击成功率 1.3%，Hydrogen 是 3.7%。\n\nAPI 还加回了 minimal 档，几乎不思考、延迟最低，方便把原来跑在 Flash 上的高频小任务迁过来。\n\n来源：\nGoogle 官方博客《Introducing Gemini Helium》（Koray Kavukcuoglu，2026-12-18）\nhttps://t.co/Z0AFng3SCc",
+        "created_at": "Fri Dec 18 17:05:12 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 277218,
+          "friends_count": 1824,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2,
+          "favorite_count": 48,
+          "reply_count": 26,
+          "quote_count": 3
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 1,
+        "reply_count": 0,
+        "quote_count": 0
       }
     }
   ]

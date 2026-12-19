@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 277287,
+    "followers_count": 277387,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261219",
-  "last_updated": "2026-12-19T07:23:30.188407",
-  "tweet_count": 7,
+  "last_updated": "2026-12-19T13:49:18.541901",
+  "tweet_count": 11,
   "tweets": [
     {
       "id": "2134079752650502547",
@@ -309,6 +309,265 @@
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2134194673623224419",
+      "text": "我让 GPT 6.3 Astra 分析了一下这个视频，做了一个 Cutroom 的原型出来，演示地址： https://t.co/1cHTgPHEIq\n\nOpenAI 内部公开了他们自研的视频剪辑协作工具 Cutroom。看完整套演示，它和市面上常见“一个人跟 AI 对话出片”的设计很不一样，整套设计围绕多人协作和 Agent 接活改片展开。\n\nCutroom 的作者是 OpenAI 开发者体验团队的 Brent Schooley，负责面向开发者的视频制作。今年 6 月他搭出第一版后，在内部已经有更多团队使用，连这次放出来的 5 分钟演示视频也是用这套流程剪的。\n\n平时几个人合作做片子，最耗精力的常在来回改稿。大家在群里和文档里各提各的意见，最后总得有人收集起来，一条条对回具体画面再转达给剪辑。\n\nCutroom 的做法：让所有人在同一个审片链接里讨论，聊定后一键交卷，后台 Agent 自动剪出新版本挂回原链接。\n\n从演示和界面来看，它有几个值得学习的地方。\n\n1. 画面上直接圈注讨论，聊定再按轮叫 AI 动手\n\n团队可以在具体画面上画圈留言、接力回复，所有讨论都绑在对应的时间点上。讨论期间 AI 不会急着插手，等大家达成一致、把状态切到“反馈就绪”，整轮意见才会一次性打包发给 AI 修改。\n\n2. 后台 Agent 接着原工程改，所有版本挂在同一链接\n\n提交反馈后不用人工整理修改清单，后台调度 Agent 会自动找到当初剪片的电脑和 Codex 会话，带着原有素材和上下文继续改。从 v1 到 v10 的所有版本全挂在同一个链接下，省去了在群聊天里翻“最终版2”“最终版3”的麻烦。\n\n3. 拿不准审美时，在侧边栏放备选小样让团队拍板\n\n审片页右侧专门设了“决策”栏，AI 遇到画面或风格取舍时不用导出两条完整成片，直接嵌进几段备选小样并附上推荐理由。团队勾选确认后，AI 会在下一轮把画面、旁白和剪辑节奏一并调顺。\n\n4. 改动处支持同屏对比，定稿后自动出全套成片\n\n进度条下方会标出每一处修改，支持一键跳转和拖动滑块同屏对比新旧画面与配乐。前期改稿全程用轻量预览版跑速度，等状态切到“已通过”，系统才自动调高清原片渲染，打包输出 4K 母版、1080p 成片、字幕和封面图。\n\n说到底，Cutroom 把传话、管版本、改稿和出片的杂活交给了 Agent，看片子好坏、把控审美和拍板还是留在人手里。\n\n目前它还是 OpenAI 内部工具，从视频看还有点粗糙，底层不绑定固定剪辑软件，可接云端工具 HyperFrames 或达芬奇（Resolve）出片，作者希望 2027 年能对外开放。\n\nGPT 6.3 Astra 帮我还原的原型稿：https://t.co/1cHTgPHEIq\n\n另外推荐试试 Open Artifacts 里面的 Motion 做视频，效果也不错：https://t.co/dQQSmtTA4A",
+      "created_at": "Sat Dec 19 07:50:36 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2134194463194988544",
+          "url": "https://video.twimg.com/amplify_video/2134194463194988544/vid/avc1/1920x1080/N3_34duY_kq7IAP4.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2134098397699231957",
+        "text": "I'm excited to finally talk about Cutroom, the internal tool I built for my team at OpenAI to automate video editing.\n\nWe have a very cool video feedback loop that gets reviews back to the original editor session via my dot.\n\nCheck out this video that explains how it works! https://t.co/9fIVk0eN4k",
+        "created_at": "Sat Dec 19 01:28:02 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2134097841253396480",
+            "url": "https://video.twimg.com/amplify_video/2134097841253396480/vid/avc1/1920x1080/rPsYDl_F5GhE5_BZ.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "8680922",
+          "name": "Brent Schooley",
+          "screen_name": "chefbrent",
+          "description": "DX @OpenAI making developer videos | prev dev video @Twilio * Streaming @ https://t.co/vEDF5mACEv *  Inquiries: contact@chefbrent.com",
+          "followers_count": 8281,
+          "friends_count": 1980,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 68,
+          "favorite_count": 1152,
+          "reply_count": 92,
+          "quote_count": 40
+        }
+      },
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 65,
+        "reply_count": 38,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2134196544052367457",
+      "text": "RT @lipeng0820: 🚨BREAKING NEWS：微信紧急升级马赛克算法，已经可避免打码内容被GPT 6.3 Astra破解👍@Weixin_WeChat https://t.co/8uhngs4U7W",
+      "created_at": "Sat Dec 19 07:58:02 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2134165112298860544",
+          "url": "https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA.jpg"
+        }
+      ],
+      "retweet": {
+        "id": "2134165119827591593",
+        "text": "🚨BREAKING NEWS：微信紧急升级马赛克算法，已经可避免打码内容被GPT 6.3 Astra破解👍@Weixin_WeChat https://t.co/8uhngs4U7W",
+        "created_at": "Sat Dec 19 05:53:10 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2134165112298860544",
+            "url": "https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2133848660316393883",
+          "text": "呼吁 @Weixin_WeChat  几乎 100% 命中！\n\nChatGPT 6.3 Astra 开极高推理模式，4 分 46 秒推出微信打码图的内容。真的是易容反掌，屡试不爽，亲测可行👍救命！ https://t.co/8U0C0i34BF",
+          "created_at": "Fri Dec 18 08:55:40 +0000 2026",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2133848620617383936",
+              "url": "https://pbs.twimg.com/media/HZz0A8xbQAAknrL.jpg"
+            },
+            {
+              "type": "photo",
+              "id": "2133848635976925184",
+              "url": "https://pbs.twimg.com/media/HZz0B1_bQAAAzN-.jpg"
+            },
+            {
+              "type": "photo",
+              "id": "2133848649147076608",
+              "url": "https://pbs.twimg.com/media/HZz0CnDb0AA6nU1.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1073868204",
+            "name": "SimbaLee",
+            "screen_name": "lipeng0820",
+            "description": "“人生就像巧克力，你永远不知道下一颗是什么味道……” 科技整活/开箱试用/烂梗王🏆/奇闻e事/亲测好使™我是认真的！ ✈️ TG https://t.co/7yKW5WG4sd 👋你好！Hello！こんにちは！Bonjour！Ciao！Hola！สวัสดีครับ！Привет！",
+            "followers_count": 43079,
+            "friends_count": 954,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1,
+            "favorite_count": 13,
+            "reply_count": 14,
+            "quote_count": 1
+          }
+        },
+        "user": {
+          "id": "1073868204",
+          "name": "SimbaLee",
+          "screen_name": "lipeng0820",
+          "description": "“人生就像巧克力，你永远不知道下一颗是什么味道……” 科技整活/开箱试用/烂梗王🏆/奇闻e事/亲测好使™我是认真的！ ✈️ TG https://t.co/7yKW5WG4sd 👋你好！Hello！こんにちは！Bonjour！Ciao！Hola！สวัสดีครับ！Привет！",
+          "followers_count": 43079,
+          "friends_count": 954,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 28,
+          "reply_count": 4,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134198836310540518",
+      "text": "RT @guyingjie129: 不完全是这样，还有一个成分是 AI Coding 强大了不等于开发者驾驭能力也跟上了，开发者需要拿他们熟悉的、有挑战的项目试炼一下，建立更多的掌控感和对 AI 的信任度。…",
+      "created_at": "Sat Dec 19 08:07:08 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2134163879760625853",
+        "text": "不完全是这样，还有一个成分是 AI Coding 强大了不等于开发者驾驭能力也跟上了，开发者需要拿他们熟悉的、有挑战的项目试炼一下，建立更多的掌控感和对 AI 的信任度。\n\n大家想要的正外部性，不在这一阶段充分兑现，而是下一阶段。先把旧时代的丰碑项目卷起来，再逐渐外溢到视频制作、音频制作、游戏制作、编程语言制作等场景里。\n\n另一个重要变量是，@xQc 正在带动、可能即将引爆的全民 AI Coding 开发软件（不局限于游戏）的风潮。那里才是最有生命力和创造力的来源（大众规模），不必局限于开发者社区这种小众范畴。",
+        "created_at": "Sat Dec 19 05:48:14 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2134125317665231154",
+          "text": "现在 AI coding 生产力极大提升，结果社区里面却在不断产生毫无正外部性，甚至负外部性的重写项目。非常悲哀，说明商业需求以外的地方 coding 已经玩具化了——类似烂大街论文，毫无作用，任人摆布，只为 hype 和 claim clout。就如表征哥 solve 了 JEPA 一样，solve 了滚木。\n\n大部分人经不住影响力的诱惑：发现新需求太难，而掠夺前人果实又太简单了。无数人试图通过重写已有的、长久维护、基建良好、生态丰富的软件去获取影响力。\n\n然后把碎片化留给社区，变成 React 的模样。最后由于实在是太碎片化了，只能去吃 Next.js 这坨相对不怎么臭的。而原来的霸主反而更稳固了，因为外面已经乱成一锅粥了。\n\n组织将会变得更加重要，它面向应用性、商业性还有金钱，且会为计算机世界带来更实际的影响力。社区里自己在重写这重写那，如果不承认自己在自娱自乐，有没有考虑过为计算机以外的世界提供实际的影响力？",
+          "created_at": "Sat Dec 19 03:15:00 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1814883073034760192",
+            "name": "wuren",
+            "screen_name": "wuren463338",
+            "description": "must be the water",
+            "followers_count": 517,
+            "friends_count": 165,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1,
+            "favorite_count": 11,
+            "reply_count": 3,
+            "quote_count": 2
+          }
+        },
+        "user": {
+          "id": "917636957861056513",
+          "name": "工业聚",
+          "screen_name": "guyingjie129",
+          "description": "AI/Agent Full-stack developer。Author of koka-ts, remesh-js, farrow-js, react-lite and react-imvc.",
+          "followers_count": 3423,
+          "friends_count": 1207,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 10,
+          "reply_count": 6,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134211770386407852",
+      "text": "模型越聪明，任务时间也越来越长，Claude Devs 的这篇文章就是讲模型变聪明后，我们要怎么调整与模型协作的方式。\n\n最根本性的变化就是不再依赖于提示词，不需要再加很多“必须…”、“绝不允许…”这样的提示词，也不需要一直盯着 AI 干活，重点要放在搭建安全护栏和自动验收上面，把主要精力放到两头：\n1. Agent  开始干活前要设定清楚验收标准和边界\n2. Agent 干完后要按照风险高低把关验收\n\n这篇文章是 Anthropic 负责 Claude Code 开发者关系的 Lydia Hallie 前些天的一期演讲视频整理而来的，她分享了一些很实用的经验：\n\n1. 规则不要依赖提示词，改用配置和程序拦截\n\n项目说明（如 CLAUDE.md）只留代码里看不出的背景和测试命令，删掉目录介绍与“务必/严禁”等口头要求。思考深度直接调模型参数，发版等固定步骤单独存成按需读取的 Skill。\n\n必须遵守的规则直接写进工具配置：在设置文件（settings.json）和系统沙箱里禁读密码文件、禁删未保存代码，用自动脚本（Hooks）在交差前跑检查，并在 GitHub 设好检查流水线（CI）与关键文件审批人。\n\n2. 开启自动审批，长任务放进云端独立环境跑\n\n日常操作开启自动审批（Auto mode），在全局配置里写明信任的代码库和域名。按“做错一次能不能撤回”划分权限：能退回的代码改动直接放行，删数据、推生产环境等收不回来的动作加进权限黑名单。\n\n耗时几小时的任务直接放到云端环境里跑，只开放必要的域名白名单，外部接口密钥交给云端后台代填，不让 AI 直接接触明文密钥。\n\n3. 写代码前先让 AI 写验收测试，人审完标准再开工\n\n动手改代码前，先让 AI 站在真实用户视角写好验收测试，并备好一份启动应用自检的操作说明（verify Skill）。\n\n人花几分钟审完测试后提交，把测试目录设为禁止 AI 修改。接着再让 AI 写代码，靠交差前的自动脚本跑测试验收，不过就打回重改（设最多重试 3 次）。\n\n4. Agent 写完后另开新会话审代码，真人按风险分级把关\n\n代码提交后另开一个全新的 AI 会话专门挑错，再交回原会话修改。仓库里放一份简短的审阅说明（REVIEW.md），写明核心故障红线，并规定排版命名等小毛病最多提 5 条。\n\n自动检查和 AI 审阅通过后，真人按改动风险分级验收：改文档文案免审自动合并，普通功能 1 人审阅，涉及核心安全与数据的改动由 2 人审批。\n\n 5. 用一个主会话当“总管”拆任务、派活\n\n同时跑多个任务时，开一个主会话当总管（如 Claude Code Projects），只交代目标、验收标准和边界，由它拆分任务并在云端派发多个子会话并行处理，跑通检查后再把代码推给你。\n\n原文末尾附了一段现成的配置提示词，发给 Claude Code 就能自动扫描项目还缺哪些护栏并一步步补齐。\n\n原文：https://t.co/SX83NIaKIf\n演讲视频：https://t.co/EdE4u0tsXz",
+      "created_at": "Sat Dec 19 08:58:32 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2134200303087996929",
+          "url": "https://video.twimg.com/amplify_video/2134200303087996929/vid/avc1/1920x1080/xc-MEI_DaBW0Zg7B.mp4?tag=29",
+          "bitrate": 10368000
+        },
+        {
+          "type": "video",
+          "id": "2134200341025484801",
+          "url": "https://video.twimg.com/amplify_video/2134200341025484801/vid/avc1/3840x2160/aac9EYlmk64qGW8w.mp4?tag=29",
+          "bitrate": 25128000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2133677663692947473",
+        "text": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.\n\nhttps://t.co/uaAnftDy8d",
+        "created_at": "Thu Dec 17 21:36:11 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2024518793679294464",
+          "name": "ClaudeDevs",
+          "screen_name": "ClaudeDevs",
+          "description": "Official updates for developers building with @ClaudeAI",
+          "followers_count": 910138,
+          "friends_count": 2,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1474,
+          "favorite_count": 19927,
+          "reply_count": 457,
+          "quote_count": 393
+        }
+      },
+      "stats": {
+        "retweet_count": 17,
+        "favorite_count": 101,
+        "reply_count": 67,
+        "quote_count": 5
       }
     }
   ]

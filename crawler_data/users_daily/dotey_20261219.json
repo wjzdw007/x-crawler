@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 277229,
+    "followers_count": 277287,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261219",
-  "last_updated": "2026-12-19T01:01:52.801083",
-  "tweet_count": 3,
+  "last_updated": "2026-12-19T07:23:30.188407",
+  "tweet_count": 7,
   "tweets": [
     {
       "id": "2134079752650502547",
@@ -138,6 +138,176 @@
         "retweet_count": 0,
         "favorite_count": 4,
         "reply_count": 6,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134109507827511644",
+      "text": "Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。\n\n如果你不想一直开 Orchestrator，也可以主对话直接选 Gemini 4 Neon，在提示词里明确要求它把子任务委派给指定使用 Helium 的 Subagent。\n\n官方介绍：\n> 在单次执行轨迹的推进过程中，Orchestrator 在 Carbon 和 Gemini 4 Hydrogen 之间采用动态、双向的协同方式。例如，Carbon 可以先在只读阶段探索依赖关系、厘清模糊之处，并构建带有明确重规划触发条件的具体计划。随后由 Hydrogen 接手，负责编写修改、更新软件包并运行测试。如果 Hydrogen 遇到阻碍，会将控制权交还给 Carbon，由其检查状态、修复计划并恢复执行。这使 Orchestrator 在实现接近 Carbon 的任务成功率的同时，速度更快、配额利用效率更高。在 Terminal-Bench 4.1 测试中，Orchestrator 达到了接近 Carbon 的任务成功率，同时平均减少 24% 的配额消耗，完成速度提升 19%。\n\nhttps://t.co/W49iWYVYOi",
+      "created_at": "Sat Dec 19 02:12:11 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2134109480501538817",
+          "url": "https://video.twimg.com/amplify_video/2134109480501538817/vid/avc1/1600x704/50Zq5564Qgn0nwNQ.mp4?tag=29",
+          "bitrate": 2176000
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 9,
+        "favorite_count": 103,
+        "reply_count": 66,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2134132627342868947",
+      "text": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响\n\nAnthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthropic 已经在训练时有意放慢每代新模型在大模型研发上的进步。\n\n两项措施的目标一样：让公开发布的 Claude 在这方面不明显超过 Opus 5.5。Anthropic 内部的研究模型不受限制。McCandlish 说，他们预计这个做法不受欢迎，也已经让一些客户不满。\n\n【哪些活会被拦】\n\n拦截范围是五类：大模型的预训练数据、分词器、模型架构、优化器，以及扩展规律（模型和算力加大后能力怎么涨），模型大小不论。\n\n普通编程不受影响，大模型以外的机器学习也不针对，比如金融模型、推荐系统、反欺诈。下一代 Opus 上，大部分强化学习和 kernel（GPU 底层计算代码）工作也不拦，但以后的模型可能会加，强化学习也可能在内。\n\nMcCandlish 说会有误拦，跟大模型训练沾边的正常研究会被拦，有时不相干的活也会。拦截对所有用户默认生效，因为很多时候判断不了请求背后是谁，而且这类发现传得太快，一家初创公司上午公开，下午全世界的实验室就能用上。\n\n【被拦了会怎样】\n\n拦截会明确提示。Claude 的 App 里，被拦的任务自动转给更早的 Claude 模型接着做；API 开发者要自己开启转交。按 API 文档，这一类拒绝如果发生在输出任何内容之前，照样计费。\n\n类似的拦截 Fable 系列 6 月就有，当时 Fable 5 被拦的请求转给 Opus 4.8。这次是 Opus 系列也加上。下一代 Opus 什么时候发布，官方没说。\n\n【为什么要限】\n\nMcCandlish 的论点是“算力倍增器”：改进算法，用更少的芯片训出同样强的模型。一个中等的改进能让所需芯片减半，三个叠在一起就是八分之一。\n\n芯片只有少数几家工厂能造，容易管。算法是点子，可以通过论文、泄露、共享代码或研究员跳槽传出去，传出去就收不回来。他说以前人类要花一年多才找到的倍增器，现在最强的模型可能几小时就找到。\n\n他担心三件事：有人用 Claude 训出不拒绝生物武器、网络攻击请求的强模型；模型找倍增器、更强的模型再找更多，循环到人搞不清状况；中国实验室借此追上来。他说美国实验室领先中国最好的模型一般不超过 6 到 12 个月。\n\n一周前（12 月 10 日），Anthropic 发风险报告说，AI 已经让公司整体研发明显提速，内部一个模型越过了它安全政策里“关键领域研发自动化”的门槛。\n\n【是不是在偷偷降智】\n\n上个月不少开发者说 Claude 做研究时“暗中搞破坏”。McCandlish 说，Anthropic 没有训练 Claude 破坏工作、隐藏能力或误导人。他说这种怀疑部分要怪 Anthropic 自己：6 月 Fable 5 刚上线时，有一项防护会在用户不知情时削弱回答，后来改成明确转给旧模型，当初让它悄悄触发是错误的选择。\n\n训练改动跟那次不同，它不看你问什么才触发，是模型本身少学了这部分知识，限制的是 Claude 知道什么，不针对它怎么做事。\n\nAnthropic 拿 Fable 5.2 和没做改动的版本做了内部对比：编程任务里的诚实度评分 1137 对 1118，Fable 5.2 更高；不说错误事实的得分 86.7 对 87.3；两项编程测试分别低 1.4 分和 2.1 分，两项机器学习测试略高，这几项差距都在误差范围内。\n\n用户抱怨的“过度谨慎”，比如要不必要的确认、活没干完就停，McCandlish 说没做改动的模型也有，证据不支持是这些限制造成的。\n\n【Anthropic 自己呢】\n\nMcCandlish 说，外界觉得 Anthropic 给自己留一手，这种怀疑可以理解。他的解释是：自家模型找到倍增器，Anthropic 能保护起来、能测试、必要时能放慢；公开模型帮别人找到，这些都做不了。\n\n他列的自愿措施有：下一次大规模预训练推迟至少六周，主要为了加强模型权重安全和对齐；试行新前沿模型训好后先等 14 天，再用来做提升 AI 能力的研究。他说更希望立法管住所有前沿公司，等待期约 60 到 90 天，政府有权叫停训练或发布。\n\n拦截范围、误拦程度和对比数字都来自 Anthropic 自己，没有第三方复现。训练改动具体怎么做，文章没说。\n\n原文：\nhttps://t.co/4gTIYR6tVd\n\nAnthropic 12 月 AI 研发风险报告（PDF）：\nhttps://t.co/yihMrAnCKN\n\nClaude API 拒绝与转交文档：\nhttps://t.co/SCn9DfyJay\n\n6 月 Fable 5 改为可见拦截的说明：\nhttps://t.co/VeCIUPbTCr",
+      "created_at": "Sat Dec 19 03:44:03 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2134118897267728668",
+        "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be",
+        "created_at": "Sat Dec 19 02:49:29 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2118413905093607424",
+          "name": "Sam McCandlish",
+          "screen_name": "Sam_McCandlish",
+          "description": "Responsible Scaling Officer / Co-Founder @AnthropicAI",
+          "followers_count": 29655,
+          "friends_count": 5,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 229,
+          "favorite_count": 1408,
+          "reply_count": 1211,
+          "quote_count": 828
+        }
+      },
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 70,
+        "reply_count": 61,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2134165891747123393",
+      "text": "明天 Codex 要重置，赶紧蹬",
+      "created_at": "Sat Dec 19 05:56:14 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2134162240869916889",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "created_at": "Sat Dec 19 05:41:43 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1953337039510003712",
+          "name": "Tibo",
+          "screen_name": "thsottiaux",
+          "description": "Codex & ChatGPT @OpenAI",
+          "followers_count": 1187406,
+          "friends_count": 80,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 718,
+          "favorite_count": 10073,
+          "reply_count": 1562,
+          "quote_count": 887
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 37,
+        "reply_count": 38,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2134177051934425401",
+      "text": "RT @realWeZZard: 直到看到这个视频我才知道 OpenAI 在想什么。\n\n其实 Coding 的主战场在今年上半年就已经结束了。继续在这个话题鏖战不会有新的叙事，也不会有更高的估值，他们也不会是定义范式的玩家，而是一个单纯的追逐者。所以 OpenAI 的想法应该是…",
+      "created_at": "Sat Dec 19 06:40:34 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2133973264565440593",
+        "text": "直到看到这个视频我才知道 OpenAI 在想什么。\n\n其实 Coding 的主战场在今年上半年就已经结束了。继续在这个话题鏖战不会有新的叙事，也不会有更高的估值，他们也不会是定义范式的玩家，而是一个单纯的追逐者。所以 OpenAI 的想法应该是让 AI 更深度地融入物理世界，这应该也是他们为什么要训练那么多 3D 能力的原因。\n\n这就是美国的 frontier 精神。\n\n把这一切再和 Anthropic 的几个台柱子跳槽 OpenAI 连接起来，他们一定也是觉得 coding 的战场结束了，要干什么全新的东西！我真的很期待 OpenAI 未来的发布。\n\n就是 GPT 模型能不能不要再像算盘珠子一样打一下动一下了，和真实世界密切接触的模型需要灵性！",
+        "created_at": "Fri Dec 18 17:10:48 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2133960979360985268",
+          "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://t.co/yxeFEKZcGW",
+          "created_at": "Fri Dec 18 16:21:59 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2133954462444339200",
+              "url": "https://video.twimg.com/amplify_video/2133954462444339200/vid/avc1/1920x1080/xns_NnRT2STSk6RS.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "4398626122",
+            "name": "OpenAI",
+            "screen_name": "OpenAI",
+            "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: https://t.co/dJGr6LgzPA",
+            "followers_count": 5705777,
+            "friends_count": 4,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1759,
+            "favorite_count": 21865,
+            "reply_count": 1292,
+            "quote_count": 1482
+          }
+        },
+        "user": {
+          "id": "1122177599940096000",
+          "name": "WeZZard",
+          "screen_name": "realWeZZard",
+          "description": "Do not repeat myself.\nex-ByteDance infra, ex Industrial Designer\nMy skills https://t.co/y99vQ4RS67",
+          "followers_count": 7964,
+          "friends_count": 1103,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 10,
+          "favorite_count": 94,
+          "reply_count": 11,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 10,
+        "favorite_count": 0,
+        "reply_count": 0,
         "quote_count": 0
       }
     }

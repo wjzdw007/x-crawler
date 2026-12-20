@@ -1,12 +1,454 @@
 {
   "date": "20261220",
   "timeline_type": "recommended",
-  "last_crawl_time": "2026-12-20T19:46:54.558719",
-  "tweet_count": 230,
-  "unique_tweet_count": 230,
-  "total_crawled": 421,
+  "last_crawl_time": "2026-12-20T23:02:19.806653",
+  "tweet_count": 239,
+  "unique_tweet_count": 239,
+  "total_crawled": 430,
   "duplicates_removed": 191,
   "tweets": [
+    {
+      "id": "2134778081307173318",
+      "text": "如果你的 Agent 需要访问 Twitter 内容，包括 X Article 都可以，可以试试 fxtwitter API，开源免费，API 限制是每个 IP 地址每分钟 1000 次请求，普通用途足够了。\n\n只要告诉你的 Agent 用 fxtwitter 请求即可。\n\n相关文档：https://t.co/NNixsQ2Llg\n\n顺便说一下，其实我本来都不知道还可以这么做，之前把 X 链接扔给 Antigravity，居然直接给我抓下来了，回头看了下会话历史，原来是主动用了 fxtwitter 的 API。\n\n不过有的模型并不知道，可能需要主动说一下。",
+      "created_at": "Sun Dec 20 22:28:51 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2134777705115602944",
+          "url": "https://pbs.twimg.com/media/HaBBAyPW0AAK3FU.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 277696,
+        "friends_count": 1827,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 27,
+        "reply_count": 8,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134758973353886068",
+      "text": "这比喻绝了：\n“向头部 AI 实验室购买网络安全防御服务，就好比向纵火犯买灭火器”\n\n---\n\n火的不对称与网络安全的新物理\n作者： Satya Nadella\n\n杰米·戴蒙（Jamie Dimon）最近把花钱向头部 AI 实验室购买网络安全防御服务，比喻成“向纵火犯买灭火器”。\n\n我一直在思考这句话，也理解他的沮丧。它正好戳中了我最担心的问题之一：随着 AI 不断进步，我们破坏的东西，会不会比建设的东西还多？\n\n现实是，网络安全出现了一套新的底层规律。AI 模型正在四处发现漏洞，系统被攻破的速度超过了修补的速度。网络攻击的门槛大幅下降。如今，一个人只需要给 AI 助手发一条简单的消息，就能放出一个持续发起攻击的对手，拥有过去只有国家级力量才具备的能力。这给整个系统带来了极大的脆弱性。\n\n与此同时，过去企业还有一周时间来测试关键补丁，现在可能只有几分钟就得上线到正式环境，因为攻击者或许已经在现实中利用这个漏洞了。攻击者往往只需要找到一个漏洞，而防守方必须找出并修补每一个漏洞，以及它的所有变种。\n\n迈克尔·尼尔森（Michael Nielsen）最近指出，一根火柴的成本与全社会每年为防火花掉的数千亿美元之间，存在着巨大的不对称。人类花了好几个世纪，才建立起炉灶规范、防火法规、消防部门和保险制度，让我们大体上能安全用火。面对 AI，我们没有那么长的时间。\n\n在最糟糕的情况下，我们用来灭火的一些最强大的工具本身价格昂贵，而且具有双重用途：既能灭火，也同样能纵火。\n\n核心矛盾在于，我们仅剩的时间，与重新设计全球依赖的这些系统所需的时间之间的落差。眼下，我们正在以成倍的速度失去时间。进攻性 AI 能力每向前迈出一步，都会带来更多、更快的攻击。\n\n说真的，我希望头部 AI 实验室把更多精力放在防御性突破上，比如“天生可验证”的设计，而不是去编译好的程序里挖漏洞。随着进攻能力增强，越来越多的防守人员被抽调到一线救火，留下来做基础工作的人反而变少了。我们需要从底层搭建一套新的基础构件：让整套数字系统在设计之初就可验证、能以机器速度运行，并且具备自我修复能力。我们需要发明这些能力，持续投入，让它们成为未来构建软件的新标准。\n\n我们必须从根本上改变攻守之间的平衡，让防守方获得结构性的优势。这意味着要做三件事。\n\n1. 让防守方抢占先机\n\n第一，我们需要让防守方抢占先机。我们这些开发 AI 的人有责任限制那些可能造成最大危害的能力向外扩散。这包括制定相应政策，让防守方能优先、可信地用上最先进的 AI 能力，同时限制恶意行为者使用它们。各国政府也必须通过外交和国家安全渠道，向国家级攻击者明确传达攻击必有后果，并对网络犯罪分子采取强有力的执法行动。\n\n2. 降低这笔“税”\n\n第二，我们需要降低这笔“税”。我们所有人都应该警惕这样一种局面：每当头部实验室发布一个更强的模型，企业就得花更多的钱，仅仅为了维持前一天的安全水平。如果放任不管，AI 能力每一次进步，都会抬高其他所有人的防御开支，相当于给全世界强加了一笔永久性的税。\n\n经济中的其他行业应该能够把 AI 当作工具来使用，而不必为了防范它沦为武器，付出越来越高的代价。这意味着要构建不局限于单一模型家族的系统，能够灵活组合不同的模型，用最低的成本实现最好的防御效果。在所有领域里，网络安全防御是对成本与效果的权衡边界最敏感的地方。\n\n试想一下，如果我们有一套网络安全模型系统，能够调度和使用所有主流的前沿模型，并且按算力成本（而不是高毛利的 Token 价格）向全社会的防守方定价，那会怎样？这需要建立行业标准和市场激励机制，来推动这样的结果落地。\n\n3. 建立新的运行基准\n\n第三，我们需要为企业的数字资产设定一个新的运行基准：通过网络隔离降低它们在攻击者眼中的可见度；通过发布前后的快速漏洞发现、更快的补丁部署乃至加密敏捷性（随时切换加密算法的能力）来减少脆弱性；同时利用 AI 压缩响应时间，并且在这个过程中不引入新的内部风险。\n\n我们这些为模型运行提供基础设施的厂商，也有责任携起手来，检测并阻断从这些基础设施上发起的攻击。\n\n我能看到这一切对微软自己的团队意味着什么。此刻，他们正在马不停蹄地隔离环境、发现漏洞、部署补丁，与客户并肩应对安全事件，同时构建新一代的网络安全平台基础构件、模型系统和防御产品。\n\n我知道世界各地的网络安全从业者也都如此。我想感谢每一位在这个假期里坚守在这场持续不断的战斗一线、守护我们安全的人。\n\n人类学会驾驭火，是因为我们越来越擅长控制火。而这一次，我们必须在火已经烧起来的时候，把炉灶和防火法规建好。",
+      "created_at": "Sun Dec 20 21:12:55 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2134674194805731805",
+        "text": "https://t.co/Yc8lcgr4lj",
+        "created_at": "Sun Dec 20 15:36:03 +0000 2026",
+        "lang": "zxx",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "20571756",
+          "name": "Satya Nadella",
+          "screen_name": "satyanadella",
+          "description": "Chairman and CEO at Microsoft",
+          "followers_count": 9555846,
+          "friends_count": 327,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 836,
+          "favorite_count": 4798,
+          "reply_count": 416,
+          "quote_count": 534
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 277696,
+        "friends_count": 1827,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 17,
+        "reply_count": 11,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2134756778826990060",
+      "text": "Postponing Starship launch to tomorrow. \n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+      "created_at": "Sun Dec 20 21:04:12 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239262237,
+        "friends_count": 1431,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1856,
+        "favorite_count": 22577,
+        "reply_count": 1531,
+        "quote_count": 271
+      }
+    },
+    {
+      "id": "2134749575915168036",
+      "text": "RT @bojie_li: GPT-Live 1.2 和 Skydive 可能是通向通用具身智能的正路。全双工多模态模型也可能是继 reasoning/agentic 模型之后的下一个范式级变革。\n\nGPT-Live 1.2 的观察空间是连续的摄像头视频和音频，Skydive…",
+      "created_at": "Sun Dec 20 20:35:35 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2134651367847493648",
+        "text": "GPT-Live 1.2 和 Skydive 可能是通向通用具身智能的正路。全双工多模态模型也可能是继 reasoning/agentic 模型之后的下一个范式级变革。\n\nGPT-Live 1.2 的观察空间是连续的摄像头视频和音频，Skydive 的观察空间是连续的桌面视频和音频。\n\nGPT-Live 1.2 的动作空间是语音和工具调用，Skydive 的动作空间是鼠标、键盘操作和显示给人类的视觉标注。\n\n这两个工作的共同点在于用多模态方式实时连续观察世界，支持边看边想/边听边想，实现了异步工具调用，打破了传统 ReAct 看-想-做的循环边界。\n\n2025 年 Pine 能在打电话、computer use 等方面取得一些工程成果，就是因为我们发现 robotics 的一些方法可以用到实时语音和 computer use 上。\n\n它们的根本难题都是需要实时与世界交互：\n1）世界不会停下来等模型想完。模型需要在推理过程中持续接收新的 observation，并根据环境变化调整自己的思考；\n2）世界也不会停下来等模型做完。模型需要在动作尚未完成的时候持续感知环境，并根据反馈实时修改正在执行的动作（比如话说了一半被打断）。\n\n实时语音、computer use 和 robotics 在很大程度上是同构的。OpenAI 显然已经打通了 full duplex 模型的任督二脉。\n\n要从语音和 computer use 的动作空间进化到三维物理世界，还差一个空间感知、多模态推理和直接输出坐标的能力。GPT-6.3 Astra 在这三方面前进了一大步。这就是为什么它能根据笔杆猜测写了什么，能根据口型猜测说了什么，能重建圆明园 3D 模型，能用 CAD 设计工件，能画电路板。\n\n等 Skydive、GPT-1.2 Live、GPT-6.3 Astra 这些能力 MOPD 训到一个 full duplex 模型里，再做真实世界交互的 RL，就差不多是通用具身模型了。真实机器人数据最稀缺的价值，是让模型学习自己的 action 会给物理世界带来什么变化。\n\n今年上半年不少人问我创业做世界模型是否 make sense。我的回答是，如果你真正相信 scaling law，就不该相信一个小的世界模型能在通用具身任务上干过大的通用模型。\n\n今年国内这些 startup 发的世界模型，基本都是基于 Minimax H3 后训练的。里面到底有多少关于 robotics 的世界知识，很难说。\n\n反倒是 GPT-6 Astra 先训进去了数千万小时的具身世界知识，初步具备了具身任务泛化性。GPT-6.3 Astra 的具身任务泛化性更强了。\n\n今年年中我想去基模公司搞 coding，一些做 coding 的朋友劝我说，他们都是三五年前就开始做了，才做成今天这样，我没做过 coding，现在进来就是跟风。而我现在做的实时交互模型才刚刚进入主流视野，为啥不坚持我自己的方向呢？\n\nReasoning 让模型学会了在行动之前思考。\n\nAgentic 让模型学会了通过与环境多轮交互解决问题。\n\nFull Duplex 让模型学会了在观察和行动的同时持续思考。\n\n希望未来几年，OpenAI 能引领下一个模型范式，让 agent 能实时感知、理解世界，并与世界实时交互。",
+        "created_at": "Sun Dec 20 14:05:20 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2133960979360985268",
+          "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://t.co/yxeFEKZcGW",
+          "created_at": "Fri Dec 18 16:21:59 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2133954462444339200",
+              "url": "https://video.twimg.com/amplify_video/2133954462444339200/vid/avc1/1920x1080/xns_NnRT2STSk6RS.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "4398626122",
+            "name": "OpenAI",
+            "screen_name": "OpenAI",
+            "description": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: https://t.co/dJGr6LgzPA",
+            "followers_count": 5715846,
+            "friends_count": 4,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 2032,
+            "favorite_count": 24922,
+            "reply_count": 1533,
+            "quote_count": 1842
+          }
+        },
+        "user": {
+          "id": "1479100058",
+          "name": "Bojie Li",
+          "screen_name": "bojie_li",
+          "description": "Independent Researcher. Interactive Agent Systems.",
+          "followers_count": 20748,
+          "friends_count": 1011,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 9,
+          "favorite_count": 59,
+          "reply_count": 4,
+          "quote_count": 2
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 277696,
+        "friends_count": 1827,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 9,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134747705075478660",
+      "text": "RT @realMaalouf: Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.…",
+      "created_at": "Sun Dec 20 20:28:09 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2134725406276108686",
+        "text": "Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.\n\nHitler was a failed art student and vegetarian who admired Islam, hated Jews and the wealthy and blamed all of his problems on them, while promoting ‘economic equality.’\n\nHe was basically a modern-day DSA activist.",
+        "created_at": "Sun Dec 20 18:59:32 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1316995857242378240",
+          "name": "Dr. Maalouf ‏",
+          "screen_name": "realMaalouf",
+          "description": "⚔️ History 🏛️ Culture 🗺️ Global Affairs",
+          "followers_count": 528508,
+          "friends_count": 2044,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1406,
+          "favorite_count": 7855,
+          "reply_count": 438,
+          "quote_count": 87
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239262237,
+        "friends_count": 1431,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1406,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134746167745638668",
+      "text": "RT @yunta_tsai: @XMoney is amazing. It works when my other annual-fee credit cards fail.",
+      "created_at": "Sun Dec 20 20:22:02 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2134634543739265139",
+        "text": "@XMoney is amazing. It works when my other annual-fee credit cards fail.",
+        "created_at": "Sun Dec 20 12:58:29 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1577705091737432070",
+          "name": "Yun-Ta Tsai",
+          "screen_name": "yunta_tsai",
+          "description": "Sr. Staff Engineer @TeslaSI",
+          "followers_count": 163424,
+          "friends_count": 227,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 89,
+          "favorite_count": 929,
+          "reply_count": 69,
+          "quote_count": 5
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239262237,
+        "friends_count": 1431,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 89,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134746030876889172",
+      "text": "Thanks!",
+      "created_at": "Sun Dec 20 20:21:30 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2134684246040330264",
+        "text": "I burned 1.4 billion tokens on Grok Bot last week and still turned training data sharing on yesterday. Not because I love handing over data, because I drive Tesla FSD and I already know how this loop works.\n\nAnyone who actually lives in these bots all day knows the real bottleneck isn't getting a clever first answer. It's the long back-and-forth. \n\nA bot misses what you're really after and keeps throwing out \"how about this?\" versions. So you give it more context to steer it, and instead of blending that into the whole picture, it latches onto only the last thing you said and forgets the five other points you just talked through.\n\nThat's basically the AI version of an FSD disengagement. You don't need a million examples of a bot nailing a clean one-shot prompt any more than Tesla needs another million miles of straight empty highway. You need the exact moments it drifted, lost the plot, and made a human spend ten extra messages pulling it back on track.\n\nA huge chunk of my 1.4 billion tokens last week went straight into that kind of friction. If sharing those messy threads lets the team actually see where context slips and fix it, I'm happy to send the tape. Same reason I hit the voice button in my truck when FSD does something weird: I want the next version to actually hold the whole road.",
+        "created_at": "Sun Dec 20 16:15:59 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1137173564690354178",
+          "name": "SamWise",
+          "screen_name": "SirWiseSam",
+          "description": "Intergalactic Hitchhiker:  Superpower = Curiosity $TSLA 💎🙌 📐  A Life Analyst -Lifting others up, positivity, idea cross-pollination, real talk & laughs.",
+          "followers_count": 3346,
+          "friends_count": 1542,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 38,
+          "favorite_count": 673,
+          "reply_count": 65,
+          "quote_count": 9
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239262237,
+        "friends_count": 1431,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 392,
+        "favorite_count": 4131,
+        "reply_count": 436,
+        "quote_count": 20
+      }
+    },
+    {
+      "id": "2134744767259165024",
+      "text": "RT @SpaceX: Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane",
+      "created_at": "Sun Dec 20 20:16:28 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2134744035348943200",
+        "text": "Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane",
+        "created_at": "Sun Dec 20 20:13:34 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2134709791477952657",
+          "text": "Starship Flight 16 is set to launch later today during a 75-minute launch window that opens at 3:00 p.m. CT. Live coverage of the mission starts ~40 minutes before launch. Teams are monitoring weather conditions which are currently 45% favorable for liftoff → https://t.co/SlIMVziBwU",
+          "created_at": "Sun Dec 20 17:57:29 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2134709681742295040",
+              "url": "https://pbs.twimg.com/media/HaADJTbWMAAuiC4.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "34743251",
+            "name": "SpaceX",
+            "screen_name": "SpaceX",
+            "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft",
+            "followers_count": 41874543,
+            "friends_count": 128,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1294,
+            "favorite_count": 11059,
+            "reply_count": 460,
+            "quote_count": 289
+          }
+        },
+        "user": {
+          "id": "34743251",
+          "name": "SpaceX",
+          "screen_name": "SpaceX",
+          "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft",
+          "followers_count": 41874543,
+          "friends_count": 128,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 631,
+          "favorite_count": 4820,
+          "reply_count": 214,
+          "quote_count": 71
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239262237,
+        "friends_count": 1431,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 631,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134744715446645061",
+      "text": "最近有个 Claude Code 使用习惯上的改变：更多用 Sub Session 而不是 SubAgent，主要差别在于 Sub Session 可以更好的监控和干预，它和普通 Session 会话差不多，你可以随时去追加提示词，调整模型类型和推理强度。\n\n另外根据需要并行起多个会话也没问题的，Codex 也支持。\n\n一个常见的场景是用贵的模型做设计，设计完了后交给便宜一点的模型去执行，执行完了贵一点的再验收。",
+      "created_at": "Sun Dec 20 20:16:16 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2134741142570663936",
+          "url": "https://pbs.twimg.com/media/HaAfwkJWAAAcX9c.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 277696,
+        "friends_count": 1827,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 21,
+        "reply_count": 19,
+        "quote_count": 2
+      }
+    },
     {
       "id": "2134730207042875822",
       "text": "RT @KettlebellDan: Grok Bot is increasingly useful to humanity which is the ultimate goal of SI",

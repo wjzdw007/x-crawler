@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 278294,
+    "followers_count": 278435,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261222",
-  "last_updated": "2026-12-22T03:00:03.781289",
-  "tweet_count": 3,
+  "last_updated": "2026-12-22T10:59:07.255236",
+  "tweet_count": 11,
   "tweets": [
     {
       "id": "2135167469924872431",
@@ -153,6 +153,290 @@
       "quoted": null,
       "stats": {
         "retweet_count": 8,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135238480741507385",
+      "text": "RT @noahatwhere: 任何架构在巅峰期，看起来都像“历史的终结”。\n\n十年前，CNN 几乎等同于深度学习本身。今天，它并没有消失，只是安静地退化成了一个特征提取器、一个 Patch Encoder，甚至只是大模型流水线里不起眼的零部件。\n\n大语言模型（LLM）大概率…",
+      "created_at": "Tue Dec 22 04:58:19 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2135195112900841888",
+        "text": "任何架构在巅峰期，看起来都像“历史的终结”。\n\n十年前，CNN 几乎等同于深度学习本身。今天，它并没有消失，只是安静地退化成了一个特征提取器、一个 Patch Encoder，甚至只是大模型流水线里不起眼的零部件。\n\n大语言模型（LLM）大概率也会走向同样的宿命。十年后回看，今天如日中天的自回归 Transformer，或许只是未来通用智能体里的一个“布洛卡区”——专门负责把内部思维翻译成人类语言的 I/O 接口，而不是智能本身\n\n从第一性原理看，当前的大语言模型把几件本质不同的事强行绑死在了一起。\n\n首先，把“通信协议”当成了“思维载体”。 语言是人类为了低带宽交流发明的有损压缩协议，而不是物理世界的底层表征。强迫模型每一步推理都必须投影回离散的 1D token 空间（包括今天各种花式 CoT），本质上是在用一根极窄的文字管道，去强行模拟高维连续的因果演化。\n\n其次，静态权重的问题，我知道最近有很多工作在做动态权重，我们先搁置那部分。对于当前的主流LLM模型， 无论预测一个毫无信息量的虚词，还是推导一步极难的物理因果，标准前向传播消耗的计算量几乎完全一样。更致命的是，训练结束即“脑固化”。模型无法在真实交互中持续改写权重，只能靠不断拉长的上下文和臃肿的 KV Cache，假装自己在“记忆”和“学习”\n\n还有一个问题是，LLM是 被动拟合，而非主动干预。 Next-token prediction 是在静态历史语料上做高维相关性压缩。它极其擅长插值，但天然缺乏与环境闭环交互、通过“行动—观察惊讶（surprise），修正内部模型”来建立因果律的机制。\n\n如果超越 LLM，真正的 AGI 架构应该满足什么？\n\n现在押注某一个具体模型名字是“终极架构”，大概率和当年押注更深的 ResNet 一样短视。但从信息论和系统动力学出发，我们可以反推出它必须具备的几个底层特征\n\n1. 计算发生在连续潜空间，而非表层符号。 核心引擎应该是一个抽象的世界模型（World Model），在高度压缩的隐状态里推演“如果施加某个动作，世界状态如何演化”，而不是在表层逐个预测下一个词或下一帧像素\n\n2. 推理即优化（Inference as Optimization）。 打破固定深度的单次前向传播。简单直觉一步出结果，复杂问题在潜空间里动态分配算力，做规划、搜索与能量最小化\n\n3. 快慢分离的持续可塑性。 推倒 pre-training 和 inference 之间的柏林墙。需要类似生物大脑的多时间尺度记忆系统——在线快速更新的工作记忆，与缓慢沉淀的长期结构权重协同，而不是把所有经验都塞进临时上下文里\n\n4. 原生稀疏与异构模块化。 真正的 AGI 几乎不可能是一百层一模一样的稠密矩阵堆出来的。它更可能是一个按需激活、动态路由的异构系统——而今天的 LLM，正好是里面那个最好用的语言交互模块\n\nLLM 是人类历史上最伟大的工程奇迹之一，但它大概率只是通往 AGI 路上的一个高地，而不是终点。\n\n就像当年我们以为更深的卷积层就能解决视觉理解一样，今天把 Next-token prediction 奉为终极信仰，或许同样是一种时代局限",
+        "created_at": "Tue Dec 22 02:05:59 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1139393240",
+          "name": "NoaX",
+          "screen_name": "noahatwhere",
+          "description": "PhD, Founding Staff @ Stealth Startup, World Model/Video Model\nprev. Harvard Researcher\nMy side building: https://t.co/pzI7NIZk7e & https://t.co/PuJm2Nl5rz",
+          "followers_count": 11732,
+          "friends_count": 577,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 117,
+          "favorite_count": 884,
+          "reply_count": 49,
+          "quote_count": 19
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 117,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135250863241547814",
+      "text": "RT @jimnox: 我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。\n除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还…",
+      "created_at": "Tue Dec 22 05:47:31 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2135250388760789060",
+        "text": "我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。\n除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。",
+        "created_at": "Tue Dec 22 05:45:38 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2134870554838733004",
+          "text": "开源版的 Artifacts，可以应用于任何 Agent Harness 和模型：\nhttps://t.co/K2XCQ6jkJC https://t.co/10phypKEUW",
+          "created_at": "Mon Dec 21 04:36:18 +0000 2026",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "photo",
+              "id": "2134870521602801664",
+              "url": "https://pbs.twimg.com/media/HaCVbamWgAAylhP.jpg"
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "3178231",
+            "name": "宝玉",
+            "screen_name": "dotey",
+            "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+            "followers_count": 278435,
+            "friends_count": 1831,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 33,
+            "favorite_count": 243,
+            "reply_count": 57,
+            "quote_count": 2
+          }
+        },
+        "user": {
+          "id": "120046082",
+          "name": "JimLiu aka 刘指导",
+          "screen_name": "jimnox",
+          "description": "AI & Fullstack developer👨‍💻 | Working from home🏠",
+          "followers_count": 327,
+          "friends_count": 241,
+          "verified": false,
+          "is_blue_verified": false
+        },
+        "stats": {
+          "retweet_count": 1,
+          "favorite_count": 9,
+          "reply_count": 3,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135251139629101296",
+      "text": "https://t.co/qTFwpIBGvu",
+      "created_at": "Tue Dec 22 05:48:37 +0000 2026",
+      "lang": "zxx",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 50,
+        "reply_count": 25,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2135264166793322924",
+      "text": "https://t.co/6iPXp1dikO",
+      "created_at": "Tue Dec 22 06:40:23 +0000 2026",
+      "lang": "zxx",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 8,
+        "reply_count": 6,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135266792629055938",
+      "text": "https://t.co/DyWxl936y5",
+      "created_at": "Tue Dec 22 06:50:49 +0000 2026",
+      "lang": "zxx",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 32,
+        "reply_count": 18,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135279985141182972",
+      "text": "黄仁勋（Jensen Huang）： 很高兴见到大家，谢谢。\n\nSarah Guo： 对你和英伟达来说，过去这一个月真是不平静。关于这一切，你有什么想说的？\n\n黄仁勋： 我深感警醒。我在个人生活中犯了严重的错误，我对妻子不忠。我对自己的婚外情感到羞愧，我伤害了妻子、伤害了家人，伤害了这个世界上我最爱的人。\n\n而因为英伟达的身份，我的个人错误没能只停留在个人层面。它最终伤害了公司，伤害了我们的员工——那么多和我一起拼命打拼、共同建立这家公司的人；也伤害了美国公众，以及那些一直信赖我、信赖并依靠我们公司的人。对于我所造成的痛苦与折磨，我深感愧疚。\n\n我从中吸取了极其深刻的教训。走到今天，我必须把这一切、把所有学到的教训，转化为动力，去努力成为我所能做到的最好的父亲、最好的丈夫，以及最好的领导者。我下定决心要做到这一点。\n\nSarah Guo： 所以你回来了？\n\n黄仁勋： 我百分之百回归了。",
+      "created_at": "Tue Dec 22 07:43:14 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2135205517157126270",
+        "text": "Jensen Huang said he is deeply humbled by his mistakes, but he’s channeling what he’s learned into being a better father, husband and leader.\n\nAnd he’s 100% back. https://t.co/zrSd8HQCVM",
+        "created_at": "Tue Dec 22 02:47:20 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2135205305793560576",
+            "url": "https://video.twimg.com/amplify_video/2135205305793560576/vid/avc1/3840x2160/5Dm7rbfyHUHqioJK.mp4?tag=29",
+            "bitrate": 25128000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "339261041",
+          "name": "sarah guo",
+          "screen_name": "saranormous",
+          "description": "startup investor/helper, founder @conviction. interested in intelligence, human progress. tech podcast: @nopriorspod",
+          "followers_count": 183520,
+          "friends_count": 3505,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 202,
+          "favorite_count": 2603,
+          "reply_count": 151,
+          "quote_count": 48
+        }
+      },
+      "stats": {
+        "retweet_count": 7,
+        "favorite_count": 53,
+        "reply_count": 16,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135287399391383747",
+      "text": "Mike Krieger 谈 AI 创业：开发门槛消失后，护城河回到了品味与克制\n\n节目单集：Claude 官方访谈《Mike Krieger x David Rosenthal: What's next for startups》（https://t.co/MT98OroFAV） \n对谈嘉宾：Mike Krieger（Instagram 与新闻应用 Artifact 联合创始人，2024 年加入 Anthropic 任首席产品官，2026 年初转回一线参与负责实验部门 Anthropic Labs）；主持人 David Rosenthal（商业科技播客 Acquired 联合创始人）\n整理：Gemini Neon 撰写，人工校对\n字幕翻译：BaoCut\n\n过去创业，把产品写出来就是一道门槛。现在 AI 写代码太快，四周就能做出以前一年才写得完的功能。\n\nMike Krieger 在 Anthropic 内部实验室里自己也遇到过类似的问题：只跟一位客户聊过，对方觉得还行，就忍不住想再往里塞 30 个功能。\n\n他借用了一个贴切的说法来形容这种陷阱：现在的团队第一天就能给用户端上相当于 Netflix 七季美剧体量的产品，可创业公司连“试播集”都还没跑通。\n\n在这次 24 分钟的对谈里，Mike 从大厂高管、一线创业者和模型实验室成员三重视角出发，给出了他对 AI 时代创业的判断：基础模型越来越强，但创业公司不会消失。当开发不再稀缺，真正的壁垒回到了注意力、客户反馈闭环，以及敢做减法的品味。\n\n大厂能从 100 层扔纸飞机，但护城河在专注与品味\n\n很多创业者会问，如果基础模型公司自己下场做应用，小团队还能靠什么防守。Mike 搬出了当年在 Instagram 常用的“纸飞机”比喻。\n\n大公司手握上亿用户，发布新功能就像坐电梯上到 100 层再扔纸飞机，确实比从 0 层起步飞得久一点。但如果飞机本身不符合空气动力学，最后照样会摔下来，只是坠落时间长一点而已。\n\n在他看来，AI 让算力和智能变得充裕，但有三样东西并没有变多：1. 组织注意力、2. 产品品味，3. 以及对特定客户的理解。\n\n大公司里通常有八到十个产品团队同时抢高管注意力和资源，而创业公司能把全部精力压在一个细分切口上，跟一批精准用户跑出高频反馈闭环。此外，模型实验室往往只盯着通用能力，有很多垂直行业和跨工具组合的场景，必须等外部团队先做出来，大家才会意识到还有这种解法。\n\n开发变快之后，创业公司反而要警惕另一种反噬。Mike 提到，如今太容易因为“能做出来”就盲目堆功能，跳过验证直接上全套。\n\nDavid Rosenthal 顺手拿情景喜剧做了类比：悬疑剧像《迷失》可以靠开篇的大悬念第一天就钩住观众，但喜剧不行，必须慢慢和观众建立感情，产品也是这样，得先挣到“第二季的续订”。\n\nMike 拿自己第二次创业做新闻应用 Artifact 失败的经历印证了这一点。Artifact 主打个性化推荐，但用户第一天平均只看两三篇文章，根本凑不够算法需要的数据。相比之下，TikTok 用户刚打开就能刷上三十条视频，很快就能被算法摸透。\n\n他总结出一条教训：任何主打个性化的产品，在还没完成个性化的冷启动状态下，也必须足够好用，不能要求用户先爬一座山才能尝到甜头。\n\n谈到商业战略经典《七大力量》之外的隐形壁垒，两人都提到了“产品品味”。Mike 分享了自己前不久在 Labs 里的经历：他把一个产品点子交给 Claude 跑了一整天，原本以为双方达成了一致，结果晚上验收时发现完全走偏，界面文案根本不是活人会说的话。\n\n他把产品品味拆解成两件事：\n1. 第一是编辑和删减的能力，核心在于敢对多余的东西说不。\n2. 第二是脑子里要一直装着用户的真实使用画面。\n\n当年做 Instagram 时，团队盯着每一个页面只问一个问题：用户在这里要做的那一件事是什么，怎么让它一眼可见。那时候手机软件流行把功能全塞进角落的“汉堡菜单”（三道杠折叠图标），但 Instagram 内部有个规矩，一旦界面需要用汉堡菜单，就说明设计搞砸了。\n\n后来公司大了，内部各条业务线总想在底部导航栏争一个独立标签页，Mike 的回应很直接：如果一个功能非要靠独立标签页才能活，那它就不配占一个标签页。他说，联合创始人 Kevin Systrom 在这件事上守底线比自己更坚决，这是 Instagram 建立产品质感的关键。\n\n为六个月后的模型做产品，先搭一层随时能拆的“支撑架”\n\nDavid 提到 Mike 曾提出一个观点：做 AI 产品，应该面向六个月后会出现的模型来设计。他在台下追问，身处模型公司之外的创业者，到底该怎么落地这句话。\n\nMike 先讲了 Anthropic 内部做“让 AI 操作电脑（Computer Use）”的往事。2024 年刚做出来时，效果惨不忍睹。\n\n“那就像凌晨两点看一个醉汉操作电脑。你让它演示怎么在 Photoshop 里完成一个操作，它也能绕过去点到，但路线曲折到你觉得自己闭着眼睛都比它快。”\n\n团队当时没有因为难用就放弃，而是顺手搭了一套测试框架。之后每次新模型训练出来，就放进这套框架里跑一遍，直到某一天能力突然跨过可用门槛，他们立刻把它发布了出去。\n\n他透露，Anthropic Labs 评估一个实验项目是否成功，看三个维度：\n1. 能不能帮底层模型研发指明方向\n2. 能不能推进公司使命\n3. 或者能不能像 Claude Code 那样开出一个新类目（这类新类目随后也催生了大量创业公司）。\n\n对于外部创业者，Mike 用陪孩子玩 3D 打印的经历打了个比方。现在的新型 3D 打印机在打印悬空结构时，会先打出一堆树枝状的塑料支撑架，等成品打完再把支撑掰掉。\n\n面向未来模型做产品，用的就是同样的支撑架思路。先去找那些今天靠大量人工引导、额外规则和复杂提示词勉强能跑通的场景，把这些繁琐的流程当成临时支撑架，先把能交付的产品做出来。等六个月后模型变聪明、调用成本掉下来，再把原本引以为傲的支撑架一层层拆掉，让产品获得更高的自主性。\n\n辞掉高管退回一线，用双周评审防实验室沦为“养老院”\n\nDavid 抛出一个观察：过去大公司成立内部实验室，多半只产出些看着好玩却落不了地的东西，比如当年的 Google Glass。但 Anthropic Labs 却孵出了 MCP、Claude Code、桌面端智能体工具 Claude Cowork 和 Skills 等核心产品。\n\nMike 说，筹建 Labs 时他专门研究过历史上的失败案例，首要避开的就是美剧《硅谷》里那种“屋顶养老院”反模式。很多大公司看到资深工程师精力耗尽、准备离职，就把人塞进实验室养着，结果既没有推进节奏，也没有责任约束。\n\n创业公司每天都面临下周或下个月可能倒闭的生存焦虑，大公司员工的担忧顶多停留在绩效考核上，很难体会到同等的紧迫感。为了在内部制造真实压力，Anthropic Labs 立了一条硬规矩：每个项目每两周必须接受一次评审，不达标就停掉。\n\nMike 说自己创办过两家公司，也找硅谷顶级风投融过资，但现在自己在 Labs 带项目，每次面对两周评审照样紧张，手头的项目也经常被砍掉。正是这种随时出局的机制，逼着大家把项目当成自己的事来拼。\n\n为了亲手做这些项目，Mike 在担任两年 Anthropic 首席产品官后，主动“把自己开掉了”。他说当时每天的时间全花在团队管理和对外开会上，偏离了自己热爱动手做产品的本心。再加上 AI 时代产品空白太多，他不想离开 Anthropic，只想要换回一线身份，于是请来当年在 Instagram 共事过的 Ami Vora 接任首席产品官，自己转去 Labs 当一线创作者。消息传出后，好几位大厂管理者私下联系他，打听怎么才能完成这种转型。\n\n小团队的威力，也是他从 Artifact 失败里换来的教训。当年因为是二次创业，想拉回不少老搭档，开局就招了七八个人。想法还没成形，每次调方向都得开全员视频会对齐，远不如当年做 Instagram 时，他和 Kevin 两个人在屋里争论两小时就能拍板开干。在他看来，在大模型底座之上，极小团队就能撬动大产品，过早扩编只会拖慢找到方向的节奏。\n\n数据和关系会留下来，操作界面正在变成“用完即扔”\n\n对谈尾声，David 把问题引向了软件交互的未来。Mike 回忆起读硕士时做过的一个项目，当时用 Firefox 浏览器的早期脚本插件帮人自动化日常点击。而今天除了让 AI 直接操作电脑，更让他兴奋的是“可塑性软件（malleable software）”，也就是能随用户习惯变形的软件。\n\n他举了就在访谈前一晚发生的例子。他的邮箱积压了一大堆未读邮件，连 David 的邮件都顾不上回。他想换一种方式逐封处理，顺便让 Claude 帮忙分类和自动起草回复。于是他直接跟 Claude 对话，连上 Gmail 的 MCP 接口，五分钟后就生成了一个符合自己想法的临时小工具，一口气清完了收件箱。\n\n他甚至不确定下周还会不会再打开这个工具。平时用 Claude Code 处理任务时，他也会顺手让 AI 针对接下来两小时的工作流，生成一个只服务于当下的一次性数据看板，用完就再也不看。\n\nDavid 说，这听起来像是在进入一个“用完即扔的软件”时代。\n\nMike 则补上了他的判断：真正持久、长期值钱的还是底层的数据、人际关系和各种连接，只是盖在上面的操作界面会变得像橡皮泥一样，随时生成，用完即换。",
+      "created_at": "Tue Dec 22 08:12:42 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2135284805159792640",
+          "url": "https://video.twimg.com/amplify_video/2135284805159792640/vid/avc1/1920x1080/1xzYWnkgm66x3udi.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 42,
+        "reply_count": 34,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2135289361935782187",
+      "text": "RT @yan5xu: 唉，不太同意，ADE 本质是 Claude code/codex/agy 这些订阅强绑定的软件有低价 token 的产物。是低价 token 附属产品的附属产品。闭源模型搞订阅+harness 强绑定能走多久，个人觉得是个未知数。",
+      "created_at": "Tue Dec 22 08:20:30 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2135226332007334042",
+        "text": "唉，不太同意，ADE 本质是 Claude code/codex/agy 这些订阅强绑定的软件有低价 token 的产物。是低价 token 附属产品的附属产品。闭源模型搞订阅+harness 强绑定能走多久，个人觉得是个未知数。",
+        "created_at": "Tue Dec 22 04:10:02 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2135214468997206112",
+          "text": "Orca这个方向，今年4、5月份的时候，我和多少中国团队说过，agent跨平台协作是非常好的方向，一定要尝试，上手门槛要简单、要丝滑。得到的反馈非常寡淡，都和我说之前有团队做类似的，没多少人用。过去没多少人用，等于现在就没有人用么？一号位的认知永远是团队最大的短板。",
+          "created_at": "Tue Dec 22 03:22:54 +0000 2026",
+          "lang": "zh",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1345438874521071617",
+            "name": "Nathan 内森",
+            "screen_name": "code7forzn",
+            "description": "investor \npartial portfolios: @unitreerobotics /Horizon Robotics /@vivaia_official etc.",
+            "followers_count": 29894,
+            "friends_count": 2204,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1,
+            "favorite_count": 40,
+            "reply_count": 14,
+            "quote_count": 6
+          }
+        },
+        "user": {
+          "id": "115897222",
+          "name": "yan5xu",
+          "screen_name": "yan5xu",
+          "description": "🤖 AI 野生研究员 | ex @ManusAI_HQ & @hey_im_monica\n推特内容仅代表个人观点，和公司无关",
+          "followers_count": 18126,
+          "friends_count": 526,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3,
+          "favorite_count": 50,
+          "reply_count": 17,
+          "quote_count": 3
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 3,
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0

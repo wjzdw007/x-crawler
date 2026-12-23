@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 278703,
+    "followers_count": 278850,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261223",
-  "last_updated": "2026-12-23T08:15:43.648166",
-  "tweet_count": 4,
+  "last_updated": "2026-12-23T17:01:20.449053",
+  "tweet_count": 7,
   "tweets": [
     {
       "id": "2135576585818230996",
@@ -155,6 +155,91 @@
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2135673800440127872",
+      "text": "问：宝哥，领导说做ai coding 不能只用plan模式，想在团队内引入sdd。你在用sdd辅助开发吗，你推荐吗？\n\n答：\n这种问题我不太好直接回答，毕竟每个团队情况不一样，领导风格也不一样。职场里通常没必要正面去否定领导做的决定，这事有风险。\n\n当然，咱们自己心里还是要有数。另外，你真要借我的名头去反对领导，我也不介意。\n\n你要问我自己用不用、推不推荐 SDD（Spec-Driven Development，规范驱动开发，也就是先写详细的需求与技术规范文档，再让 AI 照着写代码），基本上我是不用的，但这事得看具体场景，也要看做到什么程度。\n\n有一条原则得先明确：不要为了做 SDD 而去搞 SDD。\n\n先想清楚引入 SDD 的目的到底是什么。很多管理者想推这套流程，初衷是怕大家不动脑子，让 AI 一下子生成几千行自己都看不懂的代码，后续没法维护。\n\n如果是借助写文档的过程，帮写代码的人自己把业务逻辑和边界条件梳理清楚，那它是有意义的，尤其适合复杂的新功能或者多人协作对齐。\n\n但如果写规范文档只是为了让 Agent 理解你的想法，现在这步已经是可选项了。\n\n给 Agent 写提示词，关键是把三件事交代清楚：\n1. 问题定义清楚\n2. 验收标准写明白\n3. 告诉它怎么验证结果，并且给你看验收结果。\n\n只要有了明确的验证方式（比如跑什么测试或检查脚本），Agent 改完就能自己验证、自己调整，比提前替它规定好每一步怎么写管用得多。\n\n还要注意一个现实问题：在软件开发里，代码才是唯一的真相。\n\n需求一改、代码一动，文档很快就会过期。你要么持续花精力让文档和代码保持同步，要么干脆把文档当成一次性的草稿，用完就扔，别让它变成新的维护负担。\n\n至于日常的小问题、局部改动或者修 Bug，真没必要去走一套 SDD 流程，把问题现象和预期结果讲清楚，直接让 Agent 动手就行。\n\n至于 Plan 模式（让 AI 先列修改计划、人确认后再改代码），现在一线 AI 编程的趋势反而是往轻里走，连专门的 Plan 模式都不怎么推荐了。\n\n随着模型越来越聪明，Agent 自己就能基于代码库查到上下文。你不需要再去操心它的实现细节，定义清楚问题、说清楚验收标准，至于具体怎么实施，Agent 已经够聪明，可以自己决定了。\n\n但有一点我一直是推荐的，就是快速迭代持续集成：每次只做一个小版本（一个小功能、解决一个 bug），关键是每次做完能继续独立稳定运行。\n\n这个思路也适合和 Agent 配合，每次让它做一个小任务，做的时候也好跟 Agent 沟通，做完让 Agent 先自己验收，验收完了给你可视化的报告（图片、视频），然后人再验收（可以只看图片，也可以自己点几下测试一下），由于每次版本都能运行，所以验收起来很方便。\n\n--- 补充点关于 plan mode 的题外话 ---\n\n前阵子（就在 9 月底），做过 AI 编程工具 Nuanced 的开发者 Ayman Nadeem 专门写过一篇复盘文章《Plan mode is dead》。Boris Cherny（Claude Code 创建者）直接在评论区表示完全认同：“Plan Mode 过去很有用，现在已经没用了”。\n\n文章你可以自己看看：https://t.co/7jX6JyQzfe\n\nAyman 当初就是坚信“规划先行”，围绕“先对话梳理、生成持久化的规范文档、审批后再写代码”做了一款桌面编程应用，结果实战下来发现这条路走不通。\n\n他总结的几个教训，刚好也是很多团队搞重度 SDD 容易踩的坑：\n\n1. “做规划”不等于“写规划文档”：动手前把需求想清楚确实重要，但没必要固化成一份大而全的文档。尤其现在很多规范文档本身也是让 AI 生成的，又长又工整，人看几眼就容易走神，信息堆得越多反而越抓不住重点。\n\n2. 硬拆成“先定文档、再写代码”容易变成僵化的线性流程：要求先把规范全定死、审批通过再动手，就像走单向流水线一样没法回头，并不符合真实的思考习惯。平时写代码常常是先让 AI 跑出一版看看，看到结果才发现哪里没想周全，再接着改。\n\n3. 规划正在融入连续的执行循环：早期模型能力弱、走错方向返工成本高，才需要“先列计划 → 人工审批 → 再去执行”。现在像 Codex 这类工具，Agent 能自己探索代码库、跑测试改错，工作流已经变成了“理解问题 → 动手试做 → 检查结果 → 澄清调整 → 继续执行”的循环，不再需要单独留一份计划或规范文档了。",
+      "created_at": "Wed Dec 23 09:48:07 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 23,
+        "favorite_count": 109,
+        "reply_count": 62,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2135676036016669092",
+      "text": "有朋友问我模型重要还是 Harness 很重要？\n\n当然是模型更重要了，两个典型例子：\n\nCodex 的 Harness 做的极好，好多 Harness 都是抄它的UI 设计和交互，但是当 GPT 模型不行了，Codex 再好用也没啥人用；\n\nAntigravity 这个 Harness 做的很烂，但是当 Gemini 模型好用了后，Antigravity 也不是那么不能忍受。",
+      "created_at": "Wed Dec 23 09:57:00 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 15,
+        "favorite_count": 378,
+        "reply_count": 203,
+        "quote_count": 21
+      }
+    },
+    {
+      "id": "2135775389926777125",
+      "text": "帮转，前几天也遇到了类似的问题，GitHub 误封账号现在还挺多的",
+      "created_at": "Wed Dec 23 16:31:48 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2135719558799556920",
+        "text": "https://t.co/37Uk3GSSur\nHonestly unbelievable!!!\n\n @github's automated spam filter just wiped my account (@ccch1mneyyy) and my 70k-star open-source project DSH-Go offline (404) with ZERO warning emails.\n\nTens of thousands of users now can't download releases, get updates, or clone the repo, and my whole community is panicking thinking the project vanished.\n\nSupport Ticket: #5196794\n\n@kdaigle @martinwoodward @shanselman Could someone at GitHub please help escalate this for a manual review? Every hour this stays 404 is hurting thousands of users!",
+        "created_at": "Wed Dec 23 12:49:57 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2135719532157448192",
+            "url": "https://pbs.twimg.com/media/HaOZmVYbsAARcUy.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2135719540910931968",
+            "url": "https://pbs.twimg.com/media/HaOZm1_bQAAc4jy.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2135719549815459840",
+            "url": "https://pbs.twimg.com/media/HaOZnXKbkAAlrKN.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2072377046060421120",
+          "name": "Chimney",
+          "screen_name": "cccch1mneyyyy",
+          "description": "https://t.co/MUcmcPc4zT｜dsh-TUI & dsh-Go作者｜AI 深度爱好者｜分享点 AI 相关内容～",
+          "followers_count": 7944,
+          "friends_count": 102,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 81,
+          "favorite_count": 765,
+          "reply_count": 109,
+          "quote_count": 33
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 6,
+        "reply_count": 5,
+        "quote_count": 1
       }
     }
   ]

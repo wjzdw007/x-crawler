@@ -1,0 +1,14 @@
+{
+  "summary_type": "user_daily",
+  "generation_time": "2026-12-25T07:26:16.329144",
+  "tweet_count": 10,
+  "summary": "# dotey 分享分析（2026年12月24日）\n\n**新工具/技术**\n- ChatGPT / Codex 声音生成：用一句话即可生成音效、环境声、纯音乐和人声，支持多轨叠加与立体声输出，付费用户可用（Go 每月 8 美元起）。dotey 强调它的差异不在单项能力（ElevenLabs、谷歌 Lyria 4 已能做），而在于“声音和做东西的地方在一起”：用 Codex 做游戏或视频时，音效不用再去别的网站找素材；搭配 GPT-6.3 Astra 还能让声音对上画面动作。需注意：Go 套餐用不了 Astra（需每月 20 美元的 Plus 及以上）、只能生成新声音不能改已有录音、每段带 SynthID 水印。\n- Alma 开源：桌面端、iOS、Android 和服务端全部 MIT 协议；dotey 表示关注很久，称其为“非常优秀的 Agent 产品”。\n- Antigravity 圣诞重置 Gemini 额度：weekly refresh 时间不变，重置是纯增量。\n\n**核心观点/方法论**\n- 2027 年 Coding Agent 三点预测：① 云端普及，任务不必再让本机一直开着；② Agent 个人化，人不再管理 Project 和 Session，只跟几个 Bot 对话来发起和跟踪任务；③ 2027 年默认不再需要人工代码审查。价值在于点出工作流重心的迁移：设备、交互入口和验收环节都在被替换。\n- 常驻智能体的工程方法（对照 Anthropic《Building always-on agents》与 MiniMax Bunny 长文，dotey 认为“太干以至于不花时间很难看完”）：平时模型休眠、以零 Token 运行，靠 Inbox/Outbox 事件驱动唤醒；记忆保存原文，关掉原文检索会导致分数下降 0.18，压缩时机的差异仅 0.04；旗舰模型只担任总协调者（约 10% Token），只向下派一层任务，并原样拼接用户原话（多跳协作成功率反降 30%）；验收交给程序，执行模型的“口头汇报”只覆盖实际操作 9.4%，因此必须分两步：先检查目标文件是否存在、是否含有占位符，再由只读验收员对照原话核查硬盘上的真实文件。\n- 克制的主动性：发件箱设三级门槛，内部返工静默处理、进展只展示在桌面、仅高危审批/路线分叉/验收才发消息；汇报不超过 450 字并先给结论，检测到用户正在打字就顺延。\n- 判断标准：只有铺开 3 条以上工作线，或打算离开电脑挂机时，用协调者才划算；否则多绕一层会多耗 31%–41% Token。\n\n**实践经验/案例**\n- 让 AI 做解释视频：Boris Cherny 的提示词极简：“Make an explanatory video with audio narration explaining how the architecture of this repo works. Aim for 15 seconds or so.” dotey 说自己常用这个技巧，但对方提示词更精简；这些产物还能直接放进 code review 与设计讨论。\n- @lemomo_ai 用 Claude Opus5.6 制作的《字》：没有使用生图或视频素材，光线追踪渲染器也由模型自己编写，用金箔、螺钿、青绿山水、斗拱、青铜、窑火、影窑火、朱漆、天青瓷、水墨、皮影等老手艺材质演绎汉字部件相撞重组，最终汇成活字海洋，说明 AI 可承担传统文化叙事。\n- @CuiMao 用 GPT-6.3 Astra 制作 OpenAI 圣诞管弦音乐会：模型为每只猫分配职责、同步创作各自乐谱并齐奏，同时完成 Blender 高精度渲染；这是跨模态多任务的整合案例。",
+  "metadata": {
+    "original_tweets": 8,
+    "retweets": 2,
+    "media_tweets": 1,
+    "data_hash": "16a997c4",
+    "data_date": "20261224",
+    "user": "dotey"
+  }
+}

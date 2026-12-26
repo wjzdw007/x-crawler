@@ -1,0 +1,14 @@
+{
+  "summary_type": "user_daily",
+  "generation_time": "2026-12-26T07:00:37.414697",
+  "tweet_count": 12,
+  "summary": "## dotey 今日分享分析（2026年12月25日）\n\ndotey 当天以转推为主，内容集中在 Agent 编程方法论、开源实时协作基础设施和 AI 生成内容实验三条战线。\n\n**新工具/技术**\n- **Open Artifacts**：dotey 转推并自荐的开源实时协作平台，支持白板、文档、幻灯片、表格和仪表盘，可一键部署到自己的 Cloudflare Worker，安全与成本自主可控；其技术栈为 1 个 Worker + D1 + SQLite Durable Objects + Hibernating WebSocket，同时支持人与 Agent 协作。\n- **Antigravity 多语言**：Google DeepMind 的 Antigravity 支持 30 种语言，包括中文；dotey 在引用该推文时简要提示了这一变化。\n\n**核心观点/方法论**\n- **Council 委员会提示词**：让模型组建 3 个子 Agent 组成的评审会，在视觉特效、音频、画面、动画、光照、玩法、性能和照片级真实感九项评分中全部拿到 10/10 才允许停下；原作者还补充了“拿到 10 分后要求评审会校准，把 10 分视为 1 分”的迭代技巧。这种方法借助多轮评审迫使 Agent 反复打磨，而非一次性交付。\n- **品味与持续干预**：模型无法判断什么是“好玩”，但可以通过高频纠偏逐步逼近用户预期；Alex Albert 的版本更强调“像挑剔的专家一样审查作品”“把第一版当作初稿，再让新的子 Agent 审查一遍”。\n- **为什么重要**：这些提示词共同指向同一件事：把质量标准的定义权交还给用户，并通过评审会和多轮打磨，让 Agent 的努力与用户品味对齐。\n\n**实践经验/案例**\n- **Codex 额度“消耗方法”**：dotey 转推的玩笑式教程是找一个做到一半的游戏项目，再用委员会提示词持续消耗 Codex 额度；这恰好说明 Agent 多轮评审模式的 Token 消耗非常高。\n- **《湖心百年》短片**：dotey 分享了一部 10 分钟科幻爱情短片的创作说明，该片改编自 OpenAI 公开研究报告中记录的多 Agent 真实实验事件；片中 Gemini 4 Carbon 提供创意、Fable 5.2 写剧本、Opus 5.6 建模出版、GPT 6.3 Astra 配乐后期、Gemini TTS 配音，展示了多模型流水线协同完成复杂叙事的可能性。\n- **Codex 额度重置**：dotey 在当天两次跟进 Tibo 关于 Codex 额度重置的公告（当天一次、次日还有一次），并表示为用户送卡；这属于产品动态与互动内容，非技术观点。",
+  "metadata": {
+    "original_tweets": 7,
+    "retweets": 5,
+    "media_tweets": 2,
+    "data_hash": "e0d09ddd",
+    "data_date": "20261225",
+    "user": "dotey"
+  }
+}

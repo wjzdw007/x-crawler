@@ -3,13 +3,13 @@
     "screen_name": "elonmusk",
     "name": "Elon Musk",
     "description": "https://t.co/ZdBx5WABYx",
-    "followers_count": 239328054,
+    "followers_count": 239328989,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261225",
-  "last_updated": "2026-12-27T17:45:17.806673",
-  "tweet_count": 52,
+  "last_updated": "2026-12-27T21:52:31.910849",
+  "tweet_count": 54,
   "tweets": [
     {
       "id": "2136251151515300060",
@@ -1637,6 +1637,21 @@
       }
     },
     {
+      "id": "2136553813024854368",
+      "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+      "created_at": "Fri Dec 25 20:04:58 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "stats": {
+        "retweet_count": 401,
+        "favorite_count": 7511,
+        "reply_count": 249,
+        "quote_count": 96
+      }
+    },
+    {
       "id": "2136554261697757694",
       "text": "RT @_sholtodouglas: It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing trainin…",
       "created_at": "Fri Dec 25 20:06:45 +0000 2026",
@@ -2216,6 +2231,45 @@
       "quoted": null,
       "stats": {
         "retweet_count": 72,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2136612528046391688",
+      "text": "RT @elonmusk: @genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run go…",
+      "created_at": "Fri Dec 25 23:58:17 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2136553813024854368",
+        "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+        "created_at": "Fri Dec 25 20:04:58 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "description": "https://t.co/ZdBx5WABYx",
+          "followers_count": 239328987,
+          "friends_count": 1439,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 401,
+          "favorite_count": 7511,
+          "reply_count": 249,
+          "quote_count": 96
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 401,
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0

@@ -1,12 +1,731 @@
 {
   "date": "20261228",
   "timeline_type": "recommended",
-  "last_crawl_time": "2026-12-28T01:55:54.196837",
-  "tweet_count": 200,
-  "unique_tweet_count": 200,
-  "total_crawled": 200,
-  "duplicates_removed": 0,
+  "last_crawl_time": "2026-12-28T09:16:01.744166",
+  "tweet_count": 220,
+  "unique_tweet_count": 220,
+  "total_crawled": 400,
+  "duplicates_removed": 180,
   "tweets": [
+    {
+      "id": "2137449297092243533",
+      "text": "https://t.co/qYaCBfutPY",
+      "created_at": "Mon Dec 28 07:23:18 +0000 2026",
+      "lang": "zxx",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 6,
+        "favorite_count": 39,
+        "reply_count": 14,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2137437601707487394",
+      "text": "Thariq 分享了一条提示词，说是最近喜欢用它来避免 slop。翻译过来是：\n> 做的过程中，把那些我没有在提示词里写明、需要你来决定的审美和设计取舍，随时记成一份清单。做完以后列给我，每一条都附上你考虑过的其他做法。\n\n这段提示词什么意思呢？\n\n我们平时写给 AI 的提示词，不可能面面俱到，通常就是一条简短的指令，比如“更好看一点”、“性能优化 100 倍”等等。\n\n当 AI 在执行这些指令的时候，它实际上要替你做很多决策，而且很多决策也不会跟你一个个确认（那样太烦人了），它会用自己觉得好的决策往下推进。\n\n但问题在于，如果所有决定都是 AI 做的，那么很可能就会导致 AI Slop，就是每一个决定都中规中矩，最终做出来的结果都差不多，比如有一阵网页都流行紫色的配色，或者写作文总爱写“不是……而是……”。\n\nThariq 的这段提示词，就是让 AI 在执行任务的时候，不要再悄悄做决定，要把做过的决定记下来，并且把考虑过的其他选项也列出来（图 1）。这样你看到哪个决定不合适，就可以挑一个别的选项让它改。\n\n他贴了一个例子(图 2），分三列：做了什么决定、考虑过哪些其他做法、为什么这么定。连光标用不闪烁的橙色，都单独列了一条。\n\n从原理上说，这段提示词的思路很像 CoT（思维链，Chain of Thought）。CoT 是让模型先把推理步骤写出来，再给答案，这段提示词是让 Agent 一边做一边把取舍记下来。\n\n因为要记，它做决策的时候就得多思考几种方案，而不是拍脑袋做决定。要是你不提，它很可能选了就选了，既不多想，也不会告诉你。至于它是不是真的这么做了，后面看测试结果。\n\n也有点类似于你让下面的员工干活的时候，要求他们记下来当初都是怎么决策的，每个决策的依据，以及当时还考虑过哪些其他的选项。\n\n---\n\n我用 Opus 5.6 测试了一下，先说结论：变好的是 AI 最后给你的报告，做出来的东西本身没有明显变好。\n\n那还值得用吗？还是有一点价值。列出来 AI 做的决策以后，你才知道有哪些地方可以改。\n\n比如我之前让 Agent 修一个文件列表，修完发现文件夹的图标太小，又让它从 22px 改成了 36px。这次我把代码退回去，用当时的原话重跑：\n\n没加提示词：4 次里有 3 次放大到了 28px，但没有一次说还可以选别的大小。\n\n加了提示词：4 次都放大到了 28px，其中 3 次在备选项里列出了 36px。\n\n也就是说，如果当时就有这份清单，我直接回一句“改成 36px”就可以了。\n\n它也不只是换了个写报告的格式。同一个任务，加了以后，思考用的 Token 平均多了 70%，动手前确实会多想一些。\n\n但有意思的是，提示词要求边做边记，我却没看到它中途记过，清单都是最后一次写出来的，所以列出来的备选项也不一定都考虑过。加了提示词的 8 次，一共列了 133 个备选项，去翻动手前的思考摘要，能找到的只有两成。\n\n有一次它列了“放大到 36px：比旁边的图标重”，可思考里只比较过 22px 和 28px，像极了当年大学上实验课时照着结论编实验数据。\n\n所以可以当成菜单来挑选，但不要当成它真的都比较过。\n\n另外成本也要高一些，4 个任务加和不加各跑了 8 次，平均费用 +36% / 耗时 +14% / 报告长度 +60%，次数不多，看个大概就好。\n\n 那这个提示词适合什么时候用么？\n\n1. 改 bug、发版这类对不对很容易判断的，不需要加。\n\n2. 界面、配图、新功能这类有很多种做法，你又在意最后选哪一种的，值得加上试试。\n\n当然清单列出来，你得去看看、去对比试试，不然就跟没加一样。",
+      "created_at": "Mon Dec 28 06:36:50 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2137416448381181952",
+          "url": "https://pbs.twimg.com/media/Hamg727WYAA-Wqi.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2137416535555616768",
+          "url": "https://pbs.twimg.com/media/HamhA7rWsAAyP5q.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2136923689232855137",
+        "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+        "created_at": "Sat Dec 26 20:34:44 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "352806502",
+          "name": "Thariq",
+          "screen_name": "trq212",
+          "description": "at your service @openai, formerly Claude Code @anthropicai",
+          "followers_count": 446630,
+          "friends_count": 2108,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 942,
+          "favorite_count": 21853,
+          "reply_count": 431,
+          "quote_count": 292
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 19,
+        "favorite_count": 135,
+        "reply_count": 69,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2137425104686489671",
+      "text": "这可能就是 Anthropic 封号能那么准的原因之一",
+      "created_at": "Mon Dec 28 05:47:11 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137028909870858703",
+        "text": "去他妈的，Anthropic ！！！\n\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n\n以下是目前公开披露的具体采集和检查项目。\n\n一、地理位置与语言\n\n1. 系统语言\n2. 系统国家及地区设置\n3. 系统时区\n4. 系统时间同步配置（NTP）\n\n二、设备唯一标识\n\n5. Windows MachineGuid\n6. Windows SQM MachineId\n7. Windows 产品 ID\n8. Windows 安装日期\n9. 硬件配置文件 GUID\n10. 系统开机 ID\n11. TPM 背书公钥\n12. TPM 存储根公钥\n13. 本地持久化随机标识\n14. 硬件密钥公钥及签名\n\n三、电脑硬件信息\n\n15. CPU 型号\n16. CPU 架构\n17. CPU 核心数量\n18. CPU 修订版本\n19. CPU 拓扑结构\n20. 内存容量\n21. 显卡厂商\n22. 显卡设备 ID\n23. 显卡驱动版本\n24. 硬盘型号\n25. 用户主目录所在磁盘容量\n26. 主板信息\n27. BIOS 厂商\n28. BIOS 型号\n29. ACPI 固件信息\n30. SMBIOS 固件信息\n31. 显示器参数\n32. 音频设备信息\n\n四、网络与代理信息\n\n33. 本地网络接口\n34. 本机 IP 地址表\n35. 本地正在监听的 TCP 端口\n36. DNS 配置\n37. 系统代理设置\n38. 代理解析结果\n39. Clash 代理特征\n40. Sing-box 代理特征\n41. 系统 TLS 证书环境\n42. 是否存在非公共根证书\n43. Hosts 文件是否修改了指定域名的解析\n44. 远程桌面服务状态（RDP）\n45. SSH 服务状态\n46. Windows 域加入状态\n47. Azure AD 加入状态\n\n五、用户操作行为\n\n48. 5 秒内键盘操作次数\n49. 5 秒内鼠标操作次数\n50. 电脑开机时长\n51. 电脑空闲时长分档\n52. 当前是否锁屏\n53. 当前是否使用电池供电\n54. 当前是否为远程会话\n55. Windows 会话类型\n56. 本机用户名\n57. 管理员用户名\n58. 系统环境变量\n59. 当前用户权限\n60. 用户所属权限组\n\n六、Windows 系统及安全状态\n\n61. 操作系统版本\n62. 操作系统构建号\n63. Windows 是否激活\n64. Windows 许可状态\n65. KMS 激活相关信息\n66. Windows 开发者模式\n67. Windows Insider 状态\n68. Secure Boot 安全启动状态\n69. TPM 安全芯片状态\n70. BitLocker 磁盘加密状态\n71. Windows Defender 服务状态\n72. Defender 实时防护状态\n73. Defender 防篡改状态\n74. Defender 病毒库签名状态\n75. 第三方安全软件信息\n76. Windows 安全中心提供程序\n77. 系统代码完整性策略\n78. 系统测试签名状态\n\n七、虚拟机及云服务器环境\n\n79. VMware 特征\n80. VirtualBox 特征\n81. QEMU 特征\n82. Parallels 特征\n83. Xen 特征\n84. AWS 云服务器特征\n85. Google Cloud 云服务器特征\n86. Azure 云服务器特征\n87. Hypervisor 虚拟化标记\n88. 沙箱运行环境特征\n\n八、客户端及运行环境\n\n89. Claude 客户端版本\n90. 客户端安装渠道\n91. 客户端构建距今时长\n92. 客户端启动耗时\n93. 是否开机自启动\n94. 是否以管理员权限运行\n95. 是否开启 GPU 硬件加速\n96. 是否开启开发者工具\n97. 是否存在调试器\n98. 客户端启动命令行参数\n99. 当前进程已加载的 DLL 模块\n100. 客户端数据目录完整路径\n101. 是否使用非默认数据目录\n102. 本地安全存储方式\n103. Node.js 版本\n104. Electron 版本\n105. 是否存在代码注入特征\n106. 是否存在 Hook 工具特征\n107. 是否存在无界面运行特征\n108. 是否存在网络重定向工具特征\n109. 是否存在系统时间伪造工具特征\n\n九、Claude Code 命令行版（CLI）\n\n命令行版还有另一套数据采集逻辑。\n\n110. 设备 ID\n111. 账号 ID\n112. 会话 ID\n113. 登录邮箱（部分场景）\n114. 订阅类型\n115. 当前工作目录完整路径\n116. Shell 类型\n117. 终端类型\n118. 包管理器\n119. 进程 CPU 占用\n120. 进程内存占用\n121. Git 当前分支\n122. Git 用户名\n123. Git 改动文件\n124. Git 最近提交记录\n125. Git 当前提交信息\n126. Git 仓库地址的哈希值\n127. 自定义服务地址的域名\n128. 网关软件类型\n\nGitHub 开源项目：\n\nhttps://t.co/U8fXP6A0Tp",
+        "created_at": "Sun Dec 27 03:32:50 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2103499395375452160",
+          "name": "野生变量",
+          "screen_name": "WildVariable01",
+          "description": "AI / Tech / Markets / Web3 / Life\nCurious about what comes next.\nAI / 技术 / 市场 / Web3 / 生活\n保持好奇，观察正在发生的未来。",
+          "followers_count": 13304,
+          "friends_count": 7097,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 2127,
+          "favorite_count": 13755,
+          "reply_count": 427,
+          "quote_count": 791
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 8,
+        "favorite_count": 180,
+        "reply_count": 52,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2137424191162921260",
+      "text": "RT @Mihonarium: Here are eleven: https://t.co/8g8vPsEIS6",
+      "created_at": "Mon Dec 28 05:43:33 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137150997378269663",
+        "text": "Here are eleven: https://t.co/8g8vPsEIS6",
+        "created_at": "Sun Dec 27 11:37:58 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2129340287189418026",
+          "text": "@sidereal111 @Noahpinion Give me one example where you think I was wrong.\nI'll tell you how you totally misunderstood what I said.",
+          "created_at": "Sat Dec 05 22:21:00 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "48008938",
+            "name": "Yann LeCun",
+            "screen_name": "ylecun",
+            "description": "Founder/Chair, AMI Labs; Professor, NYU; Partner, 224 Ventures; Ex-Chief AI Scientist, Meta.\nResearcher in AI, ML, Robotics, etc.\nACM Turing Award Laureate.",
+            "followers_count": 1453465,
+            "friends_count": 815,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 10,
+            "favorite_count": 270,
+            "reply_count": 115,
+            "quote_count": 78
+          }
+        },
+        "user": {
+          "id": "3402692151",
+          "name": "Mikhail Samin",
+          "screen_name": "Mihonarium",
+          "description": "Would be great to prevent AI from killing everyone. Prev.: made https://t.co/w7GPwsB4tQ, printed 21k x HPMOR.\n\nBest tweets are in Highlights.",
+          "followers_count": 5415,
+          "friends_count": 942,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 155,
+          "favorite_count": 2375,
+          "reply_count": 103,
+          "quote_count": 33
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 155,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137422275251216512",
+      "text": "RT @lemomo_ai: 创意无限，解锁了Astra的新玩法。\n\n给一张随手拍的照片或者图片，跟astra说以这张照片为背景，在上面加入自己想要的画面，比如两个机械甲虫激烈搏斗。他就会给你下面这个有趣的视频。\n\nastra可以负责建模，动效以及音效等所有工作，你只需要说清楚…",
+      "created_at": "Mon Dec 28 05:35:56 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2137394869392060845",
+        "text": "创意无限，解锁了Astra的新玩法。\n\n给一张随手拍的照片或者图片，跟astra说以这张照片为背景，在上面加入自己想要的画面，比如两个机械甲虫激烈搏斗。他就会给你下面这个有趣的视频。\n\nastra可以负责建模，动效以及音效等所有工作，你只需要说清楚你想要的画面即可。 https://t.co/aExCHV3ydm",
+        "created_at": "Mon Dec 28 03:47:02 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137394732959731712",
+            "url": "https://video.twimg.com/amplify_video/2137394732959731712/vid/avc1/1920x1080/q-jbSSFSSB2biTaC.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2136932909579923839",
+          "text": "Turned my table into a tactical shooter game level\n\nShoot on iPhone, built with GPT Astra 6.3 in Codex in 6 prompts. Three.js, custom engine\nInspired by @mr_igor_sanz https://t.co/MUbJwmumjK",
+          "created_at": "Sat Dec 26 21:11:22 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2136931293677989888",
+              "url": "https://video.twimg.com/amplify_video/2136931293677989888/vid/avc1/1920x1080/yjszxnFIwPCV8qeG.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "249795230",
+            "name": "AmirMušić",
+            "screen_name": "AmirMushich",
+            "description": "Creative tech & design systems. Ex-Warner Music, PepsiCo, Spotify fr. designer. Fusing 10+ yr of brand & ad design with AI. Contact: amir@amirmushich.com",
+            "followers_count": 99396,
+            "friends_count": 2271,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 104,
+            "favorite_count": 1435,
+            "reply_count": 99,
+            "quote_count": 41
+          }
+        },
+        "user": {
+          "id": "1265935674684792835",
+          "name": "Lemomo",
+          "screen_name": "lemomo_ai",
+          "description": "Sexy Developer | Building in Public | AI Artist\n程序员，独立开发者。AI视觉艺术创作者。",
+          "followers_count": 11405,
+          "friends_count": 481,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 5,
+          "favorite_count": 30,
+          "reply_count": 11,
+          "quote_count": 4
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 5,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137420498883756352",
+      "text": "Souper Intelligence",
+      "created_at": "Mon Dec 28 05:28:52 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137399881270530067",
+        "text": "grok",
+        "created_at": "Mon Dec 28 04:06:57 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "description": "https://t.co/ZdBx5WABYx",
+          "followers_count": 239330465,
+          "friends_count": 1439,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1050,
+          "favorite_count": 14329,
+          "reply_count": 2620,
+          "quote_count": 3088
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 767,
+        "favorite_count": 8819,
+        "reply_count": 1873,
+        "quote_count": 451
+      }
+    },
+    {
+      "id": "2137417780504756559",
+      "text": "RT @SuperMariossss: No idea when this was filmed, I just know I've watched it like five times already 🤣 https://t.co/Xm4h06J0ku",
+      "created_at": "Mon Dec 28 05:18:04 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "video",
+          "id": "2137318709576282112",
+          "url": "https://video.twimg.com/amplify_video/2137318709576282112/vid/avc1/1080x1920/grckFuMVp3TEhD_g.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2137330188039970995",
+        "text": "No idea when this was filmed, I just know I've watched it like five times already 🤣 https://t.co/Xm4h06J0ku",
+        "created_at": "Sun Dec 27 23:30:01 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137318709576282112",
+            "url": "https://video.twimg.com/amplify_video/2137318709576282112/vid/avc1/1080x1920/grckFuMVp3TEhD_g.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1993449823626809344",
+          "name": "Super Mario 🇺🇸",
+          "screen_name": "SuperMariossss",
+          "description": "Fascinated by the future being built at \n@Tesla, @SpaceX and beyond",
+          "followers_count": 3224,
+          "friends_count": 1681,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 849,
+          "favorite_count": 6985,
+          "reply_count": 327,
+          "quote_count": 97
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 849,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137416651914317937",
+      "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
+      "created_at": "Mon Dec 28 05:13:35 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137274981579170274",
+        "text": "Over Christmas I heard a story from a family member about how grok bot saved them $900 from their Health Insurance trying to claim a shot they were getting wasn't covered when it was. The bot not only found the exact clause in their insurance, but also called them up (while my family member listened in) and debated with the insurance provider until they agreed they made a mistake in their original decision. \n\nHere is a clip of me trying to tell that story on our pod with @CernBasher",
+        "created_at": "Sun Dec 27 19:50:38 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137274070769025025",
+            "url": "https://video.twimg.com/amplify_video/2137274070769025025/vid/avc1/1280x720/PAfmrkfSaOEr6BON.mp4?tag=29",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "331865640",
+          "name": "Aaron Burnett",
+          "screen_name": "aaronburnett",
+          "description": "Founder, CEO @mach33 | technical investment research on space & spacex | investing in early stage expansion tech",
+          "followers_count": 38279,
+          "friends_count": 728,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 134,
+          "favorite_count": 1112,
+          "reply_count": 50,
+          "quote_count": 21
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1163,
+        "favorite_count": 14088,
+        "reply_count": 835,
+        "quote_count": 109
+      }
+    },
+    {
+      "id": "2137415658962919822",
+      "text": "RT @elonmusk: @naval The speed of light guarantees a vast number of super intelligences",
+      "created_at": "Mon Dec 28 05:09:39 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137415621617082675",
+        "text": "@naval The speed of light guarantees a vast number of super intelligences",
+        "created_at": "Mon Dec 28 05:09:30 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "description": "https://t.co/ZdBx5WABYx",
+          "followers_count": 239330465,
+          "friends_count": 1439,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 570,
+          "favorite_count": 8967,
+          "reply_count": 701,
+          "quote_count": 127
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 570,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137400792306913324",
+      "text": "RT @Big_Picture_89: Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.\n\nStarlink has 20x the ba…",
+      "created_at": "Mon Dec 28 04:10:34 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137274870819959046",
+        "text": "Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.\n\nStarlink has 20x the bandwidth as every other rival constellation COMBINED.\n\nNot 20 percent more. 20 TIMES.\n\nBut that’s not even the crazy part.\n\nThe v3 Starlink satellites alone, which only started launching on the last 3 Starship test flights at half standard payload, have TWICE the total bandwidth as every other constellation combined.\n\n3 half-load test flights sent up 76 satellites that equal 200% the bandwidth as every other constellation COMBINED. \n\nFully operational Starship is going to be much more transformational than most people realize.",
+        "created_at": "Sun Dec 27 19:50:12 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2137272174717108224",
+            "url": "https://pbs.twimg.com/media/HakduBpXAAAfZTW.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2137222271701803141",
+          "text": "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth",
+          "created_at": "Sun Dec 27 16:21:11 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "44196397",
+            "name": "Elon Musk",
+            "screen_name": "elonmusk",
+            "description": "https://t.co/ZdBx5WABYx",
+            "followers_count": 239330465,
+            "friends_count": 1439,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 1733,
+            "favorite_count": 16215,
+            "reply_count": 1516,
+            "quote_count": 136
+          }
+        },
+        "user": {
+          "id": "1855995202001092608",
+          "name": "The Big Picture",
+          "screen_name": "Big_Picture_89",
+          "description": "Innovation, capitalism, and American exceptionalism. Connecting all the dots to see The Big Picture. Home of the finest charts AND memes on the internet.",
+          "followers_count": 10910,
+          "friends_count": 501,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 242,
+          "favorite_count": 1657,
+          "reply_count": 71,
+          "quote_count": 15
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 242,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137399881270530067",
+      "text": "grok",
+      "created_at": "Mon Dec 28 04:06:57 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137370014374338931",
+        "text": "grok",
+        "created_at": "Mon Dec 28 02:08:16 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "70057560",
+          "name": "Stepan Goncharov",
+          "screen_name": "stepango",
+          "description": "Advancing Humanity @SpaceXSI",
+          "followers_count": 5073,
+          "friends_count": 979,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 24,
+          "favorite_count": 732,
+          "reply_count": 78,
+          "quote_count": 66
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1050,
+        "favorite_count": 14329,
+        "reply_count": 2620,
+        "quote_count": 3088
+      }
+    },
+    {
+      "id": "2137396968959946843",
+      "text": "RT @anabology: SpaceXSI has the mandate of heaven",
+      "created_at": "Mon Dec 28 03:55:22 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137354565150236859",
+        "text": "SpaceXSI has the mandate of heaven",
+        "created_at": "Mon Dec 28 01:06:53 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1650509966388731904",
+          "name": "anabology",
+          "screen_name": "anabology",
+          "description": "co-founder https://t.co/6WejBPT4xz (bioelectricity; ultrasound; MRI) // https://t.co/j5dZ76713f + https://t.co/TaekXhoJm7 // building Claudia: https://t.co/DlIhFS1sZX",
+          "followers_count": 107706,
+          "friends_count": 1185,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 181,
+          "favorite_count": 2011,
+          "reply_count": 142,
+          "quote_count": 17
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330465,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 181,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137386314773266721",
+      "text": "特朗普 12 月 27 日发长文说，他不会签署《2026 年出口管制现代化法案》，但也不否决。按美国宪法，国会开会期间，总统 10 天内（星期天不算）既不签字也不否决，法案就自动成为法律，所以它 1 月 1 日照样生效，效力跟签了字一样。\n\n就算他否决，也很难拦住，因为参议院是一致同意通过的，众议院是 331 比 0。三天前他还跟 NBC 说会签，美联社说他没有解释为什么改主意。\n\n从帖子的写法推断，他是在提前划清责任：以后农民丢了订单、中美关系变差，账算在国会头上。\n\n他说“现有法律已经够用”，有一半道理。商务部本来就有权管芯片出口，但有权管，也就有权放。去年 12 月他宣布允许英伟达向中国卖 H200，到今年 5 月，商务部批准了约 88 万颗英伟达和 AMD 芯片。国会这次要做的，就是把“可以管”改成“必须管”。\n\n性能最强的一档芯片，媒体普遍认为包括英伟达 Blackwell，卖给位于中国的公司，商务部必须拒绝。H200 这一级可以批，但要提前 15 天把材料交给国会，卖到中国的数量也不能超过美国客户的一半。这些限制今年 1 月的规则里大多已经有了，区别是写进法律以后，政府就不能自己随时改了。\n\n对中国影响更大的是设备。中国芯片厂造较先进的芯片，主要靠浸没式光刻机，大多买自荷兰的 ASML。新法给了荷兰、日本等盟友 150 天，大约到 5 月底，如果不跟上美国的限制，美国就直接把管辖权伸到它们生产的设备上，最多再宽限 90 天。\n\n已经装好的机器也要管，维修、校准、软件升级、远程支持，以后都可能要先拿许可证。好比车已经买回家了，以后 4S 店给你修车，还得先问美国同不同意。不过短期内未必立刻见效，野村认为中国芯片厂已经提前囤了设备，2027 年和 2028 年大部分时间的扩产基本不受影响。\n\nAI 公司会碰到两件事。一是中国公司在海外大规模租用先进芯片，也要许可证，具体门槛由商务部定。二是蒸馏，也就是大量调用美国的 AI 模型，用它的回答来训练自己的模型，这么做的公司和训练出来的模型都会上一份公开名单。目前没有公布任何名字，但如果有中国开源模型上榜，海外企业还敢不敢用，会是个现实问题。\n\n接下来先看中国怎么反制。中国商务部说“必将坚决反制”，没有公布具体措施，路透社援引知情人士说，中国在考虑扩大稀土出口限制，甚至全面禁止。再看美国商务部怎么执行，法案没写明维修许可的审批标准，松紧由它掌握。",
+      "created_at": "Mon Dec 28 03:13:02 +0000 2026",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2137386246443864064",
+          "url": "https://pbs.twimg.com/media/HamFd38XkAAax1j.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 33,
+        "reply_count": 18,
+        "quote_count": 3
+      }
+    },
     {
       "id": "2137355964189650959",
       "text": "RT @GadSaad: This imbecile is covered in my book Suicidal Empathy.",
@@ -5401,6 +6120,358 @@
         "favorite_count": 0,
         "reply_count": 0,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2136612295086346258",
+      "text": "RT @beffjezos: \"Elon v China\" visualized: https://t.co/7ranBEVMax",
+      "created_at": "Fri Dec 25 23:57:22 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "video",
+          "id": "2136361611933765632",
+          "url": "https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2136610479980126418",
+        "text": "\"Elon v China\" visualized: https://t.co/7ranBEVMax",
+        "created_at": "Fri Dec 25 23:50:09 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2136361611933765632",
+            "url": "https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1556550048862928898",
+          "name": "Beff",
+          "screen_name": "beffjezos",
+          "description": "founder @ e/acc // pro AI freedom // thermo king @extropic // Kardashev scaling is all you need",
+          "followers_count": 321521,
+          "friends_count": 3665,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 134,
+          "favorite_count": 1213,
+          "reply_count": 61,
+          "quote_count": 8
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 134,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2136610716605878511",
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0",
+      "created_at": "Fri Dec 25 23:51:05 +0000 2026",
+      "lang": "en",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2136610712797552641",
+          "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1929,
+        "favorite_count": 25872,
+        "reply_count": 1514,
+        "quote_count": 402
+      }
+    },
+    {
+      "id": "2136596007211434488",
+      "text": "明天还有一次重置",
+      "created_at": "Fri Dec 25 22:52:38 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2136595292728484104",
+        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+        "created_at": "Fri Dec 25 22:49:48 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1953337039510003712",
+          "name": "Tibo",
+          "screen_name": "thsottiaux",
+          "description": "Codex & ChatGPT @OpenAI",
+          "followers_count": 1321123,
+          "friends_count": 80,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1013,
+          "favorite_count": 19660,
+          "reply_count": 3233,
+          "quote_count": 1868
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 280323,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 46,
+        "reply_count": 47,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2136576021604552998",
+      "text": "RT @sourceryy: Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs\n\n“If done improperly, data centers can use…",
+      "created_at": "Fri Dec 25 21:33:13 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2136493923912892680",
+        "text": "Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs\n\n“If done improperly, data centers can use a lot of water, but if done properly, they use very little water.”\n\n“All of Elon Musk’s data centers use less water than 3 In-N-Outs.”\n\n“I mean, you have to count the supply chain of cows, but, yes.”",
+        "created_at": "Fri Dec 25 16:07:00 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2135874901450031104",
+            "url": "https://video.twimg.com/amplify_video/2135874901450031104/vid/avc1/3840x2160/WCyM_yynpuKX0t3x.mp4?tag=29",
+            "bitrate": 25128000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1415775797319774213",
+          "name": "Sourcery with Molly O'Shea",
+          "screen_name": "sourceryy",
+          "description": "Investing + Tech → Newsletter/Podcast | Hosted by @mollysoshea",
+          "followers_count": 27078,
+          "friends_count": 35,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 309,
+          "favorite_count": 2074,
+          "reply_count": 110,
+          "quote_count": 22
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 309,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2136573696277975253",
+      "text": "True :)",
+      "created_at": "Fri Dec 25 21:23:59 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2136556636567195761",
+        "text": "The reason he is posting this is to attract talent\n\nThere is probably nowhere else you can work on this type of setup",
+        "created_at": "Fri Dec 25 20:16:12 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "778236293742559232",
+          "name": "Christoffer Bjelke",
+          "screen_name": "chribjel",
+          "description": "tech person",
+          "followers_count": 6736,
+          "friends_count": 481,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 77,
+          "favorite_count": 2247,
+          "reply_count": 95,
+          "quote_count": 21
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1542,
+        "favorite_count": 19282,
+        "reply_count": 1228,
+        "quote_count": 76
+      }
+    },
+    {
+      "id": "2136573486986662172",
+      "text": "RT @Big_Picture_89: One thing people don’t realize is just how much mass SpaceX has put into orbit.\n\nIn just ~15 years, SpaceX has put more…",
+      "created_at": "Fri Dec 25 21:23:09 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2136528155233943762",
+        "text": "One thing people don’t realize is just how much mass SpaceX has put into orbit.\n\nIn just ~15 years, SpaceX has put more tonnage to orbit than the rest of the U.S. and Europe put together in their entire history. \n\nToday, SpaceX accounts for 28% of all mass ever sent to orbit by humans. \n\nAnd this is with just Falcon. Wait til Starship becomes fully operational. Everything else will very quickly round to zero as SpaceX will account for >99.9% of all mass to orbit.",
+        "created_at": "Fri Dec 25 18:23:01 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2136528151387701248",
+            "url": "https://pbs.twimg.com/media/HaZ5CKwWAAAT1xC.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": {
+          "id": "2136525236174487604",
+          "text": "@stats_feed Tonnage to orbit is what matters",
+          "created_at": "Fri Dec 25 18:11:25 +0000 2026",
+          "lang": "en",
+          "media": [],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "44196397",
+            "name": "Elon Musk",
+            "screen_name": "elonmusk",
+            "description": "https://t.co/ZdBx5WABYx",
+            "followers_count": 239330456,
+            "friends_count": 1439,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 196,
+            "favorite_count": 3557,
+            "reply_count": 233,
+            "quote_count": 20
+          }
+        },
+        "user": {
+          "id": "1855995202001092608",
+          "name": "The Big Picture",
+          "screen_name": "Big_Picture_89",
+          "description": "Innovation, capitalism, and American exceptionalism. Connecting all the dots to see The Big Picture. Home of the finest charts AND memes on the internet.",
+          "followers_count": 10910,
+          "friends_count": 501,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 236,
+          "favorite_count": 1867,
+          "reply_count": 66,
+          "quote_count": 17
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 236,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2136573034790088772",
+      "text": "@genericname2134 (Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
+      "created_at": "Fri Dec 25 21:21:21 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239330456,
+        "friends_count": 1439,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 87,
+        "favorite_count": 1580,
+        "reply_count": 86,
+        "quote_count": 11
       }
     },
     {

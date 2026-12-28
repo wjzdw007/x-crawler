@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 280323,
+    "followers_count": 280474,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261228",
-  "last_updated": "2026-12-28T09:16:01.773871",
-  "tweet_count": 6,
+  "last_updated": "2026-12-28T20:35:35.734160",
+  "tweet_count": 7,
   "tweets": [
     {
       "id": "2137347475476185477",
@@ -250,6 +250,45 @@
         "favorite_count": 39,
         "reply_count": 14,
         "quote_count": 5
+      }
+    },
+    {
+      "id": "2137618016510570693",
+      "text": "影视飓风 Tim 说公司用 MCP 来自动化操作 AE 和 Blender 制作动效，这肯定比人操作 AE 更高效，但也属于旧时代的路径依赖，加速的主要是人操作软件的那部分。Tim 自己的说法也是“用智能体来加速复杂的参数调整”。\n\n好处是可以复用现有的特效和技能，但缺点是路径太绕，Agent 的效率要打折扣。\n\nAE 和 Blender 这样的软件（特指 GUI 界面部分），都是设计给人用的，因为人更熟悉和习惯图形化界面，通过鼠标点击键盘输入。\n\n但对于 Agent 来说不是这样，它操作图形化界面相对是低效的，因为需要通过多模态画面了解当前界面，精准找到要操作的位置，再去操作。即使现在 Computer Use 已经取得了相当大的进步，但依然是低效的。\n\nMCP 比 Computer Use 要好一些，它不需要看着屏幕找按钮，通常是把指令发到软件里面去执行。软件开着也有它的作用，人可以随时预览效果，看到不对的地方马上反馈，还可以自己动手微调。\n\n但这些作用都是对人来说的。对 Agent 来说，界面它用不上，做出来的东西又存在软件的工程里，想知道现在改成什么样了，得再发一条指令去问。而人需要的预览、反馈和微调，也不一定非要在 AE 或者 Blender 里面才能做。\n\n那么 Agent 最习惯的是什么方式呢？命令行和代码，因为模型最熟悉的成本最低的方式还是文本交互。\n\n命令行的输入和输出都只要文本就够了，不过很多时候光靠命令行还无法满足复杂的场景，这时候就需要借助代码，把工作流用代码编排起来，让它可以完成相对复杂的任务。\n\n以 Blender 为例，它本身就带了一套 Python 接口，按官方文档的说法，能用按钮改的设置，都可以用 Python 来改。GitHub 上有个第三方的 Blender MCP，里面有个工具叫 execute_blender_code，做的事情就是把 Agent 写好的 Python 代码，发到正开着的 Blender 里去执行。\n\n也就是说，绕了一圈，最后跑的还是代码。\n\n那为什么不直接写代码呢？\n\n不得不说 3Blue1Brown 是很超前的，他那些数学动画，用的就是作者自己写的 Python 动画引擎 Manim。只是以前要自己写代码，对大部分人来说门槛太高了，还不如在 AE 里拖关键帧来得快。现在写代码的换成了 Agent，这个门槛就低了很多。\n\n现在剪辑用代码来做也挺成熟的，实话讲在 Opus 5.5 之前我都没想到还可以这么做，但现在你让 Agent 剪辑个视频，都不需要专门的 Skill，直接告诉它你想怎么剪，它就能做的不错。\n\n所以我觉得未来的视频编辑会是这样的：人说清楚想要什么，Agent 去写代码、渲染，自己先抽几帧检查一遍，人只要看编辑好的结果，哪里不满意就说哪里，Agent 改完再出一版。",
+      "created_at": "Mon Dec 28 18:33:44 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2130458764897828934",
+        "text": "让 Agent 通过 Timeline 剪辑视频是一条歪路，是人操作视频剪辑软件的惯性思维。\n\nAgent 用代码和命令行直接剪辑视频才是正道。\n\n人也不需要用 Timeline 编辑器去审查编辑结果，视频播放器加标记工具就足够了。",
+        "created_at": "Wed Dec 09 00:25:26 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 280474,
+          "friends_count": 1836,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 10,
+          "favorite_count": 133,
+          "reply_count": 95,
+          "quote_count": 8
+        }
+      },
+      "stats": {
+        "retweet_count": 9,
+        "favorite_count": 74,
+        "reply_count": 26,
+        "quote_count": 3
       }
     }
   ]

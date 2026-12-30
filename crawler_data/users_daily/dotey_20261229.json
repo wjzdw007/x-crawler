@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 280809,
+    "followers_count": 280880,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261229",
-  "last_updated": "2026-12-29T22:00:39.248364",
-  "tweet_count": 7,
+  "last_updated": "2026-12-30T02:33:57.417974",
+  "tweet_count": 12,
   "tweets": [
     {
       "id": "2137712075468353798",
@@ -272,6 +272,239 @@
         "favorite_count": 34,
         "reply_count": 11,
         "quote_count": 1
+      }
+    },
+    {
+      "id": "2138037118332977420",
+      "text": "Dify 怎么还搞这种事 😲",
+      "created_at": "Tue Dec 29 22:19:06 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137994209361809510",
+        "text": "本月，我委托 Valerian Law 律师事务所，向加州圣马特奥县高等法院提起诉讼，以捍卫自己同工同酬的权利，并坚决反对职场歧视与报复。\n\n我相信，每一位劳动者，\n\n都不应因自己的出身、种族、国籍或肤色而获得更低的薪酬；\n\n都不应因争取平等对待而失去工作与生计；\n\n都不应被迫在捍卫自身权利与保全职业生涯之间做出选择。\n\n如需了解案件的更多信息，请查看 Valerian Law 发布的官方声明：\n\nhttps://t.co/aemaOT8e93",
+        "created_at": "Tue Dec 29 19:28:36 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "4255434742",
+          "name": "Vince He",
+          "screen_name": "iarrp",
+          "description": "Son & Husband. Tech Writer. Photographer. First-gen Immigrant. Former Head of Product & Growth at Dify.",
+          "followers_count": 4435,
+          "friends_count": 596,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 14,
+          "favorite_count": 116,
+          "reply_count": 21,
+          "quote_count": 21
+        }
+      },
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 44,
+        "reply_count": 11,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2138054552997798119",
+      "text": "推荐关注翁家翌，在 X 上活跃跟大家这么互动的大神不多。\n\n翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前神经网络才能解决的问题。\n\n比如说让程序玩一个打砖块的游戏，一开始算法可能很简陋，只能追着小球跑，然后在玩的过程中，发现可以预判落点，再通过反复玩修复一些 edge cases，最终这段程序就能在打砖块上取得很不错的成绩。\n\n关键是这样的程序一旦训练成功，相比神经网络成本要低很多很多，只需要消耗 CPU 而不是 GPU。\n\n包括经典的依靠神经网络解决的下围棋、识别图片，都可以用这种不断优化程序的方式取得不错的成绩。\n\n还有引用机器手转笔，翁家翌给出的用 GPT 6.3 Astra 在仿真环境反复是动作、看轨迹、自己设计打分标准，最后训练出来的只有 365 字节的 Python 代码，效果已经相当惊人了。\n\n用代码比起神经网络还有一个很大的优势，就是反馈周期短，有没有效果马上就知道，已经调好的模块也不会改坏，相对于神经网络的黑盒子，代码更加透明和安全。\n\n但这种方式也有一些局限：\n1. 必须依赖大模型，人是不可能靠这种方式来反复训练提升代码的，但是大模型可以不知疲倦还可以成千上万个 Agent 一起搞\n2. 需要有一个可以量化的标准，这一点其实和现在强化学习很像，数学、编程这样有标准答案的就可以提升很快，但是没有统一标准的，比如写作风格之类，就很难\n3. 视觉任务还比较难，纯代码目前还比不上专门的视觉神经网络\n\n不过这个观点启发还是挺大的，我们日常用 Agent，很多任务，没必要每次都用模型跑一遍，固定成代码来跑又快又便宜。\n\n比如说很多人喜欢用 computer use 来做 e2e 测试，速度慢成本高，大部分场景换成 playwright 这种写 e2e 代码，要快捷稳定多了。",
+      "created_at": "Tue Dec 29 23:28:23 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137792253796175998",
+        "text": "btw \"solved jepa\"这四个demo+一个扰动demo也可以用heuristic learning + astra 6.3 max做掉，只需要应该5kb左右的代码就能同时解决5个task，成功率都在99%以上，不需要任何demo data。我不是很想抢credit，大家可以一起上，记得发twitter的时候quote我的blog或者at我就行。",
+        "created_at": "Tue Dec 29 06:06:06 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2593208798",
+          "name": "Jiayi Weng",
+          "screen_name": "Trinkle23897",
+          "description": "MTS @openai, author of the entire post-training RL infra, core contributor of ChatGPT/GPT4/GPT4o etc. 30U30",
+          "followers_count": 33027,
+          "friends_count": 196,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 53,
+          "favorite_count": 897,
+          "reply_count": 56,
+          "quote_count": 33
+        }
+      },
+      "stats": {
+        "retweet_count": 45,
+        "favorite_count": 373,
+        "reply_count": 114,
+        "quote_count": 22
+      }
+    },
+    {
+      "id": "2138054766072910128",
+      "text": "用代码击败神经网络\nhttps://t.co/pACKwxgOMK",
+      "created_at": "Tue Dec 29 23:29:14 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2136741783677829219",
+        "text": "No neural nets. No gradient descent. Just code.\nOn ImageNet, heuristic classifier beats AlexNet by 10 percentage points.\nAt Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.\nMy bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:\nhttps://t.co/ugxKXcvtqW",
+        "created_at": "Sat Dec 26 08:31:54 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2593208798",
+          "name": "Jiayi Weng",
+          "screen_name": "Trinkle23897",
+          "description": "MTS @openai, author of the entire post-training RL infra, core contributor of ChatGPT/GPT4/GPT4o etc. 30U30",
+          "followers_count": 33027,
+          "friends_count": 196,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 567,
+          "favorite_count": 3797,
+          "reply_count": 226,
+          "quote_count": 272
+        }
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 7,
+        "reply_count": 3,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138055035900625231",
+      "text": "没有任何神经网络、没有任何人类演示、也完全没有任何外部奖励的方式，仅凭365字节的Python代码，就解决了今天的宇树笔旋转任务，而且仍然具备泛化能力！\nhttps://t.co/DZU5fiFAxO",
+      "created_at": "Tue Dec 29 23:30:18 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137789994047852852",
+        "text": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python code (weights included) but still having generalized ability!\n\nplay=lambda e:([],[[\n    ((ord(c)+26)%226-127)*.014 for c in (\n        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S<ûS>9:.=^QU78nŬng%UJYC<7/'\n        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'\n        '^ 55PG7V,\"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'\n        'L@K<%4$ý%EÔá/c]\";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'\n    )[int((\n        ((e[3]+1j*e[4])**1e-6).imag*-15278875\n        -139.94*e[2]+18.299+i\n    )%48/6)::8]\n] for i in range(48)])\n\nFound with Astra 6.3 (max) + Heuristic Learning. This method can indeed apply to any robotic tasks right now. See my blog post below for the method and you can repro/play with it by your own!",
+        "created_at": "Tue Dec 29 05:57:07 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137789495198269440",
+            "url": "https://video.twimg.com/amplify_video/2137789495198269440/vid/avc1/1088x612/n9mB9KIHn6vOVU5l.mp4?tag=29",
+            "bitrate": 2176000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "2593208798",
+          "name": "Jiayi Weng",
+          "screen_name": "Trinkle23897",
+          "description": "MTS @openai, author of the entire post-training RL infra, core contributor of ChatGPT/GPT4/GPT4o etc. 30U30",
+          "followers_count": 33027,
+          "friends_count": 196,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 414,
+          "favorite_count": 3619,
+          "reply_count": 192,
+          "quote_count": 267
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 9,
+        "reply_count": 1,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138058705086414849",
+      "text": "RT @wzenus: 翁家翌的代码抽象到这个程度，已经和一坨 LLM 里的参数没什么区别了。\n\n我在想的一个问题是：\n\n我们一直说智能是极致的信息压缩，为什么我们一直以来都假定，这种压缩就得以 LLM 里向量和矩阵的形式存在？\n\n回看翁家翌和 Astra…",
+      "created_at": "Tue Dec 29 23:44:53 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2137967868822360255",
+        "text": "翁家翌的代码抽象到这个程度，已经和一坨 LLM 里的参数没什么区别了。\n\n我在想的一个问题是：\n\n我们一直说智能是极致的信息压缩，为什么我们一直以来都假定，这种压缩就得以 LLM 里向量和矩阵的形式存在？\n\n回看翁家翌和 Astra 给出的这段代码，有逻辑，有参数，甚至还有对物理世界规律的某种抽象，全都塞在了短短 365 个字节里。如果按照人类能够理解的标准重写一遍，代码量不知道要不要多上几十倍。\n\n所以当你极致地舍弃代码的可读性，像设计逻辑电路、编写机器指令一样去构建智能时，你或许能得到一种在表达效率上比矩阵乘法高出千万倍的智能。\n\n我姑且称之为区别于「矩阵参数量」的「代码参数量」。\n\n代码的图灵完备性，赋予了 LLM 多到恐怖的方式去表达、组合和迭代一种算法。甚至连迭代算法的算法本身，也可以被写成代码，继续被迭代。\n\n那如果五年后，一个拥有数 T 矩阵参数的 Astra，用代码构建了一个拥有数 T 代码参数的 Astra，会怎么样？\n\n我无法想象。\n\n甚至，后者可能还是 Interpretable（可解释的）。",
+        "created_at": "Tue Dec 29 17:43:56 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2137789994047852852",
+          "text": "I solved today's unitree pen spinning task with no neural net, no human demo and no external reward at all, with only 365 bytes of Python code (weights included) but still having generalized ability!\n\nplay=lambda e:([],[[\n    ((ord(c)+26)%226-127)*.014 for c in (\n        'Æ«x¤sUɡų|Ŧ®kbLYrZ2S<ûS>9:.=^QU78nŬng%UJYC<7/'\n        '827;4KtŤ`_dEţ4);X-1F3+IPCVA@ÇżƀŻ|gwų|šbjw[bL'\n        '^ 55PG7V,\"D?=`HbŲ~`Ű£ƁŸbfFgeq}ŧpO=ÛE?[?8K.5I'\n        'L@K<%4$ý%EÔá/c]\";AI8ɡŬqŹuq¢ŰR0viX?![ìfohq#Èä'\n    )[int((\n        ((e[3]+1j*e[4])**1e-6).imag*-15278875\n        -139.94*e[2]+18.299+i\n    )%48/6)::8]\n] for i in range(48)])\n\nFound with Astra 6.3 (max) + Heuristic Learning. This method can indeed apply to any robotic tasks right now. See my blog post below for the method and you can repro/play with it by your own!",
+          "created_at": "Tue Dec 29 05:57:07 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2137789495198269440",
+              "url": "https://video.twimg.com/amplify_video/2137789495198269440/vid/avc1/1088x612/n9mB9KIHn6vOVU5l.mp4?tag=29",
+              "bitrate": 2176000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "2593208798",
+            "name": "Jiayi Weng",
+            "screen_name": "Trinkle23897",
+            "description": "MTS @openai, author of the entire post-training RL infra, core contributor of ChatGPT/GPT4/GPT4o etc. 30U30",
+            "followers_count": 33027,
+            "friends_count": 196,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 414,
+            "favorite_count": 3619,
+            "reply_count": 192,
+            "quote_count": 267
+          }
+        },
+        "user": {
+          "id": "1507697433593098244",
+          "name": "Zenus \"Zihan\" Wang",
+          "screen_name": "wzenus",
+          "description": "Scaling AI in where AI are built. PhD @NorthwesternU. ex @nvidia @deepseek_ai @Microsoft @yutori_ai @uiuc_nlp @RUC1937.",
+          "followers_count": 23949,
+          "friends_count": 722,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 29,
+          "favorite_count": 352,
+          "reply_count": 12,
+          "quote_count": 5
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 29,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
       }
     }
   ]

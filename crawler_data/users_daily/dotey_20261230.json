@@ -1,0 +1,145 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 281139,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20261230",
+  "last_updated": "2026-12-30T11:32:34.471608",
+  "tweet_count": 3,
+  "tweets": [
+    {
+      "id": "2138111378372321478",
+      "text": "AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂",
+      "created_at": "Wed Dec 30 03:14:11 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137936656929784000",
+        "text": "I built a game where you are a prisoner trying not to drop the soap\n\nblame astra and opus 5.6\n\nhttps://t.co/XpsJ7v7BG8 https://t.co/GFJFq3t1S2",
+        "created_at": "Tue Dec 29 15:39:54 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137936354394673152",
+            "url": "https://video.twimg.com/amplify_video/2137936354394673152/vid/avc1/1988x1080/krs-XRa0uHLZDHoK.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1907711438598320130",
+          "name": "Kohei",
+          "screen_name": "weretuna",
+          "description": "making retarded games / total $4M revenue so far / building with @lib_defi @zack_3939",
+          "followers_count": 11225,
+          "friends_count": 87,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 295,
+          "favorite_count": 4992,
+          "reply_count": 288,
+          "quote_count": 128
+        }
+      },
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 40,
+        "reply_count": 39,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2138193486511780192",
+      "text": "开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu \n\n翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。\n\n另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。\n\n运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。\n\n遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。\n\n项目地址：https://t.co/JdPBENXA2w",
+      "created_at": "Wed Dec 30 08:40:27 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2085289408866161094",
+        "text": "很不错👍\n\n我的项目：https://t.co/vXpHOcD1Ad https://t.co/VynEm4wFuG",
+        "created_at": "Thu Aug 06 08:58:32 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2085289299717865472",
+            "url": "https://pbs.twimg.com/media/HPBvkdubQAAR9HZ.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "826639262988718080",
+          "name": "Rainman",
+          "screen_name": "0xdeusyu",
+          "description": "AI Engineer | AI = my OIALO | Exploring AI, cognitive tools & knowledge systems | Connecting knowledge, tools & people",
+          "followers_count": 8921,
+          "friends_count": 577,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 28,
+          "reply_count": 0,
+          "quote_count": 3
+        }
+      },
+      "stats": {
+        "retweet_count": 34,
+        "favorite_count": 213,
+        "reply_count": 77,
+        "quote_count": 12
+      }
+    },
+    {
+      "id": "2138198980123119719",
+      "text": "补充：漫画翻译是多模态翻译，只是没有生成翻以后图片\nhttps://t.co/D755tmiQfR",
+      "created_at": "Wed Dec 30 09:02:17 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2138198606201131039",
+        "text": "对，用的就是多模态。我这个其实也是看图翻译的，只是最后没有用生图模型重新生成图片。\n我是让多个 Agent 并行看漫画，每个 Agent 看一整页原图，结合人物表情、动作、分镜以及前后页的上下文进行翻译，同时输出原文、译文和文字坐标。\n文字识别和坐标定位也都是大模型做的，没用 OCR。Pillow 主要是辅助判断气泡边界和可覆盖区域。\n我比较喜欢保留漫画原作的画面，而且有时候看日漫，可能就那么一两句话看不懂，点一下就行了 😂",
+        "created_at": "Wed Dec 30 09:00:48 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "826639262988718080",
+          "name": "Rainman",
+          "screen_name": "0xdeusyu",
+          "description": "AI Engineer | AI = my OIALO | Exploring AI, cognitive tools & knowledge systems | Connecting knowledge, tools & people",
+          "followers_count": 8921,
+          "friends_count": 577,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 0,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 5,
+        "reply_count": 3,
+        "quote_count": 0
+      }
+    }
+  ]
+}

@@ -1,12 +1,436 @@
 {
   "date": "20261230",
   "timeline_type": "recommended",
-  "last_crawl_time": "2026-12-30T02:33:57.359555",
-  "tweet_count": 200,
-  "unique_tweet_count": 200,
-  "total_crawled": 200,
-  "duplicates_removed": 0,
+  "last_crawl_time": "2026-12-30T11:32:34.451299",
+  "tweet_count": 213,
+  "unique_tweet_count": 213,
+  "total_crawled": 400,
+  "duplicates_removed": 187,
   "tweets": [
+    {
+      "id": "2138198980123119719",
+      "text": "补充：漫画翻译是多模态翻译，只是没有生成翻以后图片\nhttps://t.co/D755tmiQfR",
+      "created_at": "Wed Dec 30 09:02:17 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2138198606201131039",
+        "text": "对，用的就是多模态。我这个其实也是看图翻译的，只是最后没有用生图模型重新生成图片。\n我是让多个 Agent 并行看漫画，每个 Agent 看一整页原图，结合人物表情、动作、分镜以及前后页的上下文进行翻译，同时输出原文、译文和文字坐标。\n文字识别和坐标定位也都是大模型做的，没用 OCR。Pillow 主要是辅助判断气泡边界和可覆盖区域。\n我比较喜欢保留漫画原作的画面，而且有时候看日漫，可能就那么一两句话看不懂，点一下就行了 😂",
+        "created_at": "Wed Dec 30 09:00:48 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "826639262988718080",
+          "name": "Rainman",
+          "screen_name": "0xdeusyu",
+          "description": "AI Engineer | AI = my OIALO | Exploring AI, cognitive tools & knowledge systems | Connecting knowledge, tools & people",
+          "followers_count": 8921,
+          "friends_count": 577,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 0,
+          "favorite_count": 0,
+          "reply_count": 0,
+          "quote_count": 1
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 281139,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 0,
+        "favorite_count": 5,
+        "reply_count": 3,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138193486511780192",
+      "text": "开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu \n\n翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。\n\n另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。\n\n运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。\n\n遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。\n\n项目地址：https://t.co/JdPBENXA2w",
+      "created_at": "Wed Dec 30 08:40:27 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2085289408866161094",
+        "text": "很不错👍\n\n我的项目：https://t.co/vXpHOcD1Ad https://t.co/VynEm4wFuG",
+        "created_at": "Thu Aug 06 08:58:32 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2085289299717865472",
+            "url": "https://pbs.twimg.com/media/HPBvkdubQAAR9HZ.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "826639262988718080",
+          "name": "Rainman",
+          "screen_name": "0xdeusyu",
+          "description": "AI Engineer | AI = my OIALO | Exploring AI, cognitive tools & knowledge systems | Connecting knowledge, tools & people",
+          "followers_count": 8921,
+          "friends_count": 577,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 4,
+          "favorite_count": 28,
+          "reply_count": 0,
+          "quote_count": 3
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 281139,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 34,
+        "favorite_count": 213,
+        "reply_count": 77,
+        "quote_count": 12
+      }
+    },
+    {
+      "id": "2138187251700122054",
+      "text": "RT @PTrubey: Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber…",
+      "created_at": "Wed Dec 30 08:15:41 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137929769241227380",
+        "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
+        "created_at": "Tue Dec 29 15:12:32 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2137929764535242752",
+            "url": "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "990361260",
+          "name": "Phil Trubey",
+          "screen_name": "PTrubey",
+          "description": "Looking for AI startups with fundamental technology.",
+          "followers_count": 17864,
+          "friends_count": 1080,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 199,
+          "favorite_count": 1774,
+          "reply_count": 106,
+          "quote_count": 15
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337766,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 199,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138184881683489250",
+      "text": "RT @cb_doge: SpaceXSI President Michael Nicolls on Starlink’s plans to connect the Moon and Mars:\n\n“Our ambition extends beyond Earth. Our…",
+      "created_at": "Wed Dec 30 08:06:16 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2138150809062011375",
+        "text": "SpaceXSI President Michael Nicolls on Starlink’s plans to connect the Moon and Mars:\n\n“Our ambition extends beyond Earth. Our goal again is to extend consciousness beyond this planet, and we want to go and connect the Moon and Mars.\n\nOn Starlink, we’re creating the technologies to connect the Moon with very high bandwidth connectivity systems, very high bandwidth lasers, and we will connect the Moon with a constellation, and then we will connect Mars, and we’ll form an interplanetary mesh of connectivity that is fundamentally driven by the same technologies we’re working on with Starlink.”",
+        "created_at": "Wed Dec 30 05:50:52 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2138150779383144448",
+            "url": "https://video.twimg.com/amplify_video/2138150779383144448/vid/avc1/1920x1080/wIL0TCf38Ke068pK.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1389913567671975937",
+          "name": "DogeDesigner",
+          "screen_name": "cb_doge",
+          "description": "",
+          "followers_count": 1906967,
+          "friends_count": 1091,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 191,
+          "favorite_count": 1119,
+          "reply_count": 101,
+          "quote_count": 20
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337766,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 191,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138183826144948648",
+      "text": "RT @elonmusk: @sigaev @ylecun @Big_Picture_89 Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come alo…",
+      "created_at": "Wed Dec 30 08:02:04 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2138183686206173687",
+        "text": "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford. Not that I think an institution giving you a piece of paper is what matters, but rather discovering something of use to the world certainly does. \n\nSpaceX and Tesla do an incredible amount of research. \n\nIf you added up all the research done in every aerospace academic lab on Earth, it would be less relevant to the future than the research SpaceX does. Starship now being the first ever fully recovered orbital rocket is the culmination of that work. \n\nWhat I do object to is any system that establishes a lords and peasants class structure, such as dividing companies into researchers and engineers. You should work on whatever the limiting factor is, which is sometimes a diverging exploration of novel ideas problem and sometimes (mostly) a converging make it actually work problem.",
+        "created_at": "Wed Dec 30 08:01:30 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "44196397",
+          "name": "Elon Musk",
+          "screen_name": "elonmusk",
+          "description": "https://t.co/ZdBx5WABYx",
+          "followers_count": 239337766,
+          "friends_count": 1440,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1532,
+          "favorite_count": 17320,
+          "reply_count": 664,
+          "quote_count": 198
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337766,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1532,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138151048770715883",
+      "text": "RT @EllieSelden: Had Grok Bot call my dentist to book a cleaning. The receptionist's first question: \"Can she call herself?\"\n\nThey wouldn't…",
+      "created_at": "Wed Dec 30 05:51:49 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2138025139170156793",
+        "text": "Had Grok Bot call my dentist to book a cleaning. The receptionist's first question: \"Can she call herself?\"\n\nThey wouldn't book it over the phone, but they took my preferences and texted me a time, so all I had to do was confirm.\n\nThis is just the beginning of front desks figuring out their playbook for interacting with personal agents.\n\nAnd now I finally get to remove the \"call dentist\" task that's been sitting on my to do list for weeks.",
+        "created_at": "Tue Dec 29 21:31:30 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2138025135735029760",
+            "url": "https://pbs.twimg.com/media/HavKiIBXwAAUTVV.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "927667582437679104",
+          "name": "Ellie Selden",
+          "screen_name": "EllieSelden",
+          "description": "building @forus, prev @dukeu",
+          "followers_count": 165,
+          "friends_count": 151,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 132,
+          "favorite_count": 1444,
+          "reply_count": 283,
+          "quote_count": 57
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337766,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 132,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138150672457695619",
+      "text": "RT @BJolly10: Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to…",
+      "created_at": "Wed Dec 30 05:50:19 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137910612231606659",
+        "text": "Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to review. In its first pass, it made no mistakes. It saved her around 6 hours. Absolute game changer.",
+        "created_at": "Tue Dec 29 13:56:25 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "101637132",
+          "name": "Brady Jolly",
+          "screen_name": "BJolly10",
+          "description": "Christian. Husband. Dad. Building a $100M home service business and sharing the journey.\n\nhttps://t.co/NBq1eT1D5o",
+          "followers_count": 1159,
+          "friends_count": 788,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 294,
+          "favorite_count": 5043,
+          "reply_count": 266,
+          "quote_count": 40
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337766,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 294,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138111378372321478",
+      "text": "AI 解放了生产力，什么想法都能变成现实——监狱捡肥皂的游戏 😂",
+      "created_at": "Wed Dec 30 03:14:11 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137936656929784000",
+        "text": "I built a game where you are a prisoner trying not to drop the soap\n\nblame astra and opus 5.6\n\nhttps://t.co/XpsJ7v7BG8 https://t.co/GFJFq3t1S2",
+        "created_at": "Tue Dec 29 15:39:54 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2137936354394673152",
+            "url": "https://video.twimg.com/amplify_video/2137936354394673152/vid/avc1/1988x1080/krs-XRa0uHLZDHoK.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1907711438598320130",
+          "name": "Kohei",
+          "screen_name": "weretuna",
+          "description": "making retarded games / total $4M revenue so far / building with @lib_defi @zack_3939",
+          "followers_count": 11225,
+          "friends_count": 87,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 295,
+          "favorite_count": 4992,
+          "reply_count": 288,
+          "quote_count": 128
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 281139,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 40,
+        "reply_count": 39,
+        "quote_count": 1
+      }
+    },
     {
       "id": "2138088310027563104",
       "text": "Join us!",
@@ -5251,6 +5675,288 @@
         "favorite_count": 7614,
         "reply_count": 708,
         "quote_count": 216
+      }
+    },
+    {
+      "id": "2137355964189650959",
+      "text": "RT @GadSaad: This imbecile is covered in my book Suicidal Empathy.",
+      "created_at": "Mon Dec 28 01:12:26 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137330805773144165",
+        "text": "This imbecile is covered in my book Suicidal Empathy.",
+        "created_at": "Sun Dec 27 23:32:28 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2137319979145990549",
+          "text": "Katherine Maher is the face of radical progressive neo-Freudian feminism that is the heart of the New Left Dems & that is degrading all of our institutions. They want cultural revolution due to their perceived grievance of the 'original oppression'--the first--that of the sex binary. https://t.co/KuegRX8k9e",
+          "created_at": "Sun Dec 27 22:49:27 +0000 2026",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "1828812148086079488",
+              "url": "https://video.twimg.com/amplify_video/1828812148086079488/vid/avc1/1274x720/bIKMtEZVprw9IJDI.mp4?tag=16",
+              "bitrate": 2176000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "327800646",
+            "name": "J.D. Haltigan, PhD 🏒👨‍💻",
+            "screen_name": "JDHaltigan",
+            "description": "Ph.D. @univmiami | Honorary Research Fellow @HeterodoxCentre\nAdvisory Board @Genspect\nDevelopmental Psychopathologist. 🦉\nTweets reflect my own views.",
+            "followers_count": 49348,
+            "friends_count": 2900,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 161,
+            "favorite_count": 1087,
+            "reply_count": 162,
+            "quote_count": 24
+          }
+        },
+        "user": {
+          "id": "116579971",
+          "name": "Gad Saad",
+          "screen_name": "GadSaad",
+          "description": "Professor, Evolutionary Behavioral Scientist, Author. Opinions are mine alone. Retweets do not necessarily imply an endorsement.",
+          "followers_count": 1402142,
+          "friends_count": 478,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1790,
+          "favorite_count": 14142,
+          "reply_count": 358,
+          "quote_count": 22
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337767,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1790,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137347475476185477",
+      "text": "Codex 已经重置了，不过没说明天是否重置，期待继续重置",
+      "created_at": "Mon Dec 28 00:38:42 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137338978378641753",
+        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+        "created_at": "Mon Dec 28 00:04:56 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1953337039510003712",
+          "name": "Tibo",
+          "screen_name": "thsottiaux",
+          "description": "Codex & ChatGPT @OpenAI",
+          "followers_count": 1377971,
+          "friends_count": 81,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 928,
+          "favorite_count": 31165,
+          "reply_count": 6381,
+          "quote_count": 1173
+        }
+      },
+      "user": {
+        "id": "3178231",
+        "name": "宝玉",
+        "screen_name": "dotey",
+        "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+        "followers_count": 281139,
+        "friends_count": 1836,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 1,
+        "favorite_count": 158,
+        "reply_count": 131,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2137337128635797988",
+      "text": "RT @teslaownersSV: Grok @bot isn’t a chatbot. It can literally automate and make you more productive in every aspect of your life.",
+      "created_at": "Sun Dec 27 23:57:35 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137336293738881047",
+        "text": "Grok @bot isn’t a chatbot. It can literally automate and make you more productive in every aspect of your life.",
+        "created_at": "Sun Dec 27 23:54:16 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1016059981907386368",
+          "name": "Tesla Owners Silicon Valley",
+          "screen_name": "teslaownersSV",
+          "description": "The most notorious Tesla club 🏎️ Tesla/SpaceX News. Taking X Takeover and Tesla Takeover across the globe.",
+          "followers_count": 1445653,
+          "friends_count": 961,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 162,
+          "favorite_count": 1477,
+          "reply_count": 159,
+          "quote_count": 16
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337767,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 162,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2137336522651414540",
+      "text": "Interesting",
+      "created_at": "Sun Dec 27 23:55:11 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2137058023252078695",
+        "text": "Now consider who is leading the charge against Elon Musk and SpaceX in Arizona.\n\nAttorney General Kris Mayes.\n\nThe same Kris Mayes whose office entered into a confidential legal arrangement with an organization co-founded and chaired by Obama's former ethics czar, Norm Eisen.\n\nEisen's organization provided her office with a 47-page confidential memorandum detailing how to prosecute Trump's Republican electors.\n\nThat memorandum was subsequently attached to MULTIPLE SEARCH WARRANTS and relied upon by the court.\n\nWe only know this because her prosecutors accidentally disclosed a document they explicitly admitted they never intended to release.\n\nOn October 30, 2026, Eisen's Democracy Defenders Fund published an extensive attack on Elon Musk, including allegations surrounding his AI data centers.\n\nTWENTY DAYS LATER, Mayes formally intervened to delay SpaceX's $50 BILLION Arizona investment.\n\nShe has since threatened legal action against the company and publicly accused it of planning to use refurbished jet engines despite admitting she had no proof.\n\nSo I have a very simple question.\n\nIs Norm Eisen or any of his privately funded organizations assisting Kris Mayes in her pursuit of Elon Musk, just as his organization assisted her in the criminal prosecution of Trump's supporters?\n\nAnd if they are, will the American people have to wait for another accidental disclosure to find out?\n\nRELEASE THE COMMUNICATIONS.",
+        "created_at": "Sun Dec 27 05:28:32 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2137057971112669184",
+            "url": "https://pbs.twimg.com/media/Haha5vCWcAA6t_2.png"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1449556875213684740",
+          "name": "Apple Lamps",
+          "screen_name": "lamps_apple",
+          "description": "politics 🇺🇸 🇺🇸\n\nBTC: 1LAMPS9ftgViHz6CwaNE4EDRcKejjdkjH3",
+          "followers_count": 82852,
+          "friends_count": 4719,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 1128,
+          "favorite_count": 4387,
+          "reply_count": 169,
+          "quote_count": 65
+        }
+      },
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337767,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 4117,
+        "favorite_count": 22860,
+        "reply_count": 1163,
+        "quote_count": 112
+      }
+    },
+    {
+      "id": "2137335965702398181",
+      "text": "RT @ChrisWillx: More women had children over the age of 40 than under the age of 20 last year.",
+      "created_at": "Sun Dec 27 23:52:58 +0000 2026",
+      "lang": "en",
+      "media": [],
+      "retweet": {
+        "id": "2137256448207757748",
+        "text": "More women had children over the age of 40 than under the age of 20 last year.",
+        "created_at": "Sun Dec 27 18:37:00 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "27357824",
+          "name": "Chris Williamson",
+          "screen_name": "ChrisWillx",
+          "description": "Dialled",
+          "followers_count": 613731,
+          "friends_count": 128,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 780,
+          "favorite_count": 11062,
+          "reply_count": 756,
+          "quote_count": 210
+        }
+      },
+      "quoted": null,
+      "user": {
+        "id": "44196397",
+        "name": "Elon Musk",
+        "screen_name": "elonmusk",
+        "description": "https://t.co/ZdBx5WABYx",
+        "followers_count": 239337767,
+        "friends_count": 1440,
+        "verified": false,
+        "is_blue_verified": true
+      },
+      "stats": {
+        "retweet_count": 780,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
       }
     },
     {

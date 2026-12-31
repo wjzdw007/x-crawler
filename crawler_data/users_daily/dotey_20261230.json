@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 281299,
+    "followers_count": 281334,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20261230",
-  "last_updated": "2026-12-30T18:59:37.588093",
-  "tweet_count": 4,
+  "last_updated": "2026-12-31T00:52:08.013803",
+  "tweet_count": 6,
   "tweets": [
     {
       "id": "2138111378372321478",
@@ -178,6 +178,84 @@
         "favorite_count": 6,
         "reply_count": 2,
         "quote_count": 0
+      }
+    },
+    {
+      "id": "2138360444062462336",
+      "text": "推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。\n\n或者也可以发给你的 Agent 阅读，让它制作时注意这些技术问题。",
+      "created_at": "Wed Dec 30 19:43:53 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2138314134546440269",
+        "text": "I see lots of people trying to create interactive/visual blog posts, which has become easier in the era of AI. But there's a tonne of rookie mistakes being made. This thread is a bunch of goodies for you to ask your agent about to help you make better posts.",
+        "created_at": "Wed Dec 30 16:39:52 +0000 2026",
+        "lang": "en",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "69410725",
+          "name": "Sam Rose",
+          "screen_name": "samwho",
+          "description": "That guy who writes visual essays about software at https://t.co/nLO1QnXOPa. Developer Educator @ Laravel.",
+          "followers_count": 22243,
+          "friends_count": 1277,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 73,
+          "favorite_count": 1510,
+          "reply_count": 44,
+          "quote_count": 16
+        }
+      },
+      "stats": {
+        "retweet_count": 8,
+        "favorite_count": 69,
+        "reply_count": 10,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2138373951344853121",
+      "text": "可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这样有啥消费异常能第一时间知道。\n\n参考提示词（需要在 Codex 连接 Cloudflare 插件）：\n\n/loop 每天上午 9 点，帮我分析 Cloudflare 昨天的用量和预估费用（Estimated Cost），优先通过 API 获取数据，必要时通过浏览器访问控制台。重点关注昨日实际消耗，不要用月度账单或日均费用代替。\n\n用表格展示各项服务的用量、费用、占比及与前一天的环比变化。深入到具体项目，分析每个 Worker 的请求量、CPU 消耗和错误率，以及 R2、D1 等服务的使用情况，找出主要的成本来源和异常变化。\n\n最后给出具体的优化建议，按优先级排列，并尽可能估算能节省多少钱。区分官方费用与自行估算的费用，数据缺失时明确说明。每天用发送报告，只分析，不修改任何配置。",
+      "created_at": "Wed Dec 30 20:37:33 +0000 2026",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2138203448910967200",
+        "text": "我有个做网站的朋友，上个月被 Cloudflare 收了 $216，因为她的网站越做越大，于是自己手搓了个 BI 工具，方便看数据。但是她并不懂技术，不知道怎么回事，就跟 AI 手拉手跳进坑里。\n\n她没有设计统计聚合，所以她的 BI 工具会疯狂的读全表做统计，很快就把 d1 的短期限额耗完，然后整站失去响应。还好我帮她写了监控工具，于是及时发现了这个问题，进行了修复。\n\n但是由于第一版的基础太烂，没有完全修好，于是便产生了上面的“巨额”账单。后来我彻底重构，做了完整的统计聚合层，才基本解决问题。\n\n所以，我必须再次推荐我做的 Cloudflare 记账监控 app：https://t.co/VAaZhtCpBx\n\n实际上，看账单日志的话，她的账单月中开始起飞。如果她装了我的 app，及时发现及时修复，至少能减少一半损失。\n推荐所有用 Cloudflare 的朋友都安装，希望大家都不遭冤枉钱。",
+        "created_at": "Wed Dec 30 09:20:02 +0000 2026",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "393923779",
+          "name": "Meathill",
+          "screen_name": "meathill1",
+          "description": "好吃好玩好写代码。全栈工程师，兴趣使然的分享者。经常活跃在重庆机场附近，路过的同学欢迎找我喝咖啡。\nhttps://t.co/1loKMlUUTB\nhttps://t.co/0UGeoifyJx\nhttps://t.co/DxRXOcEXkB\nhttps://t.co/jeDNykQAsi\nhttps://t.co/WHG5sWSUjJ",
+          "followers_count": 6727,
+          "friends_count": 363,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3,
+          "favorite_count": 34,
+          "reply_count": 12,
+          "quote_count": 2
+        }
+      },
+      "stats": {
+        "retweet_count": 4,
+        "favorite_count": 52,
+        "reply_count": 25,
+        "quote_count": 1
       }
     }
   ]

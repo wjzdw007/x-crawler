@@ -3,13 +3,13 @@
     "screen_name": "dotey",
     "name": "宝玉",
     "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
-    "followers_count": 281778,
+    "followers_count": 281906,
     "verified": false,
     "is_blue_verified": true
   },
   "date": "20270101",
-  "last_updated": "2027-01-01T14:25:48.646085",
-  "tweet_count": 1,
+  "last_updated": "2027-01-01T21:57:45.945918",
+  "tweet_count": 3,
   "tweets": [
     {
       "id": "2138839447571669195",
@@ -48,6 +48,129 @@
         "favorite_count": 56,
         "reply_count": 28,
         "quote_count": 3
+      }
+    },
+    {
+      "id": "2139054672610504892",
+      "text": "RT @CuiMao: 中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！ https://t.co/aCKZaSw1UY",
+      "created_at": "Fri Jan 01 17:42:30 +0000 2027",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2139001166315020288",
+          "url": "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": {
+        "id": "2139005364712730741",
+        "text": "中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！ https://t.co/aCKZaSw1UY",
+        "created_at": "Fri Jan 01 14:26:34 +0000 2027",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2139001166315020288",
+            "url": "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1558317849508122629",
+          "name": "CuiMao",
+          "screen_name": "CuiMao",
+          "description": "数据中心经营者\n专注本地智算部署与开源模型实测\n为需要帮助的学生与独立开发者提供免费公益算力 https://t.co/pCexWBbbTK",
+          "followers_count": 89489,
+          "friends_count": 1541,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 25,
+          "favorite_count": 598,
+          "reply_count": 107,
+          "quote_count": 21
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 25,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2139088769336672734",
+      "text": "RT @xulijian1994: 昨天我还在说，CMU 这帮人可能找到了终结 AI 视频抽卡时代的方法\n\n没想到 CMU 才公开技术演示没几天，完整论文甚至都还没发布，国内网友已经利用 GPT-6.3 Astra 和 MiniMax H3 自行验证了这条技术路线\n\n仅修改 2…",
+      "created_at": "Fri Jan 01 19:57:59 +0000 2027",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2138984591704883670",
+        "text": "昨天我还在说，CMU 这帮人可能找到了终结 AI 视频抽卡时代的方法\n\n没想到 CMU 才公开技术演示没几天，完整论文甚至都还没发布，国内网友已经利用 GPT-6.3 Astra 和 MiniMax H3 自行验证了这条技术路线\n\n仅修改 2.36% 的潜变量位置，便实现了对真人视频中足球飞行轨迹的精准控制，误差仅有 0.6 像素\n\n我越来越觉得，潜空间编程可能会给整个 AIGC 行业带来一场革命\n\n过去我们只能站在视频模型的黑盒之外，用提示词祈祷模型能够理解我们的意图\n\n而现在，AI 有机会打开这个黑盒，通过编写程序直接干预视频模型内部的计算过程，精确控制物体的运动轨迹、空间关系乃至物理交互\n\n核心机制已经初步得到验证，接下来更多的是工程化的问题\n\n一旦潜空间成为一种通用的编程介质，AI 能够编程的对象将不再局限于软件，而是声音、影像、物理世界，甚至生命本身 。。。",
+        "created_at": "Fri Jan 01 13:04:01 +0000 2027",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2138974418126946472",
+          "text": "潜空间编程真的很有意思！\n\n看完 CMU 的演示，我找了一段真人踢球的视频试了试。\n\n原本足球从球门右上方飞了出去，我想让它在第 3 秒击中左上角，再弹回场内，同时尽量保持球员动作、镜头和背景不变。\n\n借助 6.3-Astra Persistent，这次实际做到了：\n\n- 冻结 MiniMax-H3 的模型权重。\n- 通过代码修改视频 VAE 的编码器特征和潜变量。\n- 仅改变约 2.36% 的潜变量位置，就改变了足球的飞行轨迹。\n- 撞框时，球心距离预设位置仅差约 0.6 像素。\n- 仅用模型权重和保存的潜变量重新解码，118 帧与首次输出逐字节一致。\n\n当然，目前还需要人工标定球路、遮挡和外观条件，距离一句话精准修改任意视频还有很长的路要走。\n\n但潜空间编程这个核心机制，真的已经验证成功了。\n\n下一步，我会让 AI 自己编写和执行潜空间控制程序，做成通用的 LSP Agent。（等CMU的论文发布后再交叉验证）\n\n这或许就是 AIGC 下一个时代的开始！",
+          "created_at": "Fri Jan 01 12:23:36 +0000 2027",
+          "lang": "zh",
+          "media": [
+            {
+              "type": "video",
+              "id": "2138970305637064704",
+              "url": "https://video.twimg.com/amplify_video/2138970305637064704/vid/avc1/1920x1080/0RJVCITA6WyoFUzQ.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "2990808857",
+            "name": "硅基中年 | dasungta",
+            "screen_name": "dasungta_zhang",
+            "description": "用 AI 把想法实现。\nT3 Code 信徒、Claude打不死的小强。\n做过：AIGC、独立产品、AI 落地。\n持续分享实战工作流和踩坑复盘。\n\nBuilding with multi-agent AI workflows & real-world dev experiments.",
+            "followers_count": 4188,
+            "friends_count": 3045,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 6,
+            "favorite_count": 76,
+            "reply_count": 4,
+            "quote_count": 4
+          }
+        },
+        "user": {
+          "id": "1948266849520832512",
+          "name": "Kxians",
+          "screen_name": "xulijian1994",
+          "description": "Mr.K | Software Engineer | AI & Tech Observer",
+          "followers_count": 9574,
+          "friends_count": 3487,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 27,
+          "favorite_count": 175,
+          "reply_count": 6,
+          "quote_count": 3
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 27,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
       }
     }
   ]

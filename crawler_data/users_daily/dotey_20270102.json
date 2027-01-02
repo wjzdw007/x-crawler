@@ -1,0 +1,260 @@
+{
+  "user": {
+    "screen_name": "dotey",
+    "name": "宝玉",
+    "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+    "followers_count": 282134,
+    "verified": false,
+    "is_blue_verified": true
+  },
+  "date": "20270102",
+  "last_updated": "2027-01-02T11:03:29.165053",
+  "tweet_count": 4,
+  "tweets": [
+    {
+      "id": "2139217978306466214",
+      "text": "前些天我还在想用代码生成视频是不是可以取代视频生成模型生成模型，因为编程带来确定性和准确性，但真实感不足，视频生成模型则是真实但不够准确。但也许现在可以兼顾了。\n\n卡内基梅隆大学刚发布了一项叫“潜空间编程”（Latent Space Programming，简称 LSP）的研究，换了一种控制思路：\n在不修改原模型参数、不重新训练的前提下，让擅长逻辑推理和写代码的大语言模型（比如 GPT-6 Astra），直接对视频等生成模型的“潜空间”编程，在画面生成的半途中精准修改内部数据。\n\n现在的图像、视频和音频生成模型，并不是一上来就在几百万个像素点上直接画，而是先在“内部数字草稿层”里生成。\n\n如果有参考画面，模型会先把它浓缩成紧凑的数字草稿；如果从零生成，就在草稿层里从噪点出发一步步去噪勾勒。哪一块是人物、朝哪个方向动，哪一块是背景看台、光线从哪边照过来，全都用一组特征数字记在草稿里，最后再解码放大成高清像素画面。\n\n这个介于“文字指令”和“最终像素”之间的内部草稿层，在人工智能里就叫潜空间（Latent Space）。生成过程中算出来的每一版中间草稿数据，就叫潜状态（也叫潜变量）。\n\n潜空间正好处在一个黄金中间层。它比文字精确得多，能直接定位到某几帧、某一个角落的物体；同时又比像素高级得多，因为生成模型已经把“怎么画出逼真光影和材质”的本事训练好了。大语言模型只要写程序在草稿层面上把物体的位置和轨迹改对，剩下的逼真细节，生成模型自己就能补全。\n\n打个比方，这好比三个人合作拍一段动画：你是客户，GPT-6 Astra 是懂编程的导演，MiniMax-H3 视频模型是画功一流的画师。\n\n画师画得像真的一样，但记性差，物理轨迹也算不准。拿演示里《哈利·波特》魁地奇飞行的片段来说，基于电影参考画面，你想做出“哈利把球抛过来、第一视角稳稳接进手套”的动作，画师初次画出来，球却从手边偏了过去。\n\n以前，你只能喊“重画一遍”。结果这次球接住了，背后的球场和其他人可能又变了样，得抽卡很多次才能撞对一回，全凭运气。\n\n现在，导演可以直接走到画师桌边，趁画还没干现场指挥：\n1. 先用代码算好球该怎么飞，每一刻该在什么位置。\n2. 在草稿上圈出球和手套这一小块，说：“只擦掉这里，照这条轨迹重画，别的地方别动。”\n3. 画完回看一眼，没接准就再擦、再改代码微调。\n\n魁地奇接球那个镜头，最后只重算了这段草稿约 2.4% 的局部区域（37,296 个草稿块里只动了 882 个），球就稳稳落进手套，球场和其他球员丝毫没受影响。\n\n“潜空间”就像那张还没干的草稿，“编程”就像导演用代码下达的精确指令，所以能管到哪一块、哪一刻、往哪儿移。\n\n你要做的只有两件事：说清楚想要什么，最后看看满不满意。\n\n按照论文主页的说明，这套方法眼下还有两个明显门槛： 一是得反复跑代码、看成片迭代几轮，还做不到实时响应。 二是大模型看图自检时，偶尔会漏掉人眼一眼就能看穿的穿帮瑕疵，需要人点一下才能修好。\n\n虽然官方代码还没放出（作者预告下周开源），但我看 X 上已经有好几个人把核心思路复现出来了。等这套技术成熟起来，视频生成的可控性和成片质量都会上个大台阶；省掉了反复抽卡和前期建模的折腾，综合制作成本也会明显降下来。\n\n大模型用编程给视频生成带来了确定性和准确性，补上了生成模型在推理和长程记忆上的短板，而画面的真实质感依然交给生成模型自己发挥。\n\n很是期待。\n\n相关文章：https://t.co/jQQpzCyoPu",
+      "created_at": "Sat Jan 02 04:31:25 +0000 2027",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "video",
+          "id": "2139215496687804416",
+          "url": "https://video.twimg.com/amplify_video/2139215496687804416/vid/avc1/1920x1080/XHTfQW3it2GAKJ_X.mp4?tag=29",
+          "bitrate": 10368000
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2138320054005686614",
+        "text": "We asked an LLM to edit the latents of a generative model while it generates.\n\nIntroducing Latent Space Programming.\n\nChange the physics of a filmed scene, convert photos into interactive worlds, edit audio and even steer protein folding. No training required.\n\nOn Physics-IQ Verified, LSP takes MiniMax-H3 from 39.8% to 64.9%, a new SOTA.\n\nhttps://t.co/qvAUg4krT0",
+        "created_at": "Wed Dec 30 17:03:23 +0000 2026",
+        "lang": "en",
+        "media": [
+          {
+            "type": "video",
+            "id": "2138318970839269376",
+            "url": "https://video.twimg.com/amplify_video/2138318970839269376/vid/avc1/1920x1080/8kZMGdpn9oj81M0f.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1463354832",
+          "name": "Deepak Pathak",
+          "screen_name": "deepakpathak",
+          "description": "Co-Founder & CEO @SkildAI, Faculty @CarnegieMellon.\nPhD @UCBerkeley; BTech @IITKanpur\nI study topics in AI (robotics, machine learning & computer vision).",
+          "followers_count": 34561,
+          "friends_count": 430,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 305,
+          "favorite_count": 2872,
+          "reply_count": 111,
+          "quote_count": 160
+        }
+      },
+      "stats": {
+        "retweet_count": 21,
+        "favorite_count": 150,
+        "reply_count": 91,
+        "quote_count": 16
+      }
+    },
+    {
+      "id": "2139220957084762411",
+      "text": "看起来Grok 5 真的有点东西👍",
+      "created_at": "Sat Jan 02 04:43:15 +0000 2027",
+      "lang": "zh",
+      "media": [],
+      "retweet": null,
+      "quoted": {
+        "id": "2139210774312845318",
+        "text": "大家好，我用20个小时用尽了Grok5额度，创造了一个完整开放的霍格沃茨魔法世界。由原生WebGPU渲染引擎制作。具有配备独立显卡的Windows电脑可以畅玩，作为一个哈利波特粉丝，这一切实在是太震撼了，希望马斯克多给我点额度让我继续完成这个项目。\n点击链接体验：https://t.co/LrNxOVvwIx https://t.co/kyojt1ACIT",
+        "created_at": "Sat Jan 02 04:02:47 +0000 2027",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "video",
+            "id": "2139203984321822720",
+            "url": "https://video.twimg.com/amplify_video/2139203984321822720/vid/avc1/1920x1080/siEmoTYdGziWjape.mp4?tag=29",
+            "bitrate": 10368000
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "1558317849508122629",
+          "name": "CuiMao",
+          "screen_name": "CuiMao",
+          "description": "数据中心经营者\n专注本地智算部署与开源模型实测\n为需要帮助的学生与独立开发者提供免费公益算力 https://t.co/pCexWBbbTK",
+          "followers_count": 90038,
+          "friends_count": 1542,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 71,
+          "favorite_count": 949,
+          "reply_count": 162,
+          "quote_count": 50
+        }
+      },
+      "stats": {
+        "retweet_count": 2,
+        "favorite_count": 64,
+        "reply_count": 29,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2139233722209903093",
+      "text": "RT @suwakopro: 这个领域的发展真的好快\nDiT模型就应该作为一个renderer，让LLM去约束它",
+      "created_at": "Sat Jan 02 05:33:59 +0000 2027",
+      "lang": "zh",
+      "media": [],
+      "retweet": {
+        "id": "2139232175656718608",
+        "text": "这个领域的发展真的好快\nDiT模型就应该作为一个renderer，让LLM去约束它",
+        "created_at": "Sat Jan 02 05:27:50 +0000 2027",
+        "lang": "zh",
+        "media": [],
+        "retweet": null,
+        "quoted": {
+          "id": "2139216601249374623",
+          "text": "[1/6]\n\nPeople think coding agents + 3D simulators will replace video diffusion.\n\nThey are mixing up the engine with the renderer.\n\nCode can express causality, geometry, and state transitions without a heavy 3D physics engine to determine where objects move.\n\nVideo diffusion paints the final pixels; it's the cheapest photorealistic renderer.\n\nIntroducing Code as Causality: Language Model Programs for Better Video Diffusion and World Modeling \n\nAn LLM writes Python to compute a pixel-space draft, and a frozen video model renders the final video.\n\nNo 3D reconstruction. No physics engine. No fine-tuning. No latent-space editing.\n\nProject site: https://t.co/IzkD5I7igt",
+          "created_at": "Sat Jan 02 04:25:57 +0000 2027",
+          "lang": "en",
+          "media": [
+            {
+              "type": "video",
+              "id": "2139212425140305920",
+              "url": "https://video.twimg.com/amplify_video/2139212425140305920/vid/avc1/1920x1080/pFKXBaDKilpucD08.mp4?tag=29",
+              "bitrate": 10368000
+            }
+          ],
+          "retweet": null,
+          "quoted": null,
+          "user": {
+            "id": "1719546925047836672",
+            "name": "Yunfei Xie",
+            "screen_name": "xiynfi1520580",
+            "description": "Ph.D. student at @RiceCompSci  |  Prev: Undergrad @2024_HUST\nLooking for a 2027 summer internship",
+            "followers_count": 595,
+            "friends_count": 1005,
+            "verified": false,
+            "is_blue_verified": true
+          },
+          "stats": {
+            "retweet_count": 31,
+            "favorite_count": 287,
+            "reply_count": 18,
+            "quote_count": 18
+          }
+        },
+        "user": {
+          "id": "283511225",
+          "name": "Suwako — e/acc",
+          "screen_name": "suwakopro",
+          "description": "🚀 e/acc 技术乐观主义者 | 🦀 |  東方 | 人鱼控 | 我们正在处在第六次康波周期的黎明 | 唯有开放模型才能阻止反乌托邦的未来",
+          "followers_count": 3929,
+          "friends_count": 930,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 3,
+          "favorite_count": 20,
+          "reply_count": 7,
+          "quote_count": 0
+        }
+      },
+      "quoted": null,
+      "stats": {
+        "retweet_count": 3,
+        "favorite_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2139238218117587304",
+      "text": "如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。\n\n可以试试 Open Artifacts 的小红书读书卡模板，安装好 Open Artifacts 插件后，使用提示词：\n\nUse the Open Artifacts template “Knowledge & book cards for Xiaohongshu” (open-artifacts://type/xhs-book-cards@open-artifacts).\nMy request: [Book name or URL or Content or Topic...]\n\n示例：\nhttps://t.co/WAJdXkj1o5\n\nOpen Artifacts：https://t.co/dQQSmtTA4A\n\n模板地址：https://t.co/66kYIE96pd",
+      "created_at": "Sat Jan 02 05:51:50 +0000 2027",
+      "lang": "zh",
+      "media": [
+        {
+          "type": "photo",
+          "id": "2139237922150780928",
+          "url": "https://pbs.twimg.com/media/HbAZjlfXkAAJbkt.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2139237989041516544",
+          "url": "https://pbs.twimg.com/media/HbAZnerXMAAWaAv.jpg"
+        },
+        {
+          "type": "photo",
+          "id": "2139238140275560448",
+          "url": "https://pbs.twimg.com/media/HbAZwSEXkAAqiMM.jpg"
+        }
+      ],
+      "retweet": null,
+      "quoted": {
+        "id": "2137684072419696924",
+        "text": "如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。\n\n默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。\n\n会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。\n\n参考提示词：\n/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese\n\nOpen Artifacts 插件：https://t.co/dQQSmtTA4A\n示例文档：https://t.co/KosnTJSaTU",
+        "created_at": "Mon Dec 28 22:56:13 +0000 2026",
+        "lang": "zh",
+        "media": [
+          {
+            "type": "photo",
+            "id": "2137681948248010752",
+            "url": "https://pbs.twimg.com/media/HaqSZ_AWcAAn235.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2137682333394198529",
+            "url": "https://pbs.twimg.com/media/HaqSwZyW4AEYybT.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2137682610088202240",
+            "url": "https://pbs.twimg.com/media/HaqTAgjWUAAxV5l.jpg"
+          },
+          {
+            "type": "photo",
+            "id": "2137683920695017472",
+            "url": "https://pbs.twimg.com/media/HaqUMy8XQAA69TI.jpg"
+          }
+        ],
+        "retweet": null,
+        "quoted": null,
+        "user": {
+          "id": "3178231",
+          "name": "宝玉",
+          "screen_name": "dotey",
+          "description": "AI Engineer, dedicated to learning and disseminating knowledge about AI, software engineering, and engineering management.",
+          "followers_count": 282134,
+          "friends_count": 1839,
+          "verified": false,
+          "is_blue_verified": true
+        },
+        "stats": {
+          "retweet_count": 69,
+          "favorite_count": 346,
+          "reply_count": 82,
+          "quote_count": 29
+        }
+      },
+      "stats": {
+        "retweet_count": 15,
+        "favorite_count": 120,
+        "reply_count": 82,
+        "quote_count": 7
+      }
+    }
+  ]
+}
